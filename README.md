@@ -4,15 +4,19 @@
 
 <h1 align="center">Particle Numbers</h1>
 
-I kept thinking about a metaphor mathematician [Héctor Pasten](https://x.com/hpasten/status/2133414590184599844) used while discussing [Levent Alpöge’s work in number theory](https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/). He wondered whether seemingly unrelated facts about whole numbers might be shadows cast by the same deeper mathematical structure.
+I’m not a mathematician. My background is in programming, and this notebook grew out of two things I came across online.
+
+The first was a metaphor [Héctor Pasten](https://x.com/hpasten/status/2133414590184599844) used while discussing [Levent Alpöge’s work in number theory](https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/). He wondered whether seemingly unrelated facts about whole numbers might be shadows cast by the same deeper mathematical structure.
 
 **If a number is a shadow, what could be casting it?**
 
-I wanted to explore that idea through geometry. We usually picture whole numbers as points on a line. What if we gave each point room to move in more dimensions? Could working with the objects that cast those shadows reveal patterns or ways of calculating that are hard to see on the line?
+We usually picture whole numbers as points on a line. I wanted to give those points room to move in more dimensions. Could working directly with the objects casting the shadows reveal relationships that are hard to see on the line? **Particle number** is my working name for one of those objects.
 
-**Particle number** is my working name for one of these richer objects. Here’s a version you can try on paper.
+The second was watching xQc try his hand at game development. Seeing how far he got made me want to try something outside my own field, too. I’d been wondering how good AI had become at research. This seemed like a good way to find out for myself.
 
-This is a personal research notebook in progress. I used AI extensively to develop the questions, write code, work through arguments, design checks and draft the notes. Mistakes can survive all of those steps. The work has no peer review or independent validation. I make no claim of new physics or mathematical priority.
+**How far could I get doing math research with AI? How much math would I need to learn to tell a good answer from a convincing mistake?**
+
+I’ve used AI extensively to develop questions, write code, work through arguments, design checks and draft these notes. Mistakes can survive all of those steps. This is a personal project in progress, with no peer review or independent validation. I make no claim of new physics or mathematical priority.
 
 [Experiment index](EXPERIMENTS.md) · [Guided examples](EXAMPLES.md) · [Reproduction guide](REPRODUCIBILITY.md) · [Sources and omissions](ATTRIBUTION.md)
 
@@ -27,6 +31,16 @@ For **addition**, the shadow is enough. Add the points and you get (4, 4), whose
 For **rotation**, the missing coordinate matters. Turn both points 90° clockwise around the origin. A now reads 1 and B reads 3. If all you saved was the number 2, how could you tell which answer to expect?
 
 That's a question I keep coming back to. **When can I replace a whole object with one number and still predict what happens next?**
+
+## How much math can one shape hold?
+
+Draw a rectangle on graph paper, two squares wide and three high. Follow the bottom edge and then the right edge. You travel **2 + 3 = 5** units. Turn the page a quarter turn and repeat. Now it’s **3 + 2 = 5**. Count the squares inside the very same rectangle and you get **2 × 3 = 6**.
+
+**Could ordinary arithmetic be what we see from one consistent perspective on richer objects?** What excites me most is the possibility that the same model could reveal relationships I never thought to build into it.
+
+But **where did the calculation happen?** I still had to draw the rectangle and count the squares. In a simulation, how much work goes into preparing the inputs, [combining them](experiments/58-multiplication/) or [reading the answer](OBSERVER_AUDIT.md)? If I have to teach the observer how to multiply before it can see a product, what has the model explained?
+
+I’d like to see how far one simple set of rules can go. Could the way a pattern splits into loops tell us about [factors and primes](READING_NUMBERS.md)? Could repeating a transformation or undoing it help us see powers and roots? Even if the usual calculation is faster, a picture that helps explain *why* two ideas are connected would be worth finding.
 
 ## How I got from numbers to waves
 
