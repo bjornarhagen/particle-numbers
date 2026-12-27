@@ -1,0 +1,65 @@
+# Research timeline
+
+[Project overview](README.md) · [Study index](EXPERIMENTS.md) · [Guided examples](EXAMPLES.md)
+
+**December 2026 · Selected milestones through study 648**
+
+I started with a question about numbers. A week later I was asking whether a broken simulation could still give the right answers.
+
+I’m the programmer who started Particle Numbers. I brought the initial idea, chose directions to pursue and asked where the results might be misleading. ChatGPT and Codex proposed many follow-ups, wrote and ran simulations, worked through mathematical arguments, checked results and drafted this account. The questions are paraphrased. Dates mark when the study notes first entered the working project. The first public release was on 27 December.
+
+## 20 December · Could a number be a moving pattern?
+
+**I asked** whether a whole number could be the shadow of something that moves in more dimensions. I’d come across the idea in short videos and imagined a vibrating ring. Could a wave pick a whole number on its own? What if we took away the ring?
+
+**The AI started with a ring of arrows.** It gave them random pushes and counted how many full turns their directions made over one lap. That count is called *winding*. With an ordinary closed ring, [study 01](experiments/01-ring/) found zero, one, two or three turns in magnitude. Changing the way the ends joined changed what counts were possible.
+
+In [02](experiments/02-box/), loops formed in a simulated box without anyone drawing them first. [03](experiments/03-twist/) carried over only their lengths. It put a new wave on each of 432 loops. On the finest grid, 79 settled and all 79 recovered after a stretch.
+
+**I picked up on an AI suggestion.** Could [rotation over time](experiments/06-rotation/) keep a ring open? In that model the free ring still shrank.
+
+## 21 December · What does zero mean after a collision?
+
+**I asked** about primes and the number 137. [A wave made 137 copies](experiments/27-revivals/) when the AI chose a particular time. Changing the time produced 135 copies just as readily. The clock supplied the distinction.
+
+Reading about [colliding waves](experiments/29-windows/) led me to another question. **Could a +1 wave and a −1 wave do arithmetic by cancelling out?**
+
+**The AI tracked both the total and the individual turns.** In [55](experiments/55-collisions/), two vortices with opposite turns vanished from the observed region. An opposite pair appeared again. The total around both stayed zero throughout. [A second simulation](experiments/59-recheck/) reproduced the return. We still can’t say whether these were the same two objects.
+
+**An AI follow-up** brought the investigation back to shadows. At one instant, [three views of one ring](experiments/93-shadows/) gave **5, 4 and 3 turns**. By the last measurement all three gave 2. In a separate comparison of [pairs of waves](experiments/89-homometry/), the AI caught a distance error. [Correcting it](experiments/95-chords/) raised the number of clear differences from 52 to 53 out of 384.
+
+## 22 December · Can you see a prime?
+
+**The AI turned my question about primes into a test.** Take one ring with 19 turns and one with 49. The first count is prime and the second is 7 × 7. At half, a third and a fifth of a lap, the arrows point in exactly the same directions on both rings.
+
+Moving one sensor to a quarter lap separates this pair. [Study 291](experiments/291-eyes/) explains why a fixed finite set of sensors with measurement error cannot decide primality for every positive count in this model.
+
+## 23 December · What if the measurements are exact?
+
+**The AI challenged the measurement itself.** It compared neighboring arrows at 400 sites and averaged the results. When the arrows could vary in length, [a three-turn wave and a four-turn wave](experiments/433-amplitudes/) gave exactly the same average. The averaging step could lose a whole turn even with perfect readings.
+
+## 26 December · The camera gets a choice
+
+**The AI gave the camera a choice** between two consecutive peaks as the start of a measurement. In [539](experiments/539-adjacent/), a reader could recover counts of ten million or more from two unaltered peak heights under tight limits on measurement error. The camera watched continuously and counted peaks. Its choice of which pair to send carried information.
+
+## 27 December · Could the camera decide in advance?
+
+**I asked** whether the camera could commit before seeing either distant peak. I also wanted to know how a classical wave detector compares with a simulated quantum detector.
+
+**The AI changed the timing rule.** With a revised timer and precise counting, the camera could commit [99% of the way through the wait](experiments/543-causal/). A [later design](experiments/562-early/) moved that decision to halfway. In separate tests, [quantum rules](experiments/544-eraser/) and [classical waves](experiments/545-detector/) could both produce interference patterns that became visible after sorting the readings. In the classical example, varying the initial detector strengths had hidden the pattern.
+
+## 27 December · Could a bug give us the right answer?
+
+**I asked** how we could catch a bug if its side effects looked like an interesting mathematical pattern.
+
+**The AI deliberately broke an equation.** In [637](experiments/637-audit/) the faulty simulator conserved energy and still got the tested decisions right. A small change in the wave leaving the detector exposed the fault. In [638](experiments/638-oscillator/) a simpler oscillator agreed with the nonlinear model on 1,414 of 1,440 decisions in the final energy test.
+
+A detector can give the right answer for the wrong reason. Measuring what left the encounter helped tell those explanations apart.
+
+## 27 December · First public edition
+
+I wanted other people to be able to inspect the work while it was still in progress. The AI prepared an edition through [study 648](experiments/648-loss/) with 640 studies in full, two in part and six as source notes. [Sources and omissions](ATTRIBUTION.md) explains what readers can reproduce from this edition.
+
+## The question I came back to
+
+Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

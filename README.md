@@ -18,7 +18,7 @@ The second was watching xQc try his hand at game development. Seeing how far he 
 
 I’ve used AI extensively to develop questions, write code, work through arguments, design checks and draft these notes. Mistakes can survive all of those steps. This is a personal project in progress, with no peer review or independent validation. I make no claim of new physics or mathematical priority.
 
-[Experiment index](EXPERIMENTS.md) · [Guided examples](EXAMPLES.md) · [Reproduction guide](REPRODUCIBILITY.md) · [Sources and omissions](ATTRIBUTION.md)
+[Research timeline](TIMELINE.md) · [Experiment index](EXPERIMENTS.md) · [Guided examples](EXAMPLES.md) · [Reproduction guide](REPRODUCIBILITY.md) · [Sources and omissions](ATTRIBUTION.md)
 
 ## What gets lost in a shadow?
 
