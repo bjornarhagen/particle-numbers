@@ -2,9 +2,11 @@
 
 **What if an ordinary number were the shadow of something richer?** I imagined an object that could move or have more dimensions than its shadow. What would a single number tell me about that object? What would it leave out?
 
-I wanted to explore the object itself, so I gave it a working name, “particle number.” My question is about how we represent numbers. The rules of arithmetic stay the same.
+“Particle number” is my working name for that imagined object. I wanted to know which rules of ordinary arithmetic would carry over if I worked with these objects directly. Would the shadow of a sum equal the sum of the shadows?
 
-I got curious about what keeps a vibration at a steady frequency. That led me to waves and to counting turns. In [experiment 93](experiments/93-shadows/), I looked at one simulated ring of arrows from three angles. At the same instant, I counted 5 turns, 4 turns and 3 turns. Only the view changed.
+Could whole numbers arise from the stable ways a higher-dimensional object can vibrate? That question led me to waves and to counting turns.
+
+In [experiment 93](experiments/93-shadows/), I looked at one simulated ring of arrows from three angles. At the same instant, I counted 5 turns, 4 turns and 3 turns. Only the view changed.
 
 This is a personal research notebook in progress. I used AI extensively to develop the questions, write code, work through arguments, design checks and draft the notes. Mistakes can survive all of those steps. The work has no peer review or independent validation. I make no claim of new physics or mathematical priority.
 
