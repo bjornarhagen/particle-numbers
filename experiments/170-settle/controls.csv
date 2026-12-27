@@ -1,0 +1,6 @@
+test,smaller,larger
+weaker,361/256,7071/5000
+undamped,319/2500,939/1000
+fixed_phase,0,4
+perturbation,9/2500,7/16
+energy_change_per_length,-101037/3200000000,0

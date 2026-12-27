@@ -1,0 +1,9 @@
+pair,through,budget,first_counts,first_winding,first_absolute,count_ticks,winding_ticks,absolute_ticks,final_X,final_Y,permanent
+127,1244,1,1840,1840,1840,7,4061,4061,-2,-1,1
+136,1244,1,,,,0,0,0,-1,-1,1
+236,1393,1,,,,0,0,0,0,0,1
+145,1244,1,,,,0,0,0,0,0,1
+245,1393,1,,,,0,0,0,1,1,1
+345,1542,1,,,,0,0,0,1,1,1
+known,200,1,540,782,782,29,5118,5118,1,0,1
+new,1244,1,,,,0,0,0,0,0,1

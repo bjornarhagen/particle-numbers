@@ -1,0 +1,5 @@
+case,through,predicted,actual,matches,missing,extra,shifted,wrong_turns
+A,2100,436,436,436,0,0,0,0
+A,6000,436,436,436,0,0,0,0
+B,2100,436,436,436,0,0,0,0
+B,6000,436,436,436,0,0,0,0

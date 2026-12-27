@@ -1,0 +1,17 @@
+n,design,active,nodal,shared,phase_count,hidden_samples,extra_checks
+2,raw,2,1,0,2,6,3
+2,centered,2,1,0,2,6,3
+3,raw,4,4,2,2,20,5
+3,centered,4,4,2,2,20,5
+4,raw,6,9,6,2,42,7
+4,centered,6,9,6,2,42,7
+5,raw,8,16,12,2,72,9
+5,centered,8,16,12,2,72,9
+6,raw,10,25,20,2,110,11
+6,centered,10,25,20,2,110,11
+7,raw,12,36,30,2,156,13
+7,centered,12,36,30,2,156,13
+8,raw,14,49,42,2,210,15
+8,centered,14,49,42,2,210,15
+3,six,6,4,3,3,,
+2,meridians,15,1,0,15,,

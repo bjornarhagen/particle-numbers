@@ -1,0 +1,5 @@
+case,bits,tick,safe_bits,first_defect,mirrored_winding,mirrored_ok
+A,128,249,79,3872,,
+A,1536,6000,322,3660,-1,1
+B,128,249,79,3872,,
+B,1536,6000,322,3660,-2,1

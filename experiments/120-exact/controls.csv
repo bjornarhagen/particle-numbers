@@ -1,0 +1,15 @@
+case,bits,tick,safe_bits,first_defect,stop
+B,128,160,79,1864,precision
+B,1152,3000,388,1986,success
+T,128,160,79,1864,precision
+T,1152,3000,388,1986,success
+U,128,161,79,1864,precision
+U,1152,3000,388,1986,success
+V,128,161,79,1864,precision
+V,1152,3000,388,1986,success
+Z,128,160,79,1864,precision
+Z,1152,3000,388,1986,success
+fine,128,284,79,4002,precision
+fine,1152,6000,386,3788,success
+close,128,160,79,1864,precision
+close,1152,3000,388,1986,success

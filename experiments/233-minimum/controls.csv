@@ -1,0 +1,9 @@
+test,size,rings,id,n,W_left,W_right,separation
+small,1,16,,,,,
+small,2,256,,,,,
+same_W,7,2,1,99,0,0,0
+attained,6,2,22,303,-2,1,0
+attained,7,2,88,202,-1,0,1/350
+attained,8,2,5,170,-1,0,1/300
+attained,9,2,93,212,-1,1,1/192
+attained,10,2,1,73,1,3,1/150

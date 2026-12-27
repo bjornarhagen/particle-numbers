@@ -1,0 +1,1246 @@
+geometry,d,delay,coefficients,strides
+stretched,1,0,,9
+stretched,1,3,4=6,3
+stretched,1,3,5=6,3
+stretched,1,4,5=-6,3
+stretched,1,4,7=-6,3
+stretched,1,6,8=6,3
+stretched,1,6,10=6,3
+stretched,2,0,,18
+stretched,2,3,4=6,3
+stretched,2,3,5=6,3
+stretched,2,4,5=-6,3
+stretched,2,4,7=-6,3
+stretched,2,6,8=6,6
+stretched,2,6,10=6,6
+stretched,2,8,10=-6,3
+stretched,2,8,14=-6,3
+stretched,2,12,16=6,3
+stretched,2,12,20=6,3
+stretched,3,0,,9
+stretched,3,3,4=6,3
+stretched,3,3,5=6,3
+stretched,3,4,5=-6,3
+stretched,3,4,7=-6,3
+stretched,3,6,8=6,3
+stretched,3,6,10=6,3
+stretched,3,9,12=6,9
+stretched,3,9,15=6,9
+stretched,3,12,15=-6,9
+stretched,3,12,21=-6,9
+stretched,3,18,24=6,9
+stretched,3,18,30=6,9
+stretched,4,0,,36
+stretched,4,3,4=6,3
+stretched,4,3,5=6,3
+stretched,4,4,5=-6,3
+stretched,4,4,7=-6,3
+stretched,4,6,8=6,6
+stretched,4,6,10=6,6
+stretched,4,8,10=-6,3
+stretched,4,8,14=-6,3
+stretched,4,12,16=6,9
+stretched,4,12,20=6,9
+stretched,4,16,20=-6,6
+stretched,4,16,28=-6,6
+stretched,4,24,32=6,6
+stretched,4,24,40=6,6
+stretched,5,0,,45
+stretched,5,3,4=6,3
+stretched,5,3,5=6,3
+stretched,5,4,5=-6,3
+stretched,5,4,7=-6,3
+stretched,5,6,8=6,3
+stretched,5,6,10=6,3
+stretched,5,15,20=6,12
+stretched,5,15,25=6,12
+stretched,5,20,25=-6,12
+stretched,5,20,35=-6,12
+stretched,5,30,40=6,12
+stretched,5,30,50=6,12
+stretched,6,0,,18
+stretched,6,3,4=6,3
+stretched,6,3,5=6,3
+stretched,6,4,5=-6,3
+stretched,6,4,7=-6,3
+stretched,6,6,8=6,6
+stretched,6,6,10=6,6
+stretched,6,8,10=-6,3
+stretched,6,8,14=-6,3
+stretched,6,9,12=6,9
+stretched,6,9,15=6,9
+stretched,6,12,15=-6,9
+stretched,6,12,16=6,3
+stretched,6,12,20=6,3
+stretched,6,12,21=-6,9
+stretched,6,18,24=6,18
+stretched,6,18,30=6,18
+stretched,6,24,30=-6,9
+stretched,6,24,42=-6,9
+stretched,6,36,48=6,9
+stretched,6,36,60=6,9
+stretched,7,0,,63
+stretched,7,3,4=6,3
+stretched,7,3,5=6,3
+stretched,7,4,5=-6,3
+stretched,7,4,7=-6,3
+stretched,7,6,8=6,3
+stretched,7,6,10=6,3
+stretched,7,21,28=6,18
+stretched,7,21,35=6,18
+stretched,7,28,35=-6,18
+stretched,7,28,49=-6,18
+stretched,7,42,56=6,18
+stretched,7,42,70=6,18
+stretched,8,0,,72
+stretched,8,3,4=6,3
+stretched,8,3,5=6,3
+stretched,8,4,5=-6,3
+stretched,8,4,7=-6,3
+stretched,8,6,8=6,6
+stretched,8,6,10=6,6
+stretched,8,8,10=-6,3
+stretched,8,8,14=-6,3
+stretched,8,12,16=6,9
+stretched,8,12,20=6,9
+stretched,8,16,20=-6,6
+stretched,8,16,28=-6,6
+stretched,8,24,32=6,18
+stretched,8,24,40=6,18
+stretched,8,32,40=-6,12
+stretched,8,32,56=-6,12
+stretched,8,48,64=6,12
+stretched,8,48,80=6,12
+stretched,9,0,,9
+stretched,9,3,4=6,3
+stretched,9,3,5=6,3
+stretched,9,4,5=-6,3
+stretched,9,4,7=-6,3
+stretched,9,6,8=6,3
+stretched,9,6,10=6,3
+stretched,9,9,12=6,9
+stretched,9,9,15=6,9
+stretched,9,12,15=-6,9
+stretched,9,12,21=-6,9
+stretched,9,18,24=6,9
+stretched,9,18,30=6,9
+stretched,9,27,36=6,27
+stretched,9,27,45=6,27
+stretched,9,36,45=-6,27
+stretched,9,36,63=-6,27
+stretched,9,54,72=6,27
+stretched,9,54,90=6,27
+stretched,10,0,,90
+stretched,10,3,4=6,3
+stretched,10,3,5=6,3
+stretched,10,4,5=-6,3
+stretched,10,4,7=-6,3
+stretched,10,6,8=6,6
+stretched,10,6,10=6,6
+stretched,10,8,10=-6,3
+stretched,10,8,14=-6,3
+stretched,10,12,16=6,3
+stretched,10,12,20=6,3
+stretched,10,15,20=6,12
+stretched,10,15,25=6,12
+stretched,10,20,25=-6,12
+stretched,10,20,35=-6,12
+stretched,10,30,40=6,24
+stretched,10,30,50=6,24
+stretched,10,40,50=-6,12
+stretched,10,40,70=-6,12
+stretched,10,60,80=6,12
+stretched,10,60,100=6,12
+stretched,11,0,,99
+stretched,11,3,4=6,3
+stretched,11,3,5=6,3
+stretched,11,4,5=-6,3
+stretched,11,4,7=-6,3
+stretched,11,6,8=6,3
+stretched,11,6,10=6,3
+stretched,11,33,44=6,30
+stretched,11,33,55=6,30
+stretched,11,44,55=-6,30
+stretched,11,44,77=-6,30
+stretched,11,66,88=6,30
+stretched,11,66,110=6,30
+stretched,12,0,,36
+stretched,12,3,4=6,3
+stretched,12,3,5=6,3
+stretched,12,4,5=-6,3
+stretched,12,4,7=-6,3
+stretched,12,6,8=6,6
+stretched,12,6,10=6,6
+stretched,12,8,10=-6,3
+stretched,12,8,14=-6,3
+stretched,12,9,12=6,9
+stretched,12,9,15=6,9
+stretched,12,12,15=-6,9
+stretched,12,12,16=6,9
+stretched,12,12,20=6,9
+stretched,12,12,21=-6,9
+stretched,12,16,20=-6,6
+stretched,12,16,28=-6,6
+stretched,12,18,24=6,18
+stretched,12,18,30=6,18
+stretched,12,24,30=-6,9
+stretched,12,24,32=6,6
+stretched,12,24,40=6,6
+stretched,12,24,42=-6,9
+stretched,12,36,48=6,27
+stretched,12,36,60=6,27
+stretched,12,48,60=-6,18
+stretched,12,48,84=-6,18
+stretched,12,72,96=6,18
+stretched,12,72,120=6,18
+stretched,13,0,,117
+stretched,13,3,4=6,3
+stretched,13,3,5=6,3
+stretched,13,4,5=-6,3
+stretched,13,4,7=-6,3
+stretched,13,6,8=6,3
+stretched,13,6,10=6,3
+stretched,13,39,52=6,36
+stretched,13,39,65=6,36
+stretched,13,52,65=-6,36
+stretched,13,52,91=-6,36
+stretched,13,78,104=6,36
+stretched,13,78,130=6,36
+stretched,14,0,,126
+stretched,14,3,4=6,3
+stretched,14,3,5=6,3
+stretched,14,4,5=-6,3
+stretched,14,4,7=-6,3
+stretched,14,6,8=6,6
+stretched,14,6,10=6,6
+stretched,14,8,10=-6,3
+stretched,14,8,14=-6,3
+stretched,14,12,16=6,3
+stretched,14,12,20=6,3
+stretched,14,21,28=6,18
+stretched,14,21,35=6,18
+stretched,14,28,35=-6,18
+stretched,14,28,49=-6,18
+stretched,14,42,56=6,36
+stretched,14,42,70=6,36
+stretched,14,56,70=-6,18
+stretched,14,56,98=-6,18
+stretched,14,84,112=6,18
+stretched,14,84,140=6,18
+stretched,15,0,,45
+stretched,15,3,4=6,3
+stretched,15,3,5=6,3
+stretched,15,4,5=-6,3
+stretched,15,4,7=-6,3
+stretched,15,6,8=6,3
+stretched,15,6,10=6,3
+stretched,15,9,12=6,9
+stretched,15,9,15=6,9
+stretched,15,12,15=-6,9
+stretched,15,12,21=-6,9
+stretched,15,15,20=6,12
+stretched,15,15,25=6,12
+stretched,15,18,24=6,9
+stretched,15,18,30=6,9
+stretched,15,20,25=-6,12
+stretched,15,20,35=-6,12
+stretched,15,30,40=6,12
+stretched,15,30,50=6,12
+stretched,15,45,60=6,36
+stretched,15,45,75=6,36
+stretched,15,60,75=-6,36
+stretched,15,60,105=-6,36
+stretched,15,90,120=6,36
+stretched,15,90,150=6,36
+stretched,16,0,,144
+stretched,16,3,4=6,3
+stretched,16,3,5=6,3
+stretched,16,4,5=-6,3
+stretched,16,4,7=-6,3
+stretched,16,6,8=6,6
+stretched,16,6,10=6,6
+stretched,16,8,10=-6,3
+stretched,16,8,14=-6,3
+stretched,16,12,16=6,9
+stretched,16,12,20=6,9
+stretched,16,16,20=-6,6
+stretched,16,16,28=-6,6
+stretched,16,24,32=6,18
+stretched,16,24,40=6,18
+stretched,16,32,40=-6,12
+stretched,16,32,56=-6,12
+stretched,16,48,64=6,36
+stretched,16,48,80=6,36
+stretched,16,64,80=-6,24
+stretched,16,64,112=-6,24
+stretched,16,96,128=6,24
+stretched,16,96,160=6,24
+stretched,17,0,,153
+stretched,17,3,4=6,3
+stretched,17,3,5=6,3
+stretched,17,4,5=-6,3
+stretched,17,4,7=-6,3
+stretched,17,6,8=6,3
+stretched,17,6,10=6,3
+stretched,17,51,68=6,48
+stretched,17,51,85=6,48
+stretched,17,68,85=-6,48
+stretched,17,68,119=-6,48
+stretched,17,102,136=6,48
+stretched,17,102,170=6,48
+stretched,18,0,,18
+stretched,18,3,4=6,3
+stretched,18,3,5=6,3
+stretched,18,4,5=-6,3
+stretched,18,4,7=-6,3
+stretched,18,6,8=6,6
+stretched,18,6,10=6,6
+stretched,18,8,10=-6,3
+stretched,18,8,14=-6,3
+stretched,18,9,12=6,9
+stretched,18,9,15=6,9
+stretched,18,12,15=-6,9
+stretched,18,12,16=6,3
+stretched,18,12,20=6,3
+stretched,18,12,21=-6,9
+stretched,18,18,24=6,18
+stretched,18,18,30=6,18
+stretched,18,24,30=-6,9
+stretched,18,24,42=-6,9
+stretched,18,27,36=6,27
+stretched,18,27,45=6,27
+stretched,18,36,45=-6,27
+stretched,18,36,48=6,9
+stretched,18,36,60=6,9
+stretched,18,36,63=-6,27
+stretched,18,54,72=6,54
+stretched,18,54,90=6,54
+stretched,18,72,90=-6,27
+stretched,18,72,126=-6,27
+stretched,18,108,144=6,27
+stretched,18,108,180=6,27
+stretched,19,0,,171
+stretched,19,3,4=6,3
+stretched,19,3,5=6,3
+stretched,19,4,5=-6,3
+stretched,19,4,7=-6,3
+stretched,19,6,8=6,3
+stretched,19,6,10=6,3
+stretched,19,57,76=6,54
+stretched,19,57,95=6,54
+stretched,19,76,95=-6,54
+stretched,19,76,133=-6,54
+stretched,19,114,152=6,54
+stretched,19,114,190=6,54
+stretched,20,0,,180
+stretched,20,3,4=6,3
+stretched,20,3,5=6,3
+stretched,20,4,5=-6,3
+stretched,20,4,7=-6,3
+stretched,20,6,8=6,6
+stretched,20,6,10=6,6
+stretched,20,8,10=-6,3
+stretched,20,8,14=-6,3
+stretched,20,12,16=6,9
+stretched,20,12,20=6,9
+stretched,20,15,20=6,12
+stretched,20,15,25=6,12
+stretched,20,16,20=-6,6
+stretched,20,16,28=-6,6
+stretched,20,20,25=-6,12
+stretched,20,20,35=-6,12
+stretched,20,24,32=6,6
+stretched,20,24,40=6,6
+stretched,20,30,40=6,24
+stretched,20,30,50=6,24
+stretched,20,40,50=-6,12
+stretched,20,40,70=-6,12
+stretched,20,60,80=6,36
+stretched,20,60,100=6,36
+stretched,20,80,100=-6,24
+stretched,20,80,140=-6,24
+stretched,20,120,160=6,24
+stretched,20,120,200=6,24
+stretched,21,0,,63
+stretched,21,3,4=6,3
+stretched,21,3,5=6,3
+stretched,21,4,5=-6,3
+stretched,21,4,7=-6,3
+stretched,21,6,8=6,3
+stretched,21,6,10=6,3
+stretched,21,9,12=6,9
+stretched,21,9,15=6,9
+stretched,21,12,15=-6,9
+stretched,21,12,21=-6,9
+stretched,21,18,24=6,9
+stretched,21,18,30=6,9
+stretched,21,21,28=6,18
+stretched,21,21,35=6,18
+stretched,21,28,35=-6,18
+stretched,21,28,49=-6,18
+stretched,21,42,56=6,18
+stretched,21,42,70=6,18
+stretched,21,63,84=6,54
+stretched,21,63,105=6,54
+stretched,21,84,105=-6,54
+stretched,21,84,147=-6,54
+stretched,21,126,168=6,54
+stretched,21,126,210=6,54
+stretched,22,0,,198
+stretched,22,3,4=6,3
+stretched,22,3,5=6,3
+stretched,22,4,5=-6,3
+stretched,22,4,7=-6,3
+stretched,22,6,8=6,6
+stretched,22,6,10=6,6
+stretched,22,8,10=-6,3
+stretched,22,8,14=-6,3
+stretched,22,12,16=6,3
+stretched,22,12,20=6,3
+stretched,22,33,44=6,30
+stretched,22,33,55=6,30
+stretched,22,44,55=-6,30
+stretched,22,44,77=-6,30
+stretched,22,66,88=6,60
+stretched,22,66,110=6,60
+stretched,22,88,110=-6,30
+stretched,22,88,154=-6,30
+stretched,22,132,176=6,30
+stretched,22,132,220=6,30
+stretched,23,0,,207
+stretched,23,3,4=6,3
+stretched,23,3,5=6,3
+stretched,23,4,5=-6,3
+stretched,23,4,7=-6,3
+stretched,23,6,8=6,3
+stretched,23,6,10=6,3
+stretched,23,69,92=6,66
+stretched,23,69,115=6,66
+stretched,23,92,115=-6,66
+stretched,23,92,161=-6,66
+stretched,23,138,184=6,66
+stretched,23,138,230=6,66
+stretched,24,0,,72
+stretched,24,3,4=6,3
+stretched,24,3,5=6,3
+stretched,24,4,5=-6,3
+stretched,24,4,7=-6,3
+stretched,24,6,8=6,6
+stretched,24,6,10=6,6
+stretched,24,8,10=-6,3
+stretched,24,8,14=-6,3
+stretched,24,9,12=6,9
+stretched,24,9,15=6,9
+stretched,24,12,15=-6,9
+stretched,24,12,16=6,9
+stretched,24,12,20=6,9
+stretched,24,12,21=-6,9
+stretched,24,16,20=-6,6
+stretched,24,16,28=-6,6
+stretched,24,18,24=6,18
+stretched,24,18,30=6,18
+stretched,24,24,30=-6,9
+stretched,24,24,32=6,18
+stretched,24,24,40=6,18
+stretched,24,24,42=-6,9
+stretched,24,32,40=-6,12
+stretched,24,32,56=-6,12
+stretched,24,36,48=6,27
+stretched,24,36,60=6,27
+stretched,24,48,60=-6,18
+stretched,24,48,64=6,12
+stretched,24,48,80=6,12
+stretched,24,48,84=-6,18
+stretched,24,72,96=6,54
+stretched,24,72,120=6,54
+stretched,24,96,120=-6,36
+stretched,24,96,168=-6,36
+stretched,24,144,192=6,36
+stretched,24,144,240=6,36
+stretched,27,0,,9
+stretched,27,3,4=6,3
+stretched,27,3,5=6,3
+stretched,27,4,5=-6,3
+stretched,27,4,7=-6,3
+stretched,27,6,8=6,3
+stretched,27,6,10=6,3
+stretched,27,9,12=6,9
+stretched,27,9,15=6,9
+stretched,27,12,15=-6,9
+stretched,27,12,21=-6,9
+stretched,27,18,24=6,9
+stretched,27,18,30=6,9
+stretched,27,27,36=6,27
+stretched,27,27,45=6,27
+stretched,27,36,45=-6,27
+stretched,27,36,63=-6,27
+stretched,27,54,72=6,27
+stretched,27,54,90=6,27
+stretched,27,81,108=6,81
+stretched,27,81,135=6,81
+stretched,27,108,135=-6,81
+stretched,27,108,189=-6,81
+stretched,27,162,216=6,81
+stretched,27,162,270=6,81
+stretched,37,0,,333
+stretched,37,3,4=6,3
+stretched,37,3,5=6,3
+stretched,37,4,5=-6,3
+stretched,37,4,7=-6,3
+stretched,37,6,8=6,3
+stretched,37,6,10=6,3
+stretched,37,111,148=6,108
+stretched,37,111,185=6,108
+stretched,37,148,185=-6,108
+stretched,37,148,259=-6,108
+stretched,37,222,296=6,108
+stretched,37,222,370=6,108
+stretched,54,0,,18
+stretched,54,3,4=6,3
+stretched,54,3,5=6,3
+stretched,54,4,5=-6,3
+stretched,54,4,7=-6,3
+stretched,54,6,8=6,6
+stretched,54,6,10=6,6
+stretched,54,8,10=-6,3
+stretched,54,8,14=-6,3
+stretched,54,9,12=6,9
+stretched,54,9,15=6,9
+stretched,54,12,15=-6,9
+stretched,54,12,16=6,3
+stretched,54,12,20=6,3
+stretched,54,12,21=-6,9
+stretched,54,18,24=6,18
+stretched,54,18,30=6,18
+stretched,54,24,30=-6,9
+stretched,54,24,42=-6,9
+stretched,54,27,36=6,27
+stretched,54,27,45=6,27
+stretched,54,36,45=-6,27
+stretched,54,36,48=6,9
+stretched,54,36,60=6,9
+stretched,54,36,63=-6,27
+stretched,54,54,72=6,54
+stretched,54,54,90=6,54
+stretched,54,72,90=-6,27
+stretched,54,72,126=-6,27
+stretched,54,81,108=6,81
+stretched,54,81,135=6,81
+stretched,54,108,135=-6,81
+stretched,54,108,144=6,27
+stretched,54,108,180=6,27
+stretched,54,108,189=-6,81
+stretched,54,162,216=6,162
+stretched,54,162,270=6,162
+stretched,54,216,270=-6,81
+stretched,54,216,378=-6,81
+stretched,54,324,432=6,81
+stretched,54,324,540=6,81
+stretched,81,0,,9
+stretched,81,3,4=6,3
+stretched,81,3,5=6,3
+stretched,81,4,5=-6,3
+stretched,81,4,7=-6,3
+stretched,81,6,8=6,3
+stretched,81,6,10=6,3
+stretched,81,9,12=6,9
+stretched,81,9,15=6,9
+stretched,81,12,15=-6,9
+stretched,81,12,21=-6,9
+stretched,81,18,24=6,9
+stretched,81,18,30=6,9
+stretched,81,27,36=6,27
+stretched,81,27,45=6,27
+stretched,81,36,45=-6,27
+stretched,81,36,63=-6,27
+stretched,81,54,72=6,27
+stretched,81,54,90=6,27
+stretched,81,81,108=6,81
+stretched,81,81,135=6,81
+stretched,81,108,135=-6,81
+stretched,81,108,189=-6,81
+stretched,81,162,216=6,81
+stretched,81,162,270=6,81
+stretched,81,243,324=6,243
+stretched,81,243,405=6,243
+stretched,81,324,405=-6,243
+stretched,81,324,567=-6,243
+stretched,81,486,648=6,243
+stretched,81,486,810=6,243
+stretched,137,0,,1233
+stretched,137,3,4=6,3
+stretched,137,3,5=6,3
+stretched,137,4,5=-6,3
+stretched,137,4,7=-6,3
+stretched,137,6,8=6,3
+stretched,137,6,10=6,3
+stretched,137,411,548=6,408
+stretched,137,411,685=6,408
+stretched,137,548,685=-6,408
+stretched,137,548,959=-6,408
+stretched,137,822,1096=6,408
+stretched,137,822,1370=6,408
+mirror,1,0,,9
+mirror,1,3,4=-6 5=6,1
+mirror,1,3,4=6 5=-6,1
+mirror,1,6,8=-6 10=6,1
+mirror,1,6,8=6 10=-6,1
+mirror,1,10,13=-6 17=6,1
+mirror,1,10,13=6 17=-6,1
+mirror,1,11,14=-6 19=6,1
+mirror,1,11,14=6 19=-6,1
+mirror,1,11,16=-6 17=6,1
+mirror,1,11,16=6 17=-6,1
+mirror,1,12,16=-6 20=6,1
+mirror,1,12,16=6 20=-6,1
+mirror,1,13,14=-6 25=6,1
+mirror,1,13,14=6 25=-6,1
+mirror,1,13,19=-6 20=6,1
+mirror,1,13,19=6 20=-6,1
+mirror,1,15,20=-6 25=6,1
+mirror,1,15,20=6 25=-6,1
+mirror,2,0,,18
+mirror,2,3,4=-6 5=6,1
+mirror,2,3,4=6 5=-6,1
+mirror,2,6,8=-6 10=6,2
+mirror,2,6,8=6 10=-6,2
+mirror,2,10,13=-6 17=6,1
+mirror,2,10,13=6 17=-6,1
+mirror,2,11,14=-6 19=6,1
+mirror,2,11,14=6 19=-6,1
+mirror,2,11,16=-6 17=6,1
+mirror,2,11,16=6 17=-6,1
+mirror,2,12,16=-6 20=6,2
+mirror,2,12,16=6 20=-6,2
+mirror,2,13,14=-6 25=6,1
+mirror,2,13,14=6 25=-6,1
+mirror,2,13,19=-6 20=6,1
+mirror,2,13,19=6 20=-6,1
+mirror,2,15,20=-6 25=6,1
+mirror,2,15,20=6 25=-6,1
+mirror,2,20,26=-6 34=6,1
+mirror,2,20,26=6 34=-6,1
+mirror,2,22,28=-6 38=6,1
+mirror,2,22,28=6 38=-6,1
+mirror,2,22,32=-6 34=6,1
+mirror,2,22,32=6 34=-6,1
+mirror,2,24,32=-6 40=6,1
+mirror,2,24,32=6 40=-6,1
+mirror,2,26,28=-6 50=6,1
+mirror,2,26,28=6 50=-6,1
+mirror,2,26,38=-6 40=6,1
+mirror,2,26,38=6 40=-6,1
+mirror,2,30,40=-6 50=6,1
+mirror,2,30,40=6 50=-6,1
+mirror,3,0,,9
+mirror,3,3,4=-6 5=6,1
+mirror,3,3,4=6 5=-6,1
+mirror,3,6,8=-6 10=6,1
+mirror,3,6,8=6 10=-6,1
+mirror,3,9,12=-6 15=6,3
+mirror,3,9,12=6 15=-6,3
+mirror,3,10,13=-6 17=6,1
+mirror,3,10,13=6 17=-6,1
+mirror,3,11,14=-6 19=6,1
+mirror,3,11,14=6 19=-6,1
+mirror,3,11,16=-6 17=6,1
+mirror,3,11,16=6 17=-6,1
+mirror,3,12,16=-6 20=6,1
+mirror,3,12,16=6 20=-6,1
+mirror,3,13,14=-6 25=6,1
+mirror,3,13,14=6 25=-6,1
+mirror,3,13,19=-6 20=6,1
+mirror,3,13,19=6 20=-6,1
+mirror,3,15,20=-6 25=6,1
+mirror,3,15,20=6 25=-6,1
+mirror,3,18,24=-6 30=6,3
+mirror,3,18,24=6 30=-6,3
+mirror,3,30,39=-6 51=6,3
+mirror,3,30,39=6 51=-6,3
+mirror,3,33,42=-6 57=6,3
+mirror,3,33,42=6 57=-6,3
+mirror,3,33,48=-6 51=6,3
+mirror,3,33,48=6 51=-6,3
+mirror,3,36,48=-6 60=6,3
+mirror,3,36,48=6 60=-6,3
+mirror,3,39,42=-6 75=6,3
+mirror,3,39,42=6 75=-6,3
+mirror,3,39,57=-6 60=6,3
+mirror,3,39,57=6 60=-6,3
+mirror,3,45,60=-6 75=6,3
+mirror,3,45,60=6 75=-6,3
+mirror,4,0,,36
+mirror,4,3,4=-6 5=6,1
+mirror,4,3,4=6 5=-6,1
+mirror,4,6,8=-6 10=6,2
+mirror,4,6,8=6 10=-6,2
+mirror,4,10,13=-6 17=6,1
+mirror,4,10,13=6 17=-6,1
+mirror,4,11,14=-6 19=6,1
+mirror,4,11,14=6 19=-6,1
+mirror,4,11,16=-6 17=6,1
+mirror,4,11,16=6 17=-6,1
+mirror,4,12,16=-6 20=6,4
+mirror,4,12,16=6 20=-6,4
+mirror,4,13,14=-6 25=6,1
+mirror,4,13,14=6 25=-6,1
+mirror,4,13,19=-6 20=6,1
+mirror,4,13,19=6 20=-6,1
+mirror,4,15,20=-6 25=6,1
+mirror,4,15,20=6 25=-6,1
+mirror,4,20,26=-6 34=6,1
+mirror,4,20,26=6 34=-6,1
+mirror,4,22,28=-6 38=6,1
+mirror,4,22,28=6 38=-6,1
+mirror,4,22,32=-6 34=6,1
+mirror,4,22,32=6 34=-6,1
+mirror,4,24,32=-6 40=6,3
+mirror,4,24,32=6 40=-6,3
+mirror,4,26,28=-6 50=6,1
+mirror,4,26,28=6 50=-6,1
+mirror,4,26,38=-6 40=6,1
+mirror,4,26,38=6 40=-6,1
+mirror,4,30,40=-6 50=6,1
+mirror,4,30,40=6 50=-6,1
+mirror,4,40,52=-6 68=6,2
+mirror,4,40,52=6 68=-6,2
+mirror,4,44,56=-6 76=6,2
+mirror,4,44,56=6 76=-6,2
+mirror,4,44,64=-6 68=6,2
+mirror,4,44,64=6 68=-6,2
+mirror,4,48,64=-6 80=6,2
+mirror,4,48,64=6 80=-6,2
+mirror,4,52,56=-6 100=6,2
+mirror,4,52,56=6 100=-6,2
+mirror,4,52,76=-6 80=6,2
+mirror,4,52,76=6 80=-6,2
+mirror,4,60,80=-6 100=6,2
+mirror,4,60,80=6 100=-6,2
+mirror,5,0,,45
+mirror,5,3,4=-6 5=6,1
+mirror,5,3,4=6 5=-6,1
+mirror,5,6,8=-6 10=6,1
+mirror,5,6,8=6 10=-6,1
+mirror,5,10,13=-6 17=6,1
+mirror,5,10,13=6 17=-6,1
+mirror,5,11,14=-6 19=6,1
+mirror,5,11,14=6 19=-6,1
+mirror,5,11,16=-6 17=6,1
+mirror,5,11,16=6 17=-6,1
+mirror,5,12,16=-6 20=6,1
+mirror,5,12,16=6 20=-6,1
+mirror,5,13,14=-6 25=6,1
+mirror,5,13,14=6 25=-6,1
+mirror,5,13,19=-6 20=6,1
+mirror,5,13,19=6 20=-6,1
+mirror,5,15,20=-6 25=6,5
+mirror,5,15,20=6 25=-6,5
+mirror,5,30,40=-6 50=6,4
+mirror,5,30,40=6 50=-6,4
+mirror,5,50,65=-6 85=6,4
+mirror,5,50,65=6 85=-6,4
+mirror,5,55,70=-6 95=6,4
+mirror,5,55,70=6 95=-6,4
+mirror,5,55,80=-6 85=6,4
+mirror,5,55,80=6 85=-6,4
+mirror,5,60,80=-6 100=6,4
+mirror,5,60,80=6 100=-6,4
+mirror,5,65,70=-6 125=6,4
+mirror,5,65,70=6 125=-6,4
+mirror,5,65,95=-6 100=6,4
+mirror,5,65,95=6 100=-6,4
+mirror,5,75,100=-6 125=6,4
+mirror,5,75,100=6 125=-6,4
+mirror,6,0,,18
+mirror,6,3,4=-6 5=6,1
+mirror,6,3,4=6 5=-6,1
+mirror,6,6,8=-6 10=6,2
+mirror,6,6,8=6 10=-6,2
+mirror,6,9,12=-6 15=6,3
+mirror,6,9,12=6 15=-6,3
+mirror,6,10,13=-6 17=6,1
+mirror,6,10,13=6 17=-6,1
+mirror,6,11,14=-6 19=6,1
+mirror,6,11,14=6 19=-6,1
+mirror,6,11,16=-6 17=6,1
+mirror,6,11,16=6 17=-6,1
+mirror,6,12,16=-6 20=6,2
+mirror,6,12,16=6 20=-6,2
+mirror,6,13,14=-6 25=6,1
+mirror,6,13,14=6 25=-6,1
+mirror,6,13,19=-6 20=6,1
+mirror,6,13,19=6 20=-6,1
+mirror,6,15,20=-6 25=6,1
+mirror,6,15,20=6 25=-6,1
+mirror,6,18,24=-6 30=6,6
+mirror,6,18,24=6 30=-6,6
+mirror,6,20,26=-6 34=6,1
+mirror,6,20,26=6 34=-6,1
+mirror,6,22,28=-6 38=6,1
+mirror,6,22,28=6 38=-6,1
+mirror,6,22,32=-6 34=6,1
+mirror,6,22,32=6 34=-6,1
+mirror,6,24,32=-6 40=6,1
+mirror,6,24,32=6 40=-6,1
+mirror,6,26,28=-6 50=6,1
+mirror,6,26,28=6 50=-6,1
+mirror,6,26,38=-6 40=6,1
+mirror,6,26,38=6 40=-6,1
+mirror,6,30,39=-6 51=6,3
+mirror,6,30,39=6 51=-6,3
+mirror,6,30,40=-6 50=6,1
+mirror,6,30,40=6 50=-6,1
+mirror,6,33,42=-6 57=6,3
+mirror,6,33,42=6 57=-6,3
+mirror,6,33,48=-6 51=6,3
+mirror,6,33,48=6 51=-6,3
+mirror,6,36,48=-6 60=6,6
+mirror,6,36,48=6 60=-6,6
+mirror,6,39,42=-6 75=6,3
+mirror,6,39,42=6 75=-6,3
+mirror,6,39,57=-6 60=6,3
+mirror,6,39,57=6 60=-6,3
+mirror,6,45,60=-6 75=6,3
+mirror,6,45,60=6 75=-6,3
+mirror,6,60,78=-6 102=6,3
+mirror,6,60,78=6 102=-6,3
+mirror,6,66,84=-6 114=6,3
+mirror,6,66,84=6 114=-6,3
+mirror,6,66,96=-6 102=6,3
+mirror,6,66,96=6 102=-6,3
+mirror,6,72,96=-6 120=6,3
+mirror,6,72,96=6 120=-6,3
+mirror,6,78,84=-6 150=6,3
+mirror,6,78,84=6 150=-6,3
+mirror,6,78,114=-6 120=6,3
+mirror,6,78,114=6 120=-6,3
+mirror,6,90,120=-6 150=6,3
+mirror,6,90,120=6 150=-6,3
+mirror,7,0,,63
+mirror,7,3,4=-6 5=6,1
+mirror,7,3,4=6 5=-6,1
+mirror,7,6,8=-6 10=6,1
+mirror,7,6,8=6 10=-6,1
+mirror,7,10,13=-6 17=6,1
+mirror,7,10,13=6 17=-6,1
+mirror,7,11,14=-6 19=6,1
+mirror,7,11,14=6 19=-6,1
+mirror,7,11,16=-6 17=6,1
+mirror,7,11,16=6 17=-6,1
+mirror,7,12,16=-6 20=6,1
+mirror,7,12,16=6 20=-6,1
+mirror,7,13,14=-6 25=6,1
+mirror,7,13,14=6 25=-6,1
+mirror,7,13,19=-6 20=6,1
+mirror,7,13,19=6 20=-6,1
+mirror,7,15,20=-6 25=6,1
+mirror,7,15,20=6 25=-6,1
+mirror,7,21,28=-6 35=6,6
+mirror,7,21,28=6 35=-6,6
+mirror,7,42,56=-6 70=6,6
+mirror,7,42,56=6 70=-6,6
+mirror,7,70,91=-6 119=6,6
+mirror,7,70,91=6 119=-6,6
+mirror,7,77,98=-6 133=6,6
+mirror,7,77,98=6 133=-6,6
+mirror,7,77,112=-6 119=6,6
+mirror,7,77,112=6 119=-6,6
+mirror,7,84,112=-6 140=6,6
+mirror,7,84,112=6 140=-6,6
+mirror,7,91,98=-6 175=6,6
+mirror,7,91,98=6 175=-6,6
+mirror,7,91,133=-6 140=6,6
+mirror,7,91,133=6 140=-6,6
+mirror,7,105,140=-6 175=6,6
+mirror,7,105,140=6 175=-6,6
+mirror,8,0,,72
+mirror,8,3,4=-6 5=6,1
+mirror,8,3,4=6 5=-6,1
+mirror,8,6,8=-6 10=6,2
+mirror,8,6,8=6 10=-6,2
+mirror,8,10,13=-6 17=6,1
+mirror,8,10,13=6 17=-6,1
+mirror,8,11,14=-6 19=6,1
+mirror,8,11,14=6 19=-6,1
+mirror,8,11,16=-6 17=6,1
+mirror,8,11,16=6 17=-6,1
+mirror,8,12,16=-6 20=6,4
+mirror,8,12,16=6 20=-6,4
+mirror,8,13,14=-6 25=6,1
+mirror,8,13,14=6 25=-6,1
+mirror,8,13,19=-6 20=6,1
+mirror,8,13,19=6 20=-6,1
+mirror,8,15,20=-6 25=6,1
+mirror,8,15,20=6 25=-6,1
+mirror,8,20,26=-6 34=6,1
+mirror,8,20,26=6 34=-6,1
+mirror,8,22,28=-6 38=6,1
+mirror,8,22,28=6 38=-6,1
+mirror,8,22,32=-6 34=6,1
+mirror,8,22,32=6 34=-6,1
+mirror,8,24,32=-6 40=6,7
+mirror,8,24,32=6 40=-6,7
+mirror,8,26,28=-6 50=6,1
+mirror,8,26,28=6 50=-6,1
+mirror,8,26,38=-6 40=6,1
+mirror,8,26,38=6 40=-6,1
+mirror,8,30,40=-6 50=6,1
+mirror,8,30,40=6 50=-6,1
+mirror,8,40,52=-6 68=6,2
+mirror,8,40,52=6 68=-6,2
+mirror,8,44,56=-6 76=6,2
+mirror,8,44,56=6 76=-6,2
+mirror,8,44,64=-6 68=6,2
+mirror,8,44,64=6 68=-6,2
+mirror,8,48,64=-6 80=6,6
+mirror,8,48,64=6 80=-6,6
+mirror,8,52,56=-6 100=6,2
+mirror,8,52,56=6 100=-6,2
+mirror,8,52,76=-6 80=6,2
+mirror,8,52,76=6 80=-6,2
+mirror,8,60,80=-6 100=6,2
+mirror,8,60,80=6 100=-6,2
+mirror,8,80,104=-6 136=6,4
+mirror,8,80,104=6 136=-6,4
+mirror,8,88,112=-6 152=6,4
+mirror,8,88,112=6 152=-6,4
+mirror,8,88,128=-6 136=6,4
+mirror,8,88,128=6 136=-6,4
+mirror,8,96,128=-6 160=6,4
+mirror,8,96,128=6 160=-6,4
+mirror,8,104,112=-6 200=6,4
+mirror,8,104,112=6 200=-6,4
+mirror,8,104,152=-6 160=6,4
+mirror,8,104,152=6 160=-6,4
+mirror,8,120,160=-6 200=6,4
+mirror,8,120,160=6 200=-6,4
+mirror,9,0,,9
+mirror,9,3,4=-6 5=6,1
+mirror,9,3,4=6 5=-6,1
+mirror,9,6,8=-6 10=6,1
+mirror,9,6,8=6 10=-6,1
+mirror,9,9,12=-6 15=6,3
+mirror,9,9,12=6 15=-6,3
+mirror,9,10,13=-6 17=6,1
+mirror,9,10,13=6 17=-6,1
+mirror,9,11,14=-6 19=6,1
+mirror,9,11,14=6 19=-6,1
+mirror,9,11,16=-6 17=6,1
+mirror,9,11,16=6 17=-6,1
+mirror,9,12,16=-6 20=6,1
+mirror,9,12,16=6 20=-6,1
+mirror,9,13,14=-6 25=6,1
+mirror,9,13,14=6 25=-6,1
+mirror,9,13,19=-6 20=6,1
+mirror,9,13,19=6 20=-6,1
+mirror,9,15,20=-6 25=6,1
+mirror,9,15,20=6 25=-6,1
+mirror,9,18,24=-6 30=6,3
+mirror,9,18,24=6 30=-6,3
+mirror,9,27,36=-6 45=6,9
+mirror,9,27,36=6 45=-6,9
+mirror,9,30,39=-6 51=6,3
+mirror,9,30,39=6 51=-6,3
+mirror,9,33,42=-6 57=6,3
+mirror,9,33,42=6 57=-6,3
+mirror,9,33,48=-6 51=6,3
+mirror,9,33,48=6 51=-6,3
+mirror,9,36,48=-6 60=6,3
+mirror,9,36,48=6 60=-6,3
+mirror,9,39,42=-6 75=6,3
+mirror,9,39,42=6 75=-6,3
+mirror,9,39,57=-6 60=6,3
+mirror,9,39,57=6 60=-6,3
+mirror,9,45,60=-6 75=6,3
+mirror,9,45,60=6 75=-6,3
+mirror,9,54,72=-6 90=6,9
+mirror,9,54,72=6 90=-6,9
+mirror,9,90,117=-6 153=6,9
+mirror,9,90,117=6 153=-6,9
+mirror,9,99,126=-6 171=6,9
+mirror,9,99,126=6 171=-6,9
+mirror,9,99,144=-6 153=6,9
+mirror,9,99,144=6 153=-6,9
+mirror,9,108,144=-6 180=6,9
+mirror,9,108,144=6 180=-6,9
+mirror,9,117,126=-6 225=6,9
+mirror,9,117,126=6 225=-6,9
+mirror,9,117,171=-6 180=6,9
+mirror,9,117,171=6 180=-6,9
+mirror,9,135,180=-6 225=6,9
+mirror,9,135,180=6 225=-6,9
+mirror,10,0,,90
+mirror,10,3,4=-6 5=6,1
+mirror,10,3,4=6 5=-6,1
+mirror,10,6,8=-6 10=6,2
+mirror,10,6,8=6 10=-6,2
+mirror,10,10,13=-6 17=6,1
+mirror,10,10,13=6 17=-6,1
+mirror,10,11,14=-6 19=6,1
+mirror,10,11,14=6 19=-6,1
+mirror,10,11,16=-6 17=6,1
+mirror,10,11,16=6 17=-6,1
+mirror,10,12,16=-6 20=6,2
+mirror,10,12,16=6 20=-6,2
+mirror,10,13,14=-6 25=6,1
+mirror,10,13,14=6 25=-6,1
+mirror,10,13,19=-6 20=6,1
+mirror,10,13,19=6 20=-6,1
+mirror,10,15,20=-6 25=6,5
+mirror,10,15,20=6 25=-6,5
+mirror,10,20,26=-6 34=6,1
+mirror,10,20,26=6 34=-6,1
+mirror,10,22,28=-6 38=6,1
+mirror,10,22,28=6 38=-6,1
+mirror,10,22,32=-6 34=6,1
+mirror,10,22,32=6 34=-6,1
+mirror,10,24,32=-6 40=6,1
+mirror,10,24,32=6 40=-6,1
+mirror,10,26,28=-6 50=6,1
+mirror,10,26,28=6 50=-6,1
+mirror,10,26,38=-6 40=6,1
+mirror,10,26,38=6 40=-6,1
+mirror,10,30,40=-6 50=6,9
+mirror,10,30,40=6 50=-6,9
+mirror,10,50,65=-6 85=6,4
+mirror,10,50,65=6 85=-6,4
+mirror,10,55,70=-6 95=6,4
+mirror,10,55,70=6 95=-6,4
+mirror,10,55,80=-6 85=6,4
+mirror,10,55,80=6 85=-6,4
+mirror,10,60,80=-6 100=6,8
+mirror,10,60,80=6 100=-6,8
+mirror,10,65,70=-6 125=6,4
+mirror,10,65,70=6 125=-6,4
+mirror,10,65,95=-6 100=6,4
+mirror,10,65,95=6 100=-6,4
+mirror,10,75,100=-6 125=6,4
+mirror,10,75,100=6 125=-6,4
+mirror,10,100,130=-6 170=6,4
+mirror,10,100,130=6 170=-6,4
+mirror,10,110,140=-6 190=6,4
+mirror,10,110,140=6 190=-6,4
+mirror,10,110,160=-6 170=6,4
+mirror,10,110,160=6 170=-6,4
+mirror,10,120,160=-6 200=6,4
+mirror,10,120,160=6 200=-6,4
+mirror,10,130,140=-6 250=6,4
+mirror,10,130,140=6 250=-6,4
+mirror,10,130,190=-6 200=6,4
+mirror,10,130,190=6 200=-6,4
+mirror,10,150,200=-6 250=6,4
+mirror,10,150,200=6 250=-6,4
+mirror,11,0,,99
+mirror,11,3,4=-6 5=6,1
+mirror,11,3,4=6 5=-6,1
+mirror,11,6,8=-6 10=6,1
+mirror,11,6,8=6 10=-6,1
+mirror,11,10,13=-6 17=6,1
+mirror,11,10,13=6 17=-6,1
+mirror,11,11,14=-6 19=6,1
+mirror,11,11,14=6 19=-6,1
+mirror,11,11,16=-6 17=6,1
+mirror,11,11,16=6 17=-6,1
+mirror,11,12,16=-6 20=6,1
+mirror,11,12,16=6 20=-6,1
+mirror,11,13,14=-6 25=6,1
+mirror,11,13,14=6 25=-6,1
+mirror,11,13,19=-6 20=6,1
+mirror,11,13,19=6 20=-6,1
+mirror,11,15,20=-6 25=6,1
+mirror,11,15,20=6 25=-6,1
+mirror,11,33,44=-6 55=6,10
+mirror,11,33,44=6 55=-6,10
+mirror,11,66,88=-6 110=6,10
+mirror,11,66,88=6 110=-6,10
+mirror,11,110,143=-6 187=6,10
+mirror,11,110,143=6 187=-6,10
+mirror,11,121,154=-6 209=6,10
+mirror,11,121,154=6 209=-6,10
+mirror,11,121,176=-6 187=6,10
+mirror,11,121,176=6 187=-6,10
+mirror,11,132,176=-6 220=6,10
+mirror,11,132,176=6 220=-6,10
+mirror,11,143,154=-6 275=6,10
+mirror,11,143,154=6 275=-6,10
+mirror,11,143,209=-6 220=6,10
+mirror,11,143,209=6 220=-6,10
+mirror,11,165,220=-6 275=6,10
+mirror,11,165,220=6 275=-6,10
+mirror,12,0,,36
+mirror,12,3,4=-6 5=6,1
+mirror,12,3,4=6 5=-6,1
+mirror,12,6,8=-6 10=6,2
+mirror,12,6,8=6 10=-6,2
+mirror,12,9,12=-6 15=6,3
+mirror,12,9,12=6 15=-6,3
+mirror,12,10,13=-6 17=6,1
+mirror,12,10,13=6 17=-6,1
+mirror,12,11,14=-6 19=6,1
+mirror,12,11,14=6 19=-6,1
+mirror,12,11,16=-6 17=6,1
+mirror,12,11,16=6 17=-6,1
+mirror,12,12,16=-6 20=6,4
+mirror,12,12,16=6 20=-6,4
+mirror,12,13,14=-6 25=6,1
+mirror,12,13,14=6 25=-6,1
+mirror,12,13,19=-6 20=6,1
+mirror,12,13,19=6 20=-6,1
+mirror,12,15,20=-6 25=6,1
+mirror,12,15,20=6 25=-6,1
+mirror,12,18,24=-6 30=6,6
+mirror,12,18,24=6 30=-6,6
+mirror,12,20,26=-6 34=6,1
+mirror,12,20,26=6 34=-6,1
+mirror,12,22,28=-6 38=6,1
+mirror,12,22,28=6 38=-6,1
+mirror,12,22,32=-6 34=6,1
+mirror,12,22,32=6 34=-6,1
+mirror,12,24,32=-6 40=6,3
+mirror,12,24,32=6 40=-6,3
+mirror,12,26,28=-6 50=6,1
+mirror,12,26,28=6 50=-6,1
+mirror,12,26,38=-6 40=6,1
+mirror,12,26,38=6 40=-6,1
+mirror,12,30,39=-6 51=6,3
+mirror,12,30,39=6 51=-6,3
+mirror,12,30,40=-6 50=6,1
+mirror,12,30,40=6 50=-6,1
+mirror,12,33,42=-6 57=6,3
+mirror,12,33,42=6 57=-6,3
+mirror,12,33,48=-6 51=6,3
+mirror,12,33,48=6 51=-6,3
+mirror,12,36,48=-6 60=6,12
+mirror,12,36,48=6 60=-6,12
+mirror,12,39,42=-6 75=6,3
+mirror,12,39,42=6 75=-6,3
+mirror,12,39,57=-6 60=6,3
+mirror,12,39,57=6 60=-6,3
+mirror,12,40,52=-6 68=6,2
+mirror,12,40,52=6 68=-6,2
+mirror,12,44,56=-6 76=6,2
+mirror,12,44,56=6 76=-6,2
+mirror,12,44,64=-6 68=6,2
+mirror,12,44,64=6 68=-6,2
+mirror,12,45,60=-6 75=6,3
+mirror,12,45,60=6 75=-6,3
+mirror,12,48,64=-6 80=6,2
+mirror,12,48,64=6 80=-6,2
+mirror,12,52,56=-6 100=6,2
+mirror,12,52,56=6 100=-6,2
+mirror,12,52,76=-6 80=6,2
+mirror,12,52,76=6 80=-6,2
+mirror,12,60,78=-6 102=6,3
+mirror,12,60,78=6 102=-6,3
+mirror,12,60,80=-6 100=6,2
+mirror,12,60,80=6 100=-6,2
+mirror,12,66,84=-6 114=6,3
+mirror,12,66,84=6 114=-6,3
+mirror,12,66,96=-6 102=6,3
+mirror,12,66,96=6 102=-6,3
+mirror,12,72,96=-6 120=6,9
+mirror,12,72,96=6 120=-6,9
+mirror,12,78,84=-6 150=6,3
+mirror,12,78,84=6 150=-6,3
+mirror,12,78,114=-6 120=6,3
+mirror,12,78,114=6 120=-6,3
+mirror,12,90,120=-6 150=6,3
+mirror,12,90,120=6 150=-6,3
+mirror,12,120,156=-6 204=6,6
+mirror,12,120,156=6 204=-6,6
+mirror,12,132,168=-6 228=6,6
+mirror,12,132,168=6 228=-6,6
+mirror,12,132,192=-6 204=6,6
+mirror,12,132,192=6 204=-6,6
+mirror,12,144,192=-6 240=6,6
+mirror,12,144,192=6 240=-6,6
+mirror,12,156,168=-6 300=6,6
+mirror,12,156,168=6 300=-6,6
+mirror,12,156,228=-6 240=6,6
+mirror,12,156,228=6 240=-6,6
+mirror,12,180,240=-6 300=6,6
+mirror,12,180,240=6 300=-6,6
+tiled,1,0,,9
+tiled,1,3,4=6,3
+tiled,1,3,5=6,3
+tiled,1,4,5=-6,3
+tiled,1,4,7=-6,3
+tiled,1,6,8=6,3
+tiled,1,6,10=6,3
+tiled,2,0,,18
+tiled,2,3,4=12,6
+tiled,2,3,5=12,6
+tiled,2,4,5=-12,6
+tiled,2,4,7=-12,6
+tiled,2,6,8=12,6
+tiled,2,6,10=12,6
+tiled,3,0,,27
+tiled,3,3,4=18,9
+tiled,3,3,5=18,9
+tiled,3,4,5=-18,9
+tiled,3,4,7=-18,9
+tiled,3,6,8=18,9
+tiled,3,6,10=18,9
+tiled,4,0,,36
+tiled,4,3,4=24,12
+tiled,4,3,5=24,12
+tiled,4,4,5=-24,12
+tiled,4,4,7=-24,12
+tiled,4,6,8=24,12
+tiled,4,6,10=24,12
+tiled,5,0,,45
+tiled,5,3,4=30,15
+tiled,5,3,5=30,15
+tiled,5,4,5=-30,15
+tiled,5,4,7=-30,15
+tiled,5,6,8=30,15
+tiled,5,6,10=30,15
+tiled,6,0,,54
+tiled,6,3,4=36,18
+tiled,6,3,5=36,18
+tiled,6,4,5=-36,18
+tiled,6,4,7=-36,18
+tiled,6,6,8=36,18
+tiled,6,6,10=36,18
+tiled,7,0,,63
+tiled,7,3,4=42,21
+tiled,7,3,5=42,21
+tiled,7,4,5=-42,21
+tiled,7,4,7=-42,21
+tiled,7,6,8=42,21
+tiled,7,6,10=42,21
+tiled,8,0,,72
+tiled,8,3,4=48,24
+tiled,8,3,5=48,24
+tiled,8,4,5=-48,24
+tiled,8,4,7=-48,24
+tiled,8,6,8=48,24
+tiled,8,6,10=48,24
+tiled,9,0,,81
+tiled,9,3,4=54,27
+tiled,9,3,5=54,27
+tiled,9,4,5=-54,27
+tiled,9,4,7=-54,27
+tiled,9,6,8=54,27
+tiled,9,6,10=54,27
+tiled,10,0,,90
+tiled,10,3,4=60,30
+tiled,10,3,5=60,30
+tiled,10,4,5=-60,30
+tiled,10,4,7=-60,30
+tiled,10,6,8=60,30
+tiled,10,6,10=60,30
+tiled,11,0,,99
+tiled,11,3,4=66,33
+tiled,11,3,5=66,33
+tiled,11,4,5=-66,33
+tiled,11,4,7=-66,33
+tiled,11,6,8=66,33
+tiled,11,6,10=66,33
+tiled,12,0,,108
+tiled,12,3,4=72,36
+tiled,12,3,5=72,36
+tiled,12,4,5=-72,36
+tiled,12,4,7=-72,36
+tiled,12,6,8=72,36
+tiled,12,6,10=72,36

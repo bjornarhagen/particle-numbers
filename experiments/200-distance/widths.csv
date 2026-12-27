@@ -1,0 +1,17 @@
+method,profile,tick,distance,spacing
+prior,unit,2100,944,22
+prior,unit,6000,2617,48
+prior,pulse,2100,932,22
+prior,pulse,6000,2606,48
+rounded,unit,2100,941,22
+rounded,unit,6000,2611,48
+rounded,pulse,2100,930,22
+rounded,pulse,6000,2599,48
+square,unit,2100,904,22
+square,unit,6000,2505,47
+square,pulse,2100,893,21
+square,pulse,6000,2493,46
+damped,unit,2100,902,22
+damped,unit,6000,2498,47
+damped,pulse,2100,890,21
+damped,pulse,6000,2487,46

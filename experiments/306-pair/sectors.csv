@@ -1,0 +1,10 @@
+test,grid,pairs,all_integers,three_first,clockwise_first,unresolved
+point,all,402,232,137,0,33
+point,even,201,116,68,0,17
+point,odd,201,116,69,0,16
+cell,all,402,208,132,0,62
+cell,even,201,104,66,0,31
+cell,odd,201,104,66,0,31
+padded,all,402,186,125,0,91
+padded,even,201,92,63,0,46
+padded,odd,201,94,62,0,45

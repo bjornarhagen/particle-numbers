@@ -1,0 +1,9 @@
+name,minus,zero,plus,two_nodes,four_nodes,in_range
+pair+,364,726,364,264,12,1
+pair-,364,726,364,264,12,1
+omega+,364,726,364,264,12,1
+omega-,364,726,364,264,12,1
+pair+rot,320,1034,320,48,8,1
+pair-rot,320,1034,320,48,8,1
+omega+rot,320,1034,320,48,8,1
+omega-rot,320,1034,320,48,8,1

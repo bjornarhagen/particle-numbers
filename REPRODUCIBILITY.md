@@ -1,0 +1,351 @@
+# Reproducing Particle Numbers
+
+[Overview](README.md) · [Study index](EXPERIMENTS.md) · [What is included](ATTRIBUTION.md#data-omissions)
+
+Run commands from the project root. To watch the offline replay, open [index.html](experiments/03-twist/index.html) in a local browser with [traces.js](experiments/03-twist/traces.js) in the same folder. No server or Python installation is needed for the replay.
+
+## Two small checks
+
+With Python 3.12, both commands below use the standard library.
+
+```sh
+python3 -B verify.py --quick
+python3 -B run.py 291
+```
+
+The first reads saved data. Look for 02 and 03 in its output. It checks two reconstructed mergers, the 432 starting lengths, three mesh sizes, paired disturbances and replay endpoints. It does not re-integrate the wave equations. The second generates three tables in a new folder under `build/`. Compare its `twins.csv`, `views.csv` and `bounds.csv` with [the originals](experiments/291-eyes/). The runner prints the directory it used.
+
+## Check the saved results
+
+The reference environment used Python 3.12 and NumPy 2.3.5. Allow substantial time for all 642 checks. Some individual studies take several minutes on one core and may print nothing while they run. Use a Python 3.12 installation for `python3` below.
+
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -B verify.py
+```
+
+Run without `-O` and leave `PYTHONOPTIMIZE` unset. A nonzero exit status indicates a failed check or runtime error. After the last check the program prints a summary for **642 studies**, including the model parts of 141 and 164. The runner explicitly skips 62, 64, 215, 219, 220 and 223. These have [source notes only](ATTRIBUTION.md#data-omissions). The edition also reconstructs the ordering in [80](experiments/80-pairs/), calculates its own starting heights in [105](experiments/105-spectral/#public-reproduction) and uses a rounded model mass in [235](experiments/235-sound/).
+
+The checks can succeed when a forecast failed. They check that the records agree with calculations or assertions in the code. Some rely on summaries of earlier trajectories. See [longer replays](#longer-replays) for additional work needed to check those premises. Neither a passing check nor a formal lemma verifies an entire study.
+
+## Regenerate a study
+
+Use `python run.py N` with an included study number from 1 to 648. The runner stages source and required earlier inputs in a fresh directory. The files in `experiments/` are the reference copy. **Running a study driver directly inside that copy can overwrite its tables.** Different processors, compilers and resolutions can change floating-point results. Compare outcomes using the tolerances in the study. Many checkers read their own neighboring files, so the root check still tests the saved copy after you generate a new one.
+
+Compiled examples require a C99 or C++17 compiler as applicable. On macOS the Command Line Tools provide these. For the loop example, run the following in the activated environment.
+
+```sh
+WORKERS=2 python run.py 3
+```
+
+This run starts with the supplied lengths, so it does not need to regenerate the three-dimensional boxes first. Look at the new `results.csv` and open the new `index.html` for the regenerated traces. The optional chart script uses Matplotlib. Larger studies can require substantial memory, storage and time. Where supported, set `WORKERS=1` to reduce parallelism.
+
+## Examples by topic
+
+The commands below are a menu. Use the [index](EXPERIMENTS.md) for the full list.
+
+
+### Angles and turning
+
+Try `python run.py 291` to find a prime and a composite that can give the same arrow readings. Then use `python run.py 292` to see how a prepared interference pattern can distinguish primes from composites. Both use the Python standard library. For the [turn forecast](experiments/293-forecast/), `python run.py 293` uses bounds from two earlier waves. Their full checks are listed below under 156 and 167.
+
+Run `python run.py 297` for the [square detector](experiments/297-square/). To see what can happen [between reliable winding readings](experiments/299-transient/), use `python run.py 299` and `python -B experiments/299-transient/check.py --details`. The incoming waves use estimates from 156 and 168.
+
+Try `python run.py 302` for the [Fibonacci camera](experiments/302-scales/) or `python run.py 304` for a [square test with uneven turning](experiments/304-spectrum/). Run `python run.py 306` to see [which turn counts are possible](experiments/306-pair/) using the saved bounds from 299.
+
+Run `python run.py 307` to compare [two launches of the same arrows](experiments/307-forcing/). Then try `python run.py 310` for the [bounds on their final directions](experiments/310-settled/). For the [midpoint between reliable readings](experiments/309-clock/), `python run.py 309` uses the same bounds from 299 as 306.
+
+Run `python run.py 312` for the [full timing map](experiments/312-regions/) using the saved trajectories of 156 and 168. Try `python run.py 313` for the [correction to 307](experiments/313-correction/) or `python run.py 314` to [check a sum with three waves](experiments/314-add/).
+
+Try `python run.py 315` for the [push that sends the final arrow up](experiments/315-tipping/) or `python run.py 317` for a [sum check in one release](experiments/317-single/). Run `python run.py 316` for the [four boundaries of the timing map](experiments/316-boundary/). The full verification of 316 includes the replays of 156, 168 and 316 below.
+
+Run `python run.py 318` to see [how a simple prime test scores 92.50%](experiments/318-screen/) on one population and 50% on another. Use `python run.py 319` to [catch turns repeatedly disappearing and returning](experiments/319-switches/) or `python run.py 320` to [find a new range of answers by changing the time of observation](experiments/320-moving/). The last calculation uses the verified trajectories through 316.
+
+Try `python run.py 321` to see [when one noisy angle reveals a count](experiments/321-noise/) or `python run.py 324` to [test cameras with finite precision](experiments/324-bins/). Both use the Python standard library. Run `python run.py 322` to [measure why turns change early](experiments/322-drift/) using NumPy and the speed bounds of 315. Use `python run.py 323` to [check the exact instants of change](experiments/323-transition/) using the trajectories and root bounds of 320.
+
+Use `python run.py 325` to [compare two opposite changes in launch speed](experiments/325-asymmetry/) with NumPy and the bounds of 315. Run `python run.py 326` to [check which cycles have a guaranteed timing map](experiments/326-uniform/) at selected offsets using 312, 316 and 323. Run `python run.py 327` to [choose a time that stores a list of answers](experiments/327-retune/). Both 326 and 327 use standard Python. Try `python run.py 328` to [read a count by separating alternate bits](experiments/328-packing/) with NumPy.
+
+Run `python run.py 329` to [compare readings at an unknown radius](experiments/329-radius/) or `python run.py 331` to [test long waits on the screened prime problem](experiments/331-waits/). Try `python run.py 330` to [bound how long an extra turn can remain possible](experiments/330-energy/) or `python run.py 332` to [tell which of two steady waves makes more turns](experiments/332-order/). All four use standard Python.
+
+Run `python run.py 333` to [choose the radius by tossing coins](experiments/333-coins/) or `python run.py 335` to [read the count from one spot](experiments/335-precision/). Try `python run.py 334` to [bound the advantage over guessing on screened primes](experiments/334-rate/) or `python run.py 336` to [compare two waves that turn unevenly](experiments/336-current/). All four use standard Python.
+
+Run `python run.py 337` to [choose the second reading after seeing the first](experiments/337-second/) or `python run.py 338` to [check a proposed product in a wave movie](experiments/338-product/). Try `python run.py 339` to [measure the extra cost of changing the count near a tick](experiments/339-neartick/) or `python run.py 340` to [aim a binary detector at both ends of an interval](experiments/340-aim/). All four use standard Python.
+
+Run `python run.py 341` to [compare fixed and adaptive reading budgets](experiments/341-budget/), `python run.py 342` to [speed up a product check with several waves](experiments/342-layers/) or `python run.py 343` to [price several changes in winding near a tick](experiments/343-loops/). All three use standard Python.
+
+Run `python run.py 344` to [check a product at radius one](experiments/344-carriers/), `python run.py 345` to [store a list of answers in the clock setting](experiments/345-unitclock/) or `python run.py 346` to [bound the fastest check with two pairs of waves](experiments/346-shifts/). All three use standard Python.
+
+Try `python run.py 347` to [write a list of answers into short movies](experiments/347-wiring/) or `python run.py 348` to [recognize Fibonacci numbers from two directions](experiments/348-golden/). Both use standard Python.
+
+Run `python run.py 349` to [track the sharp launches of 171 along their traveling edges](experiments/349-diamonds/). This needs a C++17 compiler with signed 128-bit integers such as GCC or Clang. The default check uses standard Python. For a full rerun and comparison use `python -B check.py --replay` in the printed build folder.
+
+Try `python run.py 350` for the [screened prime test with perfect brightness comparisons](experiments/350-signs/). It uses standard Python.
+
+Run `python run.py 351` for the [continuum check on both 72-block launches](experiments/351-pulses/). The default check relies on saved error maxima and terminal traces. A full comparison needs a C++17 compiler as in 349. Run `python -B check.py --replay --details` from the new build folder, or follow the [instructions to check the saved tables](experiments/351-pulses/#how-to-check-the-result).
+
+Use `python run.py 352` for the [challenge of recognizing all squares](experiments/352-powers/). Try `python run.py 353` to [find powers in a known block](experiments/353-root/) and `python run.py 354` to [cover wider blocks](experiments/354-quadrature/). All three use standard Python.
+
+Run `python run.py 355` to [bound the energy needed to escape a turn](experiments/355-dip/) or `python run.py 356` to [measure the value of a block hint](experiments/356-blocks/). Try `python run.py 357` to [count turns from brightness](experiments/357-bright/) and `python run.py 358` to [compare two local movies with three readings](experiments/358-pairs/). All four use standard Python.
+
+### Counting with limited readings
+
+Try `python run.py 359` for [opposite kicks at the same dip](experiments/359-kicks/) or `python run.py 361` to [count turns in one photograph](experiments/361-disks/). Run `python run.py 360` to [compare block and mark readings](experiments/360-marks/) and `python run.py 362` to [optimize one look over all positions](experiments/362-arcs/). All four use standard Python.
+
+Try `python run.py 363` to [recognize every second Fibonacci term](experiments/363-oneangle/) or `python run.py 365` to [choose where to look after the first answer](experiments/365-looks/). Run `python run.py 364` to [compare photon budgets for three and four turns](experiments/364-photons/) or `python run.py 366` to [bound the wait for a turn to disappear](experiments/366-escape/). All four use standard Python.
+
+Run `python run.py 367` to [bound the photon cost for a cloud of known size](experiments/367-extent/) or `python run.py 368` to [test a perfect fit on new lists](experiments/368-transfer/). Try `python run.py 369` to [predict the fate of a turn from a local reading](experiments/369-mode/) or `python run.py 370` to [find the closest false counts](experiments/370-records/). All four use standard Python.
+
+Try `python run.py 371` to [choose a frame of a moving wave](experiments/371-frames/) or `python run.py 374` to [find one grid for two lists](experiments/374-frontier/). Run `python run.py 372` to [test a kick with no initial motion in the growing direction](experiments/372-tangent/) or `python run.py 373` to [find exactly what a local camera misses](experiments/373-span/). All four use standard Python.
+
+Use standard Python for `python run.py 375` to [estimate the photon cost of a larger cloud](experiments/375-sharp/), `python run.py 376` to [compare growing motions on repeated dips](experiments/376-periods/) or `python run.py 377` to [try a perfect movie frame on new counts](experiments/377-clockfit/). Run `python run.py 378` to [search for a turn hidden from two cameras](experiments/378-screenwaves/). This search needs a C++17 compiler. Its independent check uses NumPy.
+
+Use standard Python for `python run.py 379` to [compare the fastest motions on longer rings](experiments/379-fastest/) or `python run.py 380` to [combine launch grids into one noisy reading](experiments/380-grids/).
+
+Run `python run.py 381` for a [continuum check of the permanent counts hidden from two cameras](experiments/381-twomovies/). This needs a C++17 compiler as in 351. The default check uses saved error maxima and final traces. For a full comparison run `python -B check.py --replay --details` in the new build folder or [replay against the originals](experiments/381-twomovies/#how-to-check).
+
+Try `python run.py 382` to [find when alternation loses](experiments/382-transition/) or `python run.py 383` to [blur the launch grids](experiments/383-blur/). Run `python run.py 384` to [measure the effect of a misplaced rotation axis](experiments/384-rotate/) or `python run.py 385` to [divide the same photons among more readings](experiments/385-counts/). All four use standard Python.
+
+With standard Python, use `python run.py 386` to [locate the critical dip](experiments/386-crossing/) or `python run.py 389` to [compare different ring sizes](experiments/389-switches/). Run `python run.py 388` to [find the six-view rule](experiments/388-cameras/). Try `python run.py 387` to [choose where to read three signs](experiments/387-arrows/) and `python run.py 390` to [check the comparison of complete answer sequences](experiments/390-projections/).
+
+With standard Python, try `python run.py 391` for [what 137° of angle uncertainty hides](experiments/391-jitter/), `python run.py 392` for [when one of two dips reverses](experiments/392-crossover/) or `python run.py 393` for [the number of sites needed to sort primes](experiments/393-gaps/).
+
+Run `python run.py 394` to [read a sign from two individually fair answers](experiments/394-shared/). A third answer added nothing with four phase directions. After scoring, the [unrestricted calculation](experiments/394-shared/README.md#best-possible-with-three-looks) showed that 45° directions chosen from earlier answers can raise the score from 75% to about 85.36%. Try `python run.py 396` for [the cost of recovering every bit of a count](experiments/396-capacity/).
+
+Run `python run.py 395` for [two unequal dips that leave one turn](experiments/395-oneleft/). The default check uses saved bounds and endpoints. **Full verification requires** `python -B experiments/395-oneleft/check.py --details` to audit the launch, every join and all 160 polynomials. These three studies use standard Python.
+
+With standard Python, try `python run.py 397` for [the cost of a perfect prime label](experiments/397-splits/) or `python run.py 398` for [why adding 257 costs sixteen extra sites](experiments/398-sorter/).
+
+Run `python run.py 399` to [count every crossing in 395](experiments/399-singlezero/). Exactly one occurs, near time 1.25196921683222. The default check assumes the recorded center values and derivative data. **Full verification requires both** `python -B experiments/395-oneleft/check.py --details` and `python -B experiments/399-singlezero/check.py --details`. These use standard Python.
+
+Run `python run.py 400` to see how [a sorter can score 47/48](experiments/400-ports/) while always getting 257 wrong. Use `python run.py 401` for [how far the sites can move](experiments/401-unique/) when every allowed count must have a small chance of error. Both use standard Python.
+
+Run `python run.py 402` to [follow the growth of an imbalance](experiments/402-branch/) between two dips. Then use `python run.py 405` for [the crossing that leaves one turn](experiments/405-slip/). This uses the saved starting data of 402. **Full verification requires** the check of 402 in `python verify.py` and `python -B experiments/405-slip/check.py --details` to audit the steps, errors and crossing.
+
+Use `python run.py 403` to check [how groups of sites interact](experiments/403-walks/), `python run.py 404` to [read a sign with 90% accuracy](experiments/404-four/) or `python run.py 406` to [test the lamp on 19 and 49](experiments/406-shells/). All five studies use standard Python.
+
+Run `python run.py 407` to see why [a fifth reading changes the best strategy](experiments/407-blind/). Try `python run.py 408` for [how one lost turn can hide extra crossings](experiments/408-peaks/), using [the verified bounds of 405](experiments/405-slip/README.md#reproduce). Run `python run.py 409` for [the limits of the four-square lamp](experiments/409-steady/). All three use standard Python.
+
+Run `python run.py 410` for [what lies between one and two surviving turns](experiments/410-boundaries/), `python run.py 411` for [the cost of a lamp that tolerates uneven turning](experiments/411-filter/) or `python run.py 412` for [how two running totals improve a sign test](experiments/412-exponent/). All three use standard Python.
+
+Run `python run.py 413` to [test whether a number is a sum of three squares](experiments/413-shellgame/), `python run.py 414` to [measure the extra wait near a change of winding](experiments/414-delays/) or `python run.py 415` to [compare fixed and adaptive angle readings](experiments/415-lifts/). All three use standard Python.
+
+Run `python run.py 416` to [time a certain prime decision](experiments/416-timing/), `python run.py 417` to [follow a two-turn dip inward](experiments/417-inbound/) or `python run.py 418` to [reduce the number of sweeps in a prime lamp](experiments/418-polynomial/). All three use standard Python.
+
+Run `python run.py 419` to see [why one turn survives](experiments/419-oneturn/). The default check uses saved bounds. **Full verification requires** the check of 417 in `python verify.py` and `python -B experiments/419-oneturn/check.py --details`. Try `python run.py 420` to [compare two ways out of a standing wave](experiments/420-exits/) or `python run.py 421` for [a single light without separate channels](experiments/421-power/). All three use standard Python.
+
+Run `python run.py 422` to [bound the number of switches](experiments/422-counting/), `python run.py 423` to [read parity from opposite arrows](experiments/423-diameters/) or `python run.py 424` to [find the speed limit for one light](experiments/424-threshold/). All three use standard Python.
+
+Run `python run.py 425` to [prepare a reusable filter](experiments/425-doubling/), `python run.py 426` to [read a remainder](experiments/426-residues/) or `python run.py 427` to [track the shift of a simple switch](experiments/427-drift/). All three use standard Python. Run 427 uses the saved modes and solver of 402.
+
+Run `python run.py 428` for the [average step](experiments/428-neighbors/), `python run.py 429` to [compare two competing pushes](experiments/429-weights/) or `python run.py 430` to [bracket a switch from two turns to one](experiments/430-bracket/). All three use standard Python. Run 429 uses 402 and 427. Run 430 uses 395 and 429. Its default check uses saved residuals and endpoints. **Full verification requires** the checks through 429 in `python verify.py` and `python -B experiments/430-bracket/check.py --details` to replay all 384 steps.
+
+Run `python run.py 431` to [compare interleaved triangles](experiments/431-oddcycles/), `python run.py 432` for [two step averages](experiments/432-harmonics/) or `python run.py 433` for [a ring with a dim half](experiments/433-amplitudes/). Each uses standard Python and needs no prior tables.
+
+Run `python run.py 434` for the [finite preparation bounds](experiments/434-finite/), `python run.py 435` to [compare useful harmonics](experiments/435-staircase/) or `python run.py 436` to [test errors at dim sites](experiments/436-noisy/). Each uses standard Python and needs no prior tables. The wave conclusions in 434 also rely on 429 and the full replay of 430 above.
+
+Run `python run.py 437` for the [cost of changing the outcome](experiments/437-distance/), `python run.py 438` for [four averages at 400 sites](experiments/438-bandwidth/) or `python run.py 439` to [follow the bright stretch](experiments/439-together/). Each uses standard Python. Run 437 reads the coefficients from 427. Its wave conclusions also use 434 and the full replay of 430.
+
+### Timing and precision
+
+Run `python run.py 440` for the [half-weight motion](experiments/440-midpoint/), `python run.py 441` to [allow a full turn in one step](experiments/441-seam/) or `python run.py 442` to [compare speed limits near half](experiments/442-halfstep/). Each uses standard Python. Run 440 uses the tables from 402 and 427 and code from 402 and 429.
+
+Run `python run.py 443` for the [outcome at equal weights](experiments/443-equal/), `python run.py 444` for [three averages on 400 sites](experiments/444-sines/) or `python run.py 445` to [choose directions by length](experiments/445-sparse/). Each uses standard Python. Run 443 reads the state from 440 and uses code from 395 and 430. For the full check of its 352 steps use `python -B experiments/443-equal/check.py --details`.
+
+Run `python run.py 446` for the [early maximum](experiments/446-maximum/), `python run.py 447` to [move the sites](experiments/447-sites/), `python run.py 448` for the [three-direction rule](experiments/448-fourpoints/) or `python run.py 449` for the [single late crossing](experiments/449-latezero/). All four use standard Python. Run 446 reads tables from 427 and 443. Run 447 uses code from 444. Run 449 uses code from 395 and 399 and tables from 440 and 443. Its full check requires `python -B experiments/449-latezero/check.py --details` and the earlier full checks of 440 and 443.
+
+Run `python run.py 450` for [one returning pulse](experiments/450-evolution/) and `python run.py 453` for [two powers of its signal](experiments/453-twoorders/). Compare the [Fibonacci clock](experiments/451-fibclock/) in `python run.py 451` with the [Pell clock](experiments/454-pelltime/) in `python run.py 454`. Try `python run.py 452` for [one brightness](experiments/452-native/), `python run.py 455` for [which times work](experiments/455-onlytime/) and `python run.py 456` for the [phase ripple](experiments/456-ripple/). All seven use standard Python.
+
+With standard Python, run `python run.py 457` for [where the flash survives](experiments/457-nodes/), `python run.py 458` for [how to locate the pair](experiments/458-compass/) or `python run.py 459` to [recover the count from neighboring peaks](experiments/459-spectrum/).
+
+Try `python run.py 460` for [both ends of a diameter](experiments/460-opposites/), `python run.py 461` for [six fixed brightness readings](experiments/461-sixsites/), `python run.py 462` for [five arrows at a time](experiments/462-sparse/) and `python run.py 463` for [two counts that look alike](experiments/463-masking/). All four use standard Python.
+
+With standard Python, try `python run.py 464` for [the height difference](experiments/464-heights/), `python run.py 465` for [two almost identical pictures](experiments/465-twins/), `python run.py 466` for [ripples with a frequency limit](experiments/466-bands/) and `python run.py 467` for [when the larger count is Fibonacci](experiments/467-third/).
+
+Run `python run.py 468` for [five cameras on a ring](experiments/468-grid/), `python run.py 469` for [three frames](experiments/469-movie/), `python run.py 470` for [prime and even counts](experiments/470-turns/) and `python run.py 471` for [one early frame](experiments/471-early/). All four use standard Python.
+
+Try `python run.py 472` for [one turn to a million](experiments/472-ceiling/), `python run.py 473` for [first drop times](experiments/473-trigger/), `python run.py 474` for [a limit on noisy snapshots](experiments/474-aliases/) and `python run.py 475` for [zero versus one](experiments/475-zero/).
+
+Compare `python run.py 476` for [halving the time](experiments/476-triangle/), `python run.py 477` for [waiting for drift](experiments/477-strobe/) and `python run.py 478` for [searching for a peak](experiments/478-peaks/). For weighted exposures use `python run.py 479` to [estimate the range](experiments/479-exposure/) and `python run.py 480` to [read the count](experiments/480-shutter/). Experiments 472 through 480 use standard Python.
+
+Try `python run.py 481` for [two timed drops](experiments/481-ratio/) or `python run.py 482` for [the first peak](experiments/482-height/). Use `python run.py 483` to [compare clocks](experiments/483-drift/), `python run.py 484` for [fading peaks](experiments/484-pace/) and `python run.py 485` for [one camera](experiments/485-lap/).
+
+Run `python run.py 486` for [unknown damping](experiments/486-gain/), `python run.py 487` for [small counts](experiments/487-small/), `python run.py 488` for [the Fibonacci test](experiments/488-marker/) or `python run.py 489` for [remapping brightness](experiments/489-order/). Experiments 481 through 489 use standard Python.
+
+Try `python run.py 490` for [one mark with ripples](experiments/490-ripples/) or `python run.py 491` for [marker errors](experiments/491-tolerance/). Use `python run.py 492` to [search for failures](experiments/492-break/) and `python run.py 493` to [check the five-turn example](experiments/493-witness/).
+
+Use `python run.py 494` for [three calibrated levels](experiments/494-gates/) or `python run.py 495` for [opposite cameras and Fibonacci](experiments/495-opposite/). Try `python run.py 496` for [subtracting the spatial mean](experiments/496-subtract/) and `python run.py 497` for [rechecking the five-turn case](experiments/497-repair/). Experiments 492 and 496 use NumPy. The other six in 490–497 use standard Python.
+
+Run `python run.py 498` for [different ripple frequencies](experiments/498-sidebands/) with NumPy, or `python run.py 501` for the [continuous wave check](experiments/501-slow/). Use `python run.py 499` for [three derivative probes](experiments/499-array/) and `python run.py 500` for [four peak heights](experiments/500-placement/).
+
+Try `python run.py 502` for [arbitrary pairs of sites](experiments/502-pairs/), `python run.py 503` for [one wide sensor](experiments/503-aperture/) and `python run.py 504` for [two frames](experiments/504-frames/). Experiments 499–504 use standard Python.
+
+Run `python run.py 505` for [a shared set of four heights](experiments/505-overlap/), `python run.py 506` for [the phase estimate](experiments/506-separation/) or `python run.py 507` for [how the spacing helps twice](experiments/507-spacing/).
+
+Use `python run.py 508` for [a third height](experiments/508-reflect/), `python run.py 509` for [one peak per marker](experiments/509-singletons/), `python run.py 510` for [the quarter lap](experiments/510-quarter/) and `python run.py 511` for [closer cameras](experiments/511-margin/). Experiments 505–511 use standard Python.
+
+Try `python run.py 512` for [moving the brightness mark](experiments/512-window/), `python run.py 513` for [indistinguishable reports](experiments/513-mimic/) and `python run.py 514` for [the quarter-lap error limit](experiments/514-tolerance/).
+
+Run `python run.py 515` for [two peaks farther apart](experiments/515-stride/), `python run.py 516` for [a block of peaks](experiments/516-block/), `python run.py 517` for [noise at an earlier mark](experiments/517-detune/) or `python run.py 518` for [a continuous range of marks](experiments/518-band/). Experiments 512–518 use standard Python.
+
+Run `python run.py 519` for [one counting error](experiments/519-split/), `python run.py 520` for [two identical heights](experiments/520-slip/) or `python run.py 521` for [different fractions of the wait](experiments/521-alias/).
+
+Use `python run.py 522` for [many counting errors](experiments/522-many/), `python run.py 523` for [a limit on correction](experiments/523-ceiling/), `python run.py 524` for [a short label](experiments/524-label/), `python run.py 525` for [the golden angle](experiments/525-golden/) or `python run.py 526` for [the limit near ten million turns](experiments/526-boundary/). Experiments 519–526 use standard Python.
+
+Use `python run.py 527` for [a start one peak off](experiments/527-anchor/), `python run.py 528` for [a fixed gain error](experiments/528-gain/), `python run.py 529` for [a false stored height](experiments/529-false/) or `python run.py 530` for [calibration at launch](experiments/530-affine/).
+
+Use `python run.py 531` for [an unknown starting peak](experiments/531-pilot/), `python run.py 532` for [a false reading before the countdown](experiments/532-trigger/) or `python run.py 533` for [the damped wave through successive swings](experiments/533-swings/).
+
+Use `python run.py 534` for [a longer wait](experiments/534-timing/), `python run.py 535` for [the limits of choosing the final height](experiments/535-limits/), `python run.py 536` for [the last visible peak](experiments/536-visibility/) or `python run.py 537` for [choosing among three pairs](experiments/537-choice/).
+
+Use `python run.py 538` for [the full train of peaks](experiments/538-horizon/), `python run.py 539` for [two adjacent starts](experiments/539-adjacent/), `python run.py 540` for [late returns](experiments/540-tail/), `python run.py 541` for [an independent numerical test of the wave response](experiments/541-response/) or `python run.py 542` for [rounding during delivery](experiments/542-rounding/).
+
+Use `python run.py 543` for [a causal camera](experiments/543-causal/), `python run.py 544` for [a quantum eraser](experiments/544-eraser/), `python run.py 545` for [classical detector waves](experiments/545-detector/), `python run.py 546` for [storage in winding modes](experiments/546-density/) or `python run.py 547` for [the CHSH comparison](experiments/547-settings/).
+
+Use `python run.py 548` for [the pilot limit](experiments/548-pilot/), `python run.py 549` for [convolution](experiments/549-mixing/), `python run.py 550` for [the oscillator decision](experiments/550-latch/), `python run.py 551` for [a traveling detector](experiments/551-packets/) or `python run.py 552` for [interacting pairs and storage costs](experiments/552-bonds/).
+
+Use `python run.py 553` for [an eraser in spatial modes](experiments/553-coherent/), `python run.py 554` for [finite camera precision](experiments/554-precision/), `python run.py 555` for [traveling convolution inputs](experiments/555-transport/), `python run.py 556` for [the sign of two pulses](experiments/556-parity/) or `python run.py 557` for [joint output powers](experiments/557-ports/).
+
+### Interacting waves and memory
+
+Use `python run.py 558` for [a stream of discrete frames](experiments/558-frames/), `python run.py 559` for [recovery from sparse samples](experiments/559-inverse/), `python run.py 560` for [the calibrated detector](experiments/560-reference/), `python run.py 561` for [multiple quantum records](experiments/561-records/) or `python run.py 562` for [the halfway decision](experiments/562-early/).
+
+Use `python run.py 563` for [separate and joint erasers](experiments/563-access/), `python run.py 564` for [three detector readings](experiments/564-curvature/), `python run.py 565` for [release and reversal](experiments/565-release/) or `python run.py 566` for [the detector’s conserved quantities](experiments/566-invariants/).
+
+Use `python run.py 567` for [the traveling detector](experiments/567-relay/), `python run.py 568` for [one release clock](experiments/568-shared/) or `python run.py 569` for [the two-time crossing](experiments/569-certificate/).
+
+Use `python run.py 570` for [two separated interactions](experiments/570-corridor/), `python run.py 571` for [detector strength](experiments/571-joint/), `python run.py 572` for [a third input sign](experiments/572-parity/) or `python run.py 573` for [the energy distribution](experiments/573-centroid/).
+
+Use `python run.py 574` for [a shared crossing](experiments/574-coincidence/), `python run.py 575` for [the common-time proof](experiments/575-enclosure/) or `python run.py 576` for [a new receiver](experiments/576-receiver/).
+
+Use `python run.py 577` for [two threshold tests](experiments/577-threshold/), `python run.py 578` for [six exclusions](experiments/578-exclusion/) or `python run.py 579` for [the precision of the extra bit](experiments/579-moment/).
+
+Use `python run.py 580` for [changing the launch](experiments/580-origins/), `python run.py 581` for [receiver energy and momentum](experiments/581-output/), `python run.py 582` for [the energy of a short interaction](experiments/582-quartic/) or `python run.py 583` for [calibration by charge](experiments/583-offset/).
+
+Use `python run.py 584` for [the effect of a longer flight](experiments/584-delay/) or `python run.py 585` for [bounds on a reversal](experiments/585-reversal/).
+
+Use `python run.py 586` for [the energy change](experiments/586-changes/), `python run.py 587` for [a traveling record](experiments/587-cascade/), `python run.py 588` for [hidden angles](experiments/588-identity/) or `python run.py 589` for [three distinct ties](experiments/589-slope/).
+
+Use `python run.py 590` for [a returning signal](experiments/590-echo/), `python run.py 591` for [intensity derivatives](experiments/591-phases/), `python run.py 592` for [quantum phase references](experiments/592-references/) or `python run.py 593` for [a six-link chain](experiments/593-stages/).
+
+Use `python run.py 594` for [a clock that pays for contact](experiments/594-clockwork/), `python run.py 595` for [weak receivers](experiments/595-kernel/), `python run.py 596` for [loss of synchrony](experiments/596-rhythm/) or `python run.py 597` for [a quarter-lap wait](experiments/597-horizon/).
+
+Use `python run.py 598` for [localized oscillations](experiments/598-trapped/), `python run.py 599` for [one real receiver](experiments/599-fronts/), `python run.py 600` for [two rhythms](experiments/600-beats/) or `python run.py 601` for [scattered pulses](experiments/601-scatter/).
+
+Use `python run.py 602` for [a linear mirror](experiments/602-mirror/), `python run.py 603` for [uncertain timing](experiments/603-trigger/), `python run.py 604` for [finite resolution](experiments/604-resolution/) or `python run.py 605` for [the 512-peak bound](experiments/605-counter/).
+
+Use `python run.py 606` for [a phase reference](experiments/606-compass/), `python run.py 607` for [one patterned profile](experiments/607-pattern/), `python run.py 608` for [a majority vote](experiments/608-majority/) or `python run.py 609` for [a product of two signs](experiments/609-product/).
+
+Use `python run.py 610` for [resonant growth](experiments/610-resonance/), `python run.py 611` for [equal input energies](experiments/611-star/), `python run.py 612` for [fewer sensor sites](experiments/612-edge/) or `python run.py 613` for [the time to reversal](experiments/613-escape/).
+
+Use `python run.py 614` for [a fourth wave](experiments/614-relay/), `python run.py 615` for [a tuned launch](experiments/615-tuning/) or `python run.py 616` for [timing and noise margins](experiments/616-margin/).
+
+Use `python run.py 617` for [the cost of a longer path](experiments/617-distance/), `python run.py 618` for [the direction of the returning wave](experiments/618-turn/), `python run.py 619` for [a single intensity movie](experiments/619-movie/) or `python run.py 620` for [the limits of permanent memory](experiments/620-latch/).
+
+Use `python run.py 621` to see [which receivers can miss the rotation](experiments/621-offset/).
+
+Use `python run.py 622` to [calibrate the counter](experiments/622-calibration/) and `python run.py 625` to [compare eight rhythms](experiments/625-ratios/).
+Try `python run.py 630` for the [exact repeat](experiments/630-return/). Its independent check can take several minutes.
+Use `python run.py 632` to [compare an unfamiliar intensity to a fresh signal](experiments/632-contrast/). See [the calibration guide](CALIBRATION.md) for the timing controls and the fixed spatial experiment.
+
+Use `python run.py 637` to [audit the old decisions](experiments/637-audit/), `python run.py 639` to [try a weaker third pulse](experiments/639-copy/) and `python run.py 641` to [replace it with a reflection](experiments/641-echoes/). See [what the observer computes](OBSERVER_AUDIT.md) for the controls that expose broken models.
+
+### Other starting points
+
+Use `python run.py 97` to compare exact and rounded ring readings or `python run.py 100` to follow the memory step by step. To check the saved projection measurements without repeating the long simulation, run `python -B experiments/93-shadows/check.py --details`. The larger 3D boxes need several gigabytes of memory. Regenerating all the timing, collision and long-time radiation studies can take hours.
+
+Try `python run.py 272` for the [adaptive spin measurements](experiments/272-adaptive/) or `python run.py 275` for the [movie of a ring](experiments/275-movie/). Both use the Python standard library. To check the saved examples, run `python -B experiments/272-adaptive/check.py --details` or `python -B experiments/275-movie/check.py --details`.
+
+Try `python run.py 285` for the [two-photon example](experiments/285-cascade/). Its [independent check](experiments/285-cascade/check.py) compares the polarization readings with the turn of the original wave. The [head-on collision](experiments/281-centre/) in `python run.py 281` uses NumPy. To repeat the calculation with a second solver, use the separate replay listed below.
+
+## Longer replays
+
+<details>
+<summary>Additional replays for exact bounds and numerical comparisons</summary>
+
+To reconstruct the exact grid launches and continuum residuals from the first step, also run the independent checks below. These take longer.
+
+```sh
+python -B experiments/119-launch/check.py --replay
+python -B experiments/120-exact/check.py --replay
+python -B experiments/121-decks/check.py --replay
+python -B experiments/124-triples/check.py --replay
+python -B experiments/128-seven/check.py --replay
+python -B experiments/133-mesh/check.py --replay
+python -B experiments/136-approach/check.py --replay
+python -B experiments/139-contact/check.py --replay
+python -B experiments/142-hidden/check.py --replay
+python -B experiments/146-rebound/check.py --replay
+python -B experiments/148-mixed/check.py --replay
+python -B experiments/150-chains/check.py --replay
+python -B experiments/153-odd/check.py --replay
+python -B experiments/154-patterns/check.py --replay
+python -B experiments/155-stencil/check.py --replay
+python -B experiments/156-persist/check.py --replay
+python -B experiments/158-phase/check.py --replay
+python -B experiments/166-secant/check.py --replay
+python -B experiments/167-power/check.py --replay
+python -B experiments/168-scale/check.py --replay
+python -B experiments/176-edge/check.py --replay
+python -B experiments/183-slips/check.py --replay
+python -B experiments/184-longer/check.py --replay
+python -B experiments/185-disputed/check.py --replay
+python -B experiments/189-perturb/check.py --replay
+python -B experiments/191-midpoint/check.py --replay
+python -B experiments/199-imaginary/check.py --replay
+python -B experiments/203-packet/check.py --replay
+python -B experiments/206-clockwave/check.py --replay
+python -B experiments/213-symmetry/check.py --replay
+python -B experiments/246-critical/check.py --replay
+python -B experiments/248-global/check.py --replay
+python -B experiments/253-span/check.py --replay
+python -B experiments/257-correction/check.py --replay
+python -B experiments/269-asymmetric/check.py --replay
+```
+
+Several additional comparisons use floating-point arithmetic. Recompute their trajectories or measurements separately.
+
+```sh
+python -B experiments/138-refine/check.py --replay
+python -B experiments/144-mirror/check.py --replay
+python -B experiments/160-binary/check.py --replay
+python -B experiments/165-fold/check.py --replay
+python -B experiments/171-split/check.py --replay
+python -B experiments/175-modes/check.py --replay
+python -B experiments/177-ramps/check.py --replay
+python -B experiments/179-gain/check.py --replay
+python -B experiments/182-saddle/check.py --replay
+python -B experiments/187-transfer/check.py --replay
+python -B experiments/190-return/check.py --replay
+python -B experiments/241-branch/check.py --replay
+python -B experiments/244-cusp/check.py --replay
+python -B experiments/281-centre/check.py --replay --details
+python -B experiments/287-passage/check.py --replay --details
+python -B experiments/316-boundary/check.py --replay --details
+```
+
+</details>
+
+<details>
+<summary>Optional Lean proofs</summary>
+
+Six optional proof files use Lean 4.28.0 and its standard library. They check the [seven-slot example](experiments/102-windows/Seven.lean), [how endpoint changes reach a local rule](experiments/108-fronts/Fronts.lean), [the energy induction](experiments/115-protect/Protection.lean), [the force bound](experiments/166-secant/Secant.lean), [the algebra of comparing two energies](experiments/168-scale/Force.lean) and [the integer separation argument](experiments/348-golden/Gap.lean). The energy proofs assume the relevant local identities or inequalities. The spatial estimates and rounding checks are separate.
+
+```sh
+lean experiments/102-windows/Seven.lean
+lean experiments/108-fronts/Fronts.lean
+lean experiments/115-protect/Protection.lean
+lean experiments/166-secant/Secant.lean
+lean experiments/168-scale/Force.lean
+lean experiments/348-golden/Gap.lean
+```
+
+</details>
+
+<details>
+<summary>Reference runs on Linux and macOS</summary>
+
+The first three experiments were also rerun on Apple silicon with Python 3.12.15, NumPy 2.3.5 and Apple Clang 17. The classifications, both reconstructed mergers and all 432 harvested lengths agreed with the Linux runs. Some floating-point values differed. The largest absolute difference in the ring tables was about 0.0000016 in a minimum vector length. The replay samples agreed numerically. Experiments 04 through 137 use the Mac results. The original runs from 138 through 648 used offline Linux containers. These are notes on the original runs. Checks here are internal to the project.
+
+</details>

@@ -1,0 +1,11 @@
+test,budget,predict,excludes,reduced_error,by10000
+positive,6,1,1,,
+fixed,6,1,1,,1
+positive,7,1,1,1,
+fixed,7,1,1,1,0
+positive,8,1,0,,
+fixed,8,1,1,1,0
+positive,9,0,0,,
+reverse,9,1,0,,
+fixed,9,1,1,1,0
+positive,10,1,1,1,

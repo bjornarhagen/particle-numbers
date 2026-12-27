@@ -1,0 +1,17 @@
+test,value
+f_p-2,1/11
+f_p0,6/11
+f_p2,4/11
+f_gap,15/44
+f_margin,1
+g_p-2,1/11
+g_p0,6/11
+g_p2,4/11
+g_gap,-45/44
+g_margin,1
+corners,128
+attain,12
+contrast2_1/2,81/256
+contrast2_2/3,25/81
+nodes_R,0
+nodes_D,4

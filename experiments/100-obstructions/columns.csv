@@ -1,0 +1,13 @@
+n,p,kind,masks,rotations,counts,diagonals
+3,0,all,4,4,4,4
+5,0,all,8,8,6,8
+9,0,all,60,60,10,60
+15,0,all,2192,2192,16,2192
+25,5,periodic,32,8,6,8
+25,5,singleton,16,16,5,16
+35,5,periodic,32,8,6,8
+35,5,singleton,16,16,5,16
+35,7,periodic,128,20,8,20
+35,7,singleton,64,64,7,64
+49,7,periodic,128,20,8,20
+49,7,singleton,64,64,7,64

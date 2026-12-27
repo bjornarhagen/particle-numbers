@@ -1,0 +1,5 @@
+case,bits,tick,safe_bits,first_defect,mirrored_winding,mirrored_ok
+027,128,252,79,3872,,
+027,1536,6000,322,3660,0,1
+049,128,252,79,3872,,
+049,1536,6000,322,3660,0,1

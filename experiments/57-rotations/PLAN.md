@@ -1,0 +1,20 @@
+# 57 · Can opposite charges survive a head-on collision?
+
+We set these tests before running the collisions. Rotation in time gives a signed, continuous charge. This experiment involves no spatial winding. Use the two-field model of [16](../16-profiles/) in three dimensions with imposed axial symmetry and real u. This allows head-on motion and radial spreading but excludes sideways deflection and nonaxisymmetric breakup.
+
+## Launches
+
+* Use two copies of the compact Q = 110 profile at g = 4.5. Take the radial solution at spacing 1/16 and radius 128. Start at z = −24 and +24 with speeds b = 0.28 or 0.52 toward each other. The left internal rotation is positive. The right is positive or negative. Sum the two v fields and their u departures from vacuum. Set both time layers from continuum boosts as in [18](../18-motion/).
+* For a cloud of signed velocity B, initial center Z, sign s and profile frequency ω use phase φ + s ω γ (t − B(z − Z)), with γ = 1/√(1 − b²). Choose φ so the left phase at nominal contact (t = 24/b, z = 0) is zero and the right is 0, π/2 or π. These are **extrapolated** phases for noninteracting continuum profiles. Sample the complex field at the origin near that time in single-cloud runs to check phase errors. Once the fields overlap a phase of each individual cloud is ambiguous.
+* Use a cylindrical grid, radial extent 56 and axial half-width 104. Start damping beyond radius 40 or |z| = 80. Test all 12 pairs on both (spacing, step) = (0.5, 0.2) and (0.25, 0.1). Run one positive left cloud alone at both speeds on both grids. On the coarser grid repeat both speeds with opposite signs and phase zero in a wider box (72, 128) with damping beyond 56 and 104. Repeat the same two original-box cases after conjugating both fields. This gives 32 runs.
+* Check each launch before interpreting it. Require absolute charge within 2% of 110 on each occupied half, net opposite-pair charge below 0.1% of 220, and less than 0.1% of initial v power in |z| ≤ 4. Check total charge plus absorbed charge and each half's balance including current through the midplane within 10⁻⁸ of 110. Record the discrete energy balance with the damping work and integration defect. A poor launch or balance leaves the comparison inconclusive.
+
+## Failure conditions
+
+Sample every two time units through the first such sample at or after 48/b. This gives time 172 or 94. We predict a substantial encounter and the reappearance of two concentrations of opposite charge in **every opposite-sign case**. Keep same-sign cases as a comparison.
+
+1. Require the power in |z| ≤ 8 to exceed 25% of the initial total power at some sample. Power means the volume integral of |v|². This is a proxy for central overlap. It cannot prove that the incoming peaks passed through each other.
+2. In each axial half find the axial coordinate with the brightest v in the undamped region. Test a radius-8 ball on the axis at that coordinate. For each of the last three samples require both |z| ≥ 12, both peak powers ≥ 0.08, and both absolute ball charges ≥ 55. Require consistent signs over these three samples, opposite signs for the opposite pair and positive signs for the positive pair. Report the signs in spatial order. With a single incoming cloud require the outgoing right peak to pass the same test with positive charge.
+3. For a robust pair result require both grids to agree on the classification and sign order of successful outgoing pairs. Also require agreement for the larger boxes where tested. Compare conjugate runs with the original power and sign-reversed charge histories. Check sensitivity to lowering the ball charge cutoff to 44 and raising it to 66 without changing the main threshold.
+
+Failure to separate by this time does not establish annihilation or permanent capture. A side can regain charge with no identifiable surviving object. A new pair, a rebound, and transmission with charge exchange can give similar measurements. These tests do not imply arithmetic operations on integers.

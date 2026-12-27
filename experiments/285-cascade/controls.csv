@@ -1,0 +1,28 @@
+test,value,passed
+moments,1,1
+five,1,1
+longitudinal_rejected,1,1
+isotropic,3,1
+partner_plus,1/2 -1/7,1
+cone_plus_512,1,1
+cone_plus_128,0,1
+partner_minus,1/2 1/7,1
+cone_minus_512,1,1
+cone_minus_128,0,1
+partner_plus_conj,1/2 -1/7,1
+cone_plus_conj_512,1,1
+cone_plus_conj_128,0,1
+partner_minus_conj,1/2 1/7,1
+cone_minus_conj_512,1,1
+cone_minus_conj_128,0,1
+dephased_pairs,2,1
+settings_elliptic0,3,1
+settings_elliptic1,3,1
+settings_elliptic2,3,1
+settings_elliptic3,3,1
+settings_linear,3,1
+settings_mixed,1,1
+settings_circular,1,1
+swapped,1,1
+equal_absolute,1,1
+nodal,1,1

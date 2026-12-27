@@ -1,0 +1,16 @@
+N,family,runs,count,peak,mean_square
+9,isolated,1,9,1/2,11/108
+9,isolated,2,18,1/2,5/54
+9,adjacent,,1,1,4/27
+18,isolated,1,18,1/2,23/216
+18,isolated,2,243,1/2,11/108
+18,isolated,3,648,1/2,7/72
+18,isolated,4,378,1/2,5/54
+18,adjacent,,1,1,5/27
+27,isolated,1,27,1/2,35/324
+27,isolated,2,945,1/2,17/162
+27,isolated,3,8190,1/2,11/108
+27,isolated,4,24570,1/2,8/81
+27,isolated,5,27027,1/2,31/324
+27,isolated,6,9009,1/2,5/54
+27,adjacent,,1,1,16/81
