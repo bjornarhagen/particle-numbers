@@ -56,7 +56,7 @@ The difference is 30 turns. At those positions it adds 15, 10 and 6 complete tur
 
 Download and unpack the repository. Open [the offline replay](experiments/03-twist/index.html) locally with `traces.js` beside it. Choose loop 19, switch between **Allow free tilt** and **Resist tilt**, and drag the time slider. Both trials start with the same small nudge.
 
-![Recorded length of loop 19 after stretching, squeezing and allowing tilt](experiments/03-twist/recovery.png)
+![After a 20% stretch or squeeze, loop 19 returns to a length near 20.61. With the same small nudge, resisting tilt keeps it near 20.61 while free tilt brings it to the stopping length of 2 at model time 178.71.](images/loop-recovery.svg)
 
 [Experiment 03](experiments/03-twist/) uses 432 loop lengths measured in [02](experiments/02-box/). It gives each loop a new internal wave. On the finest mesh at tension 0.04, 79 settled. All 79 recovered after stretching. All 79 hit the stopping length when the wave could tilt freely. The simulation stops there. It cannot tell us whether a real loop disappears.
 
