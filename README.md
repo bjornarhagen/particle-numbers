@@ -1,30 +1,56 @@
-# Particle Numbers
+<p align="center">
+  <img src="images/particle-numbers.png" width="112" height="112" alt="">
+</p>
 
-**What if an ordinary number were the shadow of something richer?** I imagined an object that could move or have more dimensions than its shadow. What would a single number tell me about that object? What would it leave out?
+<h1 align="center">Particle Numbers</h1>
 
-“Particle number” is my working name for that imagined object. I wanted to know which rules of ordinary arithmetic would carry over if I worked with these objects directly. Would the shadow of a sum equal the sum of the shadows?
+I kept thinking about a metaphor mathematician [Héctor Pasten](https://x.com/hpasten/status/2133414590184599844) used while discussing [Levent Alpöge’s work in number theory](https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/). He wondered whether seemingly unrelated facts about whole numbers might be shadows cast by the same deeper mathematical structure.
 
-Could whole numbers arise from the stable ways a higher-dimensional object can vibrate? That question led me to waves and to counting turns.
+**If a number is a shadow, what could be casting it?**
 
-In [experiment 93](experiments/93-shadows/), I looked at one simulated ring of arrows from three angles. At the same instant, I counted 5 turns, 4 turns and 3 turns. Only the view changed.
+I wanted to explore that idea through geometry. We usually picture whole numbers as points on a line. What if we gave each point room to move in more dimensions? Could working with the objects that cast those shadows reveal patterns or ways of calculating that are hard to see on the line?
+
+**Particle number** is my working name for one of these richer objects. Here’s a version you can try on paper.
 
 This is a personal research notebook in progress. I used AI extensively to develop the questions, write code, work through arguments, design checks and draft the notes. Mistakes can survive all of those steps. The work has no peer review or independent validation. I make no claim of new physics or mathematical priority.
 
 [Experiment index](EXPERIMENTS.md) · [Guided examples](EXAMPLES.md) · [Reproduction guide](REPRODUCIBILITY.md) · [Sources and omissions](ATTRIBUTION.md)
 
+## What gets lost in a shadow?
+
+Take two points, **A = (2, 1)** and **B = (2, 3)**. Read only their horizontal position. Both give you **2**. In this example, that reading is the **projection**, or shadow.
+
+![Two points project to 2 on the horizontal axis. A clockwise quarter turn moves them to (1, −2) and (3, −2), so their shadows become 1 and 3.](images/shadow.svg)
+
+For **addition**, the shadow is enough. Add the points and you get (4, 4), whose shadow is 4. Add their shadows and you get the same answer, 2 + 2 = 4. This works for any two points because each coordinate adds separately.
+
+For **rotation**, the missing coordinate matters. Turn both points 90° clockwise around the origin. A now reads 1 and B reads 3. If all you saved was the number 2, how could you tell which answer to expect?
+
+That's a question I keep coming back to. **When can I replace a whole object with one number and still predict what happens next?**
+
+## How I got from numbers to waves
+
+I wondered whether whole numbers could arise from the stable ways an object vibrates. That led me to waves, where a whole number can describe a pattern.
+
+Imagine a ring of little arrows. Freeze the motion and walk once around the ring, following the direction of each arrow. The number of full turns the direction makes, counting opposite turns with opposite signs, is its **winding**. It works as long as the direction stays defined all the way around.
+
+In [experiment 93](experiments/93-shadows/), the arrows could also tilt out of the plane. I looked at the same simulated ring from three angles. At one instant I counted **5, 4 and 3 turns**. Only the view changed.
+
+![At left, 100 sampled arrow tips in three dimensions. At right, the accumulated turns along one lap end at 5 in the original plane, 4 at +60° and 3 at −60°.](images/three-views.svg)
+
+The dots trace 100 arrow tips sampled from [run 152 at time 448](experiments/93-shadows/README.md#one-trajectory-three-views). The gold line shows one arrow. Each curve adds up the changes in direction seen from one angle, in units of full turns. A downward stretch means the projected direction briefly turns back.
+
+The choice of what to measure is part of the experiment. Here the **observer** just chooses a view. In [other experiments](OBSERVER_AUDIT.md), the observer is a second system that interacts with the wave and can retain a trace of an earlier encounter.
+
+There's also a difference between walking around the ring and standing still while time passes. Some models track [**charge**](experiments/06-rotation/), a measure of internal rotation over time that can vary continuously.
+
 ## Try it on paper
 
-Imagine walking once around a ring of arrows. The first arrow points up. Each successive arrow turns a little farther clockwise at a constant rate. One ring makes 19 full turns and another makes 49. Can you tell them apart by looking at three arrows?
+Start with an arrow pointing up. As you walk around a ring, let the arrows turn clockwise at a steady rate. One ring makes 19 full turns and another makes 49. Can you tell them apart by looking halfway around, a third of the way around and a fifth of the way around?
 
-| Fraction of a lap | Direction at 19 turns | Direction at 49 turns |
-| --- | ---: | ---: |
-| 1/2 | 180° | 180° |
-| 1/3 | 120° | 120° |
-| 1/5 | 288° | 288° |
+![Clockwise from up, both rings read 180°, 120° and 288° at the first three positions. At a quarter lap the 19-turn ring points left at 270° and the 49-turn ring points right at 90°.](images/sampling.svg)
 
 The difference is 30 turns. At those positions it adds 15, 10 and 6 complete turns. All three readings agree, even though 19 is prime and 49 is composite. **Move one sensor to a quarter lap** and the readings become 270° and 90°. That separates this pair. [Experiment 291](experiments/291-eyes/) asks what happens when you allow more counts and small errors.
-
-The signed number of turns around the ring is its **winding**. Some models also track **charge**, a measure of how the arrows rotate in time. Charge can vary continuously.
 
 ## Watch a loop recover
 
