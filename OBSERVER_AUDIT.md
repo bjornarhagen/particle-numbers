@@ -407,6 +407,15 @@ Taking an average can throw away that information. This example
 shows why the data given to the decoder matter as much as the
 motion we simulate.
 
+**Follow-up.** Changing the noise broke a particular decoder.
+[649](experiments/649-universal/) subsequently found a single
+fixed rule that reaches both three-example optima, 23/24 and
+187/192, from the exact difference. It also recovers those
+fractions on a fresh nominal wave grid. The reader need not
+be told which of those two laws is active. [When does
+experience help?](ADAPTATION.md) tests a new pair of laws
+where that information changes the best decision.
+
 ## What would change the conclusion?
 
 * **Memory.** Hold the new signal and schedule fixed. If erasing

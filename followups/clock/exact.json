@@ -1,0 +1,274 @@
+{
+  "failed_shortcut": {
+    "K": 38,
+    "mode": -28,
+    "powers_numerator": [
+      89200258555961383017604137142183290864664576,
+      89205703073821976828217725300690225530404864
+    ],
+    "same_lags": true,
+    "scale": 95780971304118053647396689196894323976171195136475136
+  },
+  "rows": [
+    {
+      "K": 2,
+      "endpoint_flip_rejected": true,
+      "epsilon_denominator": null,
+      "signs": [
+        [
+          1,
+          0
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "tick_denominator": 4,
+      "turns": {
+        "0": [
+          0,
+          0
+        ],
+        "1": [
+          null,
+          null
+        ],
+        "2": [
+          1,
+          -1
+        ],
+        "4": [
+          0,
+          0
+        ]
+      },
+      "verified_lags": 9,
+      "verified_powers": 5
+    },
+    {
+      "K": 3,
+      "endpoint_flip_rejected": true,
+      "epsilon_denominator": null,
+      "signs": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "tick_denominator": 4,
+      "turns": {
+        "0": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "1": [
+          0,
+          0,
+          -1,
+          1
+        ],
+        "2": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "4": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "verified_lags": 13,
+      "verified_powers": 7
+    },
+    {
+      "K": 5,
+      "endpoint_flip_rejected": true,
+      "epsilon_denominator": null,
+      "signs": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "tick_denominator": 4,
+      "turns": {
+        "0": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "1": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "2": [
+          -1,
+          2,
+          -2,
+          1
+        ],
+        "4": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "verified_lags": 21,
+      "verified_powers": 11
+    },
+    {
+      "K": 58,
+      "endpoint_flip_rejected": true,
+      "epsilon_denominator": 256,
+      "signs": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "tick_denominator": 3,
+      "turns": {
+        "0": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "1": [
+          -1,
+          0,
+          0,
+          1
+        ]
+      },
+      "verified_lags": 233,
+      "verified_powers": 117
+    },
+    {
+      "K": 58,
+      "endpoint_flip_rejected": true,
+      "epsilon_denominator": 64,
+      "signs": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "tick_denominator": 3,
+      "turns": {
+        "0": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "1": [
+          -1,
+          0,
+          0,
+          0
+        ]
+      },
+      "verified_lags": 233,
+      "verified_powers": 117
+    },
+    {
+      "K": 50,
+      "endpoint_flip_rejected": true,
+      "epsilon_denominator": 16384,
+      "signs": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "tick_denominator": 4,
+      "turns": {
+        "0": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "2": [
+          -1,
+          1,
+          0,
+          2
+        ]
+      },
+      "verified_lags": 201,
+      "verified_powers": 101
+    }
+  ]
+}

@@ -185,5 +185,16 @@ def experiment(number):
              "640-margins", "641-echoes", "642-separation",
              "643-attenuation", "644-examples", "645-persistence",
              "646-phase", "647-decoder",
-             "648-loss")
+             "648-loss",
+             "649-universal", "650-evidence", "651-history",
+             "652-rotation", "653-switching", "654-pointer",
+             "655-window", "656-unlabeled", "657-feedback",
+             "658-ceiling", "659-enclosure", "660-counter",
+             "661-delayed", "662-cutoff",
+             "663-coin", "664-volatility", "665-fluctuations",
+             "666-flux", "667-switchboard", "668-attenuator",
+             "669-tuning", "670-bursts", "671-timescales",
+             "672-replication", "673-basin",
+             "674-closure", "675-masks", "676-sectors",
+             "677-reach")
     return ROOT / "experiments" / names[number-1]

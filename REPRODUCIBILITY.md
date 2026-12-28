@@ -17,7 +17,7 @@ The first reads saved data. Look for 02 and 03 in its output. It checks two reco
 
 ## Check the saved results
 
-The reference environment used Python 3.12 and NumPy 2.3.5. Allow substantial time for all 642 checks. Some individual studies take several minutes on one core and may print nothing while they run. Use a Python 3.12 installation for `python3` below.
+The reference environment used Python 3.12 and NumPy 2.3.5. Allow substantial time for all 671 checks. Some individual studies take several minutes on one core and may print nothing while they run. Use a Python 3.12 installation for `python3` below.
 
 ```sh
 python3 -m venv .venv
@@ -26,13 +26,13 @@ python -m pip install -r requirements.txt
 python -B verify.py
 ```
 
-Run without `-O` and leave `PYTHONOPTIMIZE` unset. A nonzero exit status indicates a failed check or runtime error. After the last check the program prints a summary for **642 studies**, including the model parts of 141 and 164. The runner explicitly skips 62, 64, 215, 219, 220 and 223. These have [source notes only](ATTRIBUTION.md#data-omissions). The edition also reconstructs the ordering in [80](experiments/80-pairs/), calculates its own starting heights in [105](experiments/105-spectral/#public-reproduction) and uses a rounded model mass in [235](experiments/235-sound/).
+Run without `-O` and leave `PYTHONOPTIMIZE` unset. A nonzero exit status indicates a failed check or runtime error. After the last check the program prints a summary for **671 studies**, including the model parts of 141 and 164. The runner explicitly skips 62, 64, 215, 219, 220 and 223. These have [source notes only](ATTRIBUTION.md#data-omissions). The edition also reconstructs the ordering in [80](experiments/80-pairs/), calculates its own starting heights in [105](experiments/105-spectral/#public-reproduction) and uses a rounded model mass in [235](experiments/235-sound/).
 
 The checks can succeed when a forecast failed. They check that the records agree with calculations or assertions in the code. Some rely on summaries of earlier trajectories. See [longer replays](#longer-replays) for additional work needed to check those premises. Neither a passing check nor a formal lemma verifies an entire study.
 
 ## Regenerate a study
 
-Use `python run.py N` with an included study number from 1 to 648. The runner stages source and required earlier inputs in a fresh directory. The files in `experiments/` are the reference copy. **Running a study driver directly inside that copy can overwrite its tables.** Different processors, compilers and resolutions can change floating-point results. Compare outcomes using the tolerances in the study. Many checkers read their own neighboring files, so the root check still tests the saved copy after you generate a new one.
+Use `python run.py N` with an included study number from 1 to 677. The runner stages source and required earlier inputs in a fresh directory. The files in `experiments/` are the reference copy. **Running a study driver directly inside that copy can overwrite its tables.** Different processors, compilers and resolutions can change floating-point results. Compare outcomes using the tolerances in the study. Many checkers read their own neighboring files, so the root check still tests the saved copy after you generate a new one.
 
 Compiled examples require a C99 or C++17 compiler as applicable. On macOS the Command Line Tools provide these. For the loop example, run the following in the activated environment.
 
@@ -41,6 +41,31 @@ WORKERS=2 python run.py 3
 ```
 
 This run starts with the supplied lengths, so it does not need to regenerate the three-dimensional boxes first. Look at the new `results.csv` and open the new `index.html` for the regenerated traces. The optional chart script uses Matplotlib. Larger studies can require substantial memory, storage and time. Where supported, set `WORKERS=1` to reduce parallelism.
+
+## Studies 649–677
+
+With Python 3.12 and assertions enabled, check the additional saved tables from the project root.
+
+~~~sh
+for d in experiments/649-* experiments/65[0-9]-* experiments/66[0-9]-* experiments/67[0-7]-*; do
+    python3 -B "$d/check.py" || exit 1
+done
+~~~
+
+Try `python3 -B run.py 677` for a fresh construction. Compare the two CSVs in the printed directory with [the saved tests](experiments/677-reach/tests.csv) and [controls](experiments/677-reach/controls.csv). Some studies use [earlier project inputs](SOURCES.md). The [follow-up replays](FOLLOWUPS.md#replaying-the-receivers) run separately from the numbered suite.
+
+## Two related Lean checks
+
+[Study 677](experiments/677-reach/proof/) uses four files. The [shared-measurement proof](followups/shared/) adds five and rechecks the first four. The Python scripts invoke Lean 4.28.0 with the matching Mathlib imports. See the [environment instructions](experiments/677-reach/proof/README.md#replay-from-source). With those imports available, run from the project root.
+
+~~~sh
+python3 -B experiments/677-reach/proof/check.py
+python3 -B followups/shared/check.py --negative-control
+~~~
+
+The second command checks 129 declarations altogether and tests that a witness for π/2 cannot be used at π. The six earlier Lean files below use the standard library only. Neither command runs the gate simulations.
+
+In a replay of 649–677 with Python 3.12 on Apple silicon, 54 of the 58 CSVs matched byte for byte. The test tables in 649, 651, 652 and 657 differed by one unit in the last stored digit in 31 cells altogether. The decision columns were unchanged. All four checkers passed on the regenerated files. Keep the full-precision computations and compare outcomes as well as file bytes.
 
 ## Examples by topic
 

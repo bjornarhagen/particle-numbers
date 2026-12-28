@@ -1,0 +1,146 @@
+# Sources and methods for studies 649–677
+
+[Attribution and terms](ATTRIBUTION.md) · [Index](EXPERIMENTS.md) · [Follow-up guide](FOLLOWUPS.md)
+
+Particle Numbers prepared the models, programs, derivations, tests and tables here with substantial assistance from ChatGPT and Codex. Some tests start from an exploratory proposal or a result already seen during planning. The plans are project records, without independent preregistration. A separate implementation or a second derivation here is still work by the same project.
+
+The additional tables come from generated inputs, enumerations and simulations. No third-party measurement tables are needed for these studies. The notes below distinguish project dependencies and methods from later comparisons suggested by a literature review. A reference provides context for the step named, without implying that its authors tested these examples. Credit the original sources when reusing their work.
+
+## Noise, evidence and memory
+
+The [adaptation guide](ADAPTATION.md#background-and-reproduction) discusses [Glaze, Kable and Gold](https://pmc.ncbi.nlm.nih.gov/articles/PMC4584511/) on accumulating evidence in changing environments and [Tanaka et al.](https://arxiv.org/abs/1808.04962) on physical reservoirs. The project supplies its noise distributions, receiver dynamics and decision costs. [Monte and Said](https://www.microsoft.com/en-us/research/wp-content/uploads/2010/06/BoundedMemory.pdf) provide a useful comparison for posterior bounds from repeated strong signals.
+
+### Study 649
+
+[One rule](experiments/649-universal/) reuses the error laws of [647](experiments/647-decoder/) and the wave model and replay routines from [632](experiments/632-contrast/). The shared-score lookup is a project construction.
+
+### Study 650
+
+[Conflicting decisions](experiments/650-evidence/) replaces those laws with a designed pair and enumerates likelihoods. The hidden-state update follows the evidence model above.
+
+### Study 651
+
+[History](experiments/651-history/) combines the task in 650 with 632’s solver and a linear comparison. An external decoder recovers the stored differences.
+
+### Study 652
+
+[Rotation](experiments/652-rotation/) uses [646’s free period](experiments/646-phase/) and 632’s dynamics. Compare with the simpler cubic decision rule in the study.
+
+### Study 653
+
+[Switching](experiments/653-switching/) changes the hidden law during 650’s task. The parity rule is compared with a filter given the switching probability.
+
+### Study 654
+
+[The pointer](experiments/654-pointer/) adds a designed oscillator to the 632 model. The simulator and trajectory check reuse 632. The schedule and feedback are supplied.
+
+### Study 655
+
+[History bounds](experiments/655-window/) propagate probability masses for 654 under stated error budgets. Study 659 checks the premises for the receiver.
+
+### Study 656
+
+[Unlabeled inference](experiments/656-unlabeled/) inverts the task’s label mixture and tests generated noise laws. This is an inference benchmark.
+
+### Study 657
+
+[Feedback](experiments/657-feedback/) changes the order of reading and writing in 654 and uses 632’s dynamics. The notes retain a failed refinement test and the correction.
+
+### Study 658
+
+[Switch limits](experiments/658-ceiling/) use posterior odds and strongest signals, as in the evidence comparisons above. The cutoffs depend on what the reader sees and when it acts.
+
+### Study 659
+
+[Enclosures](experiments/659-enclosure/) use interval bounds on the receiver from 654 for the input budgets in 655. The integer checks support a written argument.
+
+## Finite readers and changing rates
+
+[Hellman and Cover](https://isl.stanford.edu/~cover/papers/paper020.pdf) studied randomization and memory in hypothesis testing. [Berg, Shayevitz and Ordentlich](https://arxiv.org/abs/2005.07445) analyze deterministic memory for fixed hypotheses. Compare also the runs machine in the [survey by Berg, Ordentlich and Shayevitz](https://arxiv.org/abs/2312.15225). Here the hidden state can switch and the reader predicts before updating. The [memory guide](FORGETTING.md) gives the exact information limits. [Wilson, Nassar and Gold](https://pmc.ncbi.nlm.nih.gov/articles/PMC2966286/) provide context for learning change rates.
+
+### Study 660
+
+[Counting evens](experiments/660-counter/) uses 650’s task with parity-only updates. The finite transition tables and comparisons with 655 and 658 are project calculations.
+
+### Study 661
+
+[Delayed read](experiments/661-delayed/) applies 655’s history accounting to 657’s delayed schedule, with 654 as control.
+
+### Study 662
+
+[Four states](experiments/662-cutoff/) extends 660 using deterministic state graphs and exact stationary weights. The cutoff concerns the specified long-run decision score.
+
+### Study 663
+
+[Randomized update](experiments/663-coin/) tests a project proposal for the 662 comparison. Fresh independent random bits are an input resource. See Hellman and Cover above.
+
+### Study 664
+
+[Volatility](experiments/664-volatility/) asks whether a fixed switching rate can be identified from parity records. It separates this inference problem from the decision task in 663.
+
+### Study 665
+
+[Fluctuations](experiments/665-fluctuations/) replaces 663’s coin with oscillator draws. See the [Caltech classical ensemble notes](https://www.its.caltech.edu/~mcc/Ph127/a/Lecture_7.pdf) and the [OpenMM thermostat comparison](https://docs.openmm.org/7.4.0/userguide/theory.html). Refreshing the whole mode is a project assumption.
+
+### Study 666
+
+[Randomized state bounds](experiments/666-flux/) extends 663 using transition flows. Compare the deterministic family in 673. A cutoff for any gain does not optimize its size.
+
+### Study 667
+
+[Changing retention](experiments/667-switchboard/) uses changing rates and compares supplied averaging rules with Bayesian and calibrated fixed alternatives. See Wilson et al. above. The main prediction failed.
+
+### Study 668
+
+[Controlled loss](experiments/668-attenuator/) implements a version of 667 with oscillators, using the saved [654 inputs](experiments/654-pointer/tests.csv) and [659 bounds](experiments/659-enclosure/tests.csv).
+
+### Study 669
+
+[Calibration](experiments/669-tuning/) tunes the comparison with the changing reader on separate training streams. The fixed rule is a serious alternative.
+
+### Study 670
+
+[Bursts](experiments/670-bursts/) compares persistent rates with independent redraws at the same mean. It changes the switching assumptions behind 663.
+
+### Study 671
+
+[Two timescales](experiments/671-timescales/) changes the drive and rates from 667–668. It again reads the 654 and 659 tables. The earlier negative result stands.
+
+### Study 672
+
+[Replication](experiments/672-replication/) freezes 671’s settings, uses 48 new seed groups and the same two source tables. The comparison with matched thresholds and the linear receiver matters for interpreting any apparent gain.
+
+### Study 673
+
+[Deterministic bounds](experiments/673-basin/) generalize the parity restriction of 662. Compare the randomized updates of 666 and the finite-memory literature above.
+
+## Winding and prediction
+
+### Study 674
+
+[Multiplication](experiments/674-closure/) combines [58](experiments/58-multiplication/) with [201’s free equation](experiments/201-movies/). [Horstmeyer and Atay](https://arxiv.org/abs/1607.01237) discuss when a reduced description closes under a flow. [Robinett](https://arxiv.org/abs/quant-ph/0401031) reviews revivals. Compare Bohl’s classical trinomial count as presented by [Theobald and de Wolff](https://www.math.uni-frankfurt.de/~theobald/publications/trinomials.pdf). Check the frequency support of the product at each step.
+
+### Study 675
+
+[Coherent addition](experiments/675-masks/) uses a symmetry of a two-sine pair and a fractional revival. [Shkarin](https://arxiv.org/abs/1209.1225) discusses Pauli pairs. [Bourgain and Kozma](https://arxiv.org/abs/math/0612192) compare different present degrees of continuous unit-valued functions. The project starts with equal degrees and variable radii. The separate mask lower bound is an instance of one-way INDEX, as in [Roughgarden’s lecture](https://timroughgarden.org/w15/l/l2.pdf). The reference, slots and ability to choose a mask are supplied.
+
+### Study 676
+
+[Sector predictions](experiments/676-sectors/) use the half-circle coding studied by [Günter Rote](https://page.mi.fu-berlin.de/rote/Papers/abstract/Sequences%2Bwith%2Bsubword%2Bcomplexity%2B2n.html), including his correction on rotation direction. For the phase statistic see [study 97](experiments/97-bispectrum/) and [Bendory et al.](https://arxiv.org/abs/1705.00641). The clock, known carrier and family of waves limit the prediction.
+
+### Study 677
+
+[Range](experiments/677-reach/) uses polynomial root counting and parity of the free phases. The [short proof](experiments/677-reach/proof/NOTE.md#scope-and-related-results) credits Orloff, Taylor, Borcea and Brändén, and Hare and Jankauskas and explains the differences in scope. The project developed the explicit witnesses, comparisons and [formal statement](experiments/677-reach/proof/) in this model. The proof uses Lean and Mathlib, including covering spaces, homotopy lifting and polynomial factorization. The library and compiler are separate dependencies. The coefficient norm estimate applies only to 675’s combined two-sine launch.
+
+## Follow-up methods
+
+* [Common observations](followups/waves/) and [clock audit](followups/clock/) build on 201, 675 and 677. [Shkarin, Lemma 4.1](https://arxiv.org/abs/1209.1225) gives the magnitude and autocorrelation conditions. [Beinert and Plonka](https://arxiv.org/abs/1604.04493) describe the reciprocal-root choices and exceptional ambiguities. A close comparison for sign factors on separated spectral copies is [Novikov and Xu](https://arxiv.org/abs/2604.25662). Their extra conditions for excluding trivial symmetries must be checked separately. These precedents concern the launch ambiguity. The [Lean follow-up](followups/shared/) combines the sign factors with a different fixed grid and an argument by deformation. It reuses the four formal sources in 677. Its interval theorem leaves the explicit estimates in the written notes outside the formal proof.
+* [Clocked loops](followups/loops/) use a signed contour comparator from an earlier Particle Numbers loop study. Nearby phase unwrapping follows [Itoh’s condition](https://pubmed.ncbi.nlm.nih.gov/20396058/). See [Xiao and Boyd](https://stanford.edu/~boyd/papers/pdf/fastavg.pdf) and [Xiao, Boyd and Lall](https://web.stanford.edu/~boyd/papers/avg_metropolis.html) for averaging. The ideal contact counts joint returns. Compare [Hungerbühler and Wasem, Lemma 1.1](https://arxiv.org/abs/1808.09690) on winding from simple zeros. The finite mixing and sampling budgets still need their own estimates.
+* [Logic](followups/logic/) combines the eleven-mode example with that clocked contact. The [four-NAND XOR circuit](https://www.engr.newpaltz.edu/~bai/CSE45230/ch02.pdf#page=43) is standard. The project tests the wave interface and its controls. The [stationary receiver](followups/spatial/) reuses the loop inputs and replaces timed coincidence with spatial alignment. Its tables, exact checks and settlement tests concern a different device.
+
+## Logic and timing
+
+* [Three-arrow adder](followups/triangles/). The earlier [sampled gates](followups/logic/) and [spatial receiver](followups/spatial/) supplied the question and the local update rules. An exploratory project calculation supplied the two bias placements and target counts. The AI-assisted tests compare both placements and connect the gates. The [ripple-carry architecture](https://computationstructures.org/notes/tradeoffs/notes.html) and Boolean operations are standard. The acknowledgment protocol draws on [Ivan Sutherland’s transition signaling](https://arc.cecs.pdx.edu/wp-content/uploads/2023/04/Sutherland_Micropipelines_TuringAward_ACM_1989.pdf#page=4). The study uses one outstanding request and explicitly tests corrupted tags.
+* [Continuous interaction](followups/continuous/). The project uses [half-angle identities](https://mathworld.wolfram.com/Half-AngleFormulas.html) to combine adjacent rotations and a designed output triangle to select a Boolean rule. Compare the earlier [multiplication study](experiments/674-closure/). The pointwise obstruction in the [mathematical note](followups/continuous/MATH.md#8-an-obstruction-for-purely-pointwise-continuous-gates) uses standard winding and the product property of fundamental groups. See [Allen Hatcher, Algebraic Topology, Chapter 1](https://pi.math.cornell.edu/~hatcher/AT/AT..pdf#page=43). These references identify established methods and background. The project generated the trial data and [diagram](followups/continuous/diagram.py) from its own equations.
+
+The [project license and prior grants](ATTRIBUTION.md#what-the-license-covers) apply as stated there. External papers, software and research data remain with their respective rights holders.

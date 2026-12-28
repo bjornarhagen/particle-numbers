@@ -1,0 +1,26 @@
+[
+  {
+    "K": 2,
+    "certified_disks": 8,
+    "distinct_witnesses": 2,
+    "product_and_sum_survivors": 2,
+    "product_survivors": 2,
+    "zero_winding_choices": 6
+  },
+  {
+    "K": 3,
+    "certified_disks": 12,
+    "distinct_witnesses": 4,
+    "product_and_sum_survivors": 4,
+    "product_survivors": 12,
+    "zero_winding_choices": 20
+  },
+  {
+    "K": 5,
+    "certified_disks": 20,
+    "distinct_witnesses": 4,
+    "product_and_sum_survivors": 4,
+    "product_survivors": 40,
+    "zero_winding_choices": 252
+  }
+]

@@ -1,6 +1,6 @@
 # Particle Numbers experiments
 
-The index keeps the original numbers through 648. Follow a title for its question, assumptions and evidence. Six entries are source notes only. Two more retain model calculations only. See [data omissions](ATTRIBUTION.md#data-omissions). The [project guide](README.md) introduces winding and charge and explains [how to run the checks](README.md#run-on-macos-or-linux).
+The index keeps the original numbers through 677. Follow a title for its question, assumptions and evidence. Six entries are source notes only. Two more retain model calculations only. See [data omissions](ATTRIBUTION.md#data-omissions). The [project guide](README.md) introduces winding and charge and explains [how to run the checks](README.md#run-on-macos-or-linux).
 
 **What counts as evidence?** A numerical run describes a particular grid and stopping time. A proof for a grid can account for rounding errors and every future step while leaving the continuous equation open. A continuum result needs its own estimates. Each study states the assumptions behind its result.
 
@@ -89,6 +89,9 @@ The index keeps the original numbers through 648. Follow a title for its questio
 | 586–621 | [When do two waves count as the same particle?](#when-do-two-waves-count-as-the-same-particle) |
 | 622–636 | [Can a wave learn to read another?](#can-a-wave-learn-to-read-another) |
 | 637–648 | [What does the observer actually compute?](#what-does-the-observer-actually-compute) |
+| 649–662 | [When does experience help?](#when-does-experience-help) |
+| 663–673 | [What can replace memory?](#what-can-replace-memory) |
+| 674–677 | [When is the number enough?](#when-is-the-number-enough) |
 
 ## Findings by question
 
@@ -104,8 +107,8 @@ The index keeps the original numbers through 648. Follow a title for its questio
 | Experiment | What we changed | What we saw |
 | --- | --- | --- |
 | [01 · Winding](experiments/01-ring/) | Join the ends of a vibrating line, then let the internal arrows tilt | Closed loops selected whole turns. Free tilt let them unwind. |
-| [02 · Formation](experiments/02-box/) | Start from a uniform field in a 3D box | Vortex loops formed, merged and disappeared. |
-| [03 · Persistence](experiments/03-twist/) | Give existing loops an internal wave and a length that can respond to it | Some loops recovered after stretching. Allowing the arrows to tilt freely removed that support. |
+| [02 · Formation](experiments/02-box/) | Start from a uniform field in a 3D box | The sampled fields showed loops forming, merging and disappearing. |
+| [03 · Persistence](experiments/03-twist/) | Use lengths from 02 for 432 fresh one-dimensional launches | At tension 0.04 on the finest grid, 79 settled and all 79 recovered after stretching. Free tilt removed that support. |
 | [04 · Localization](experiments/04-core/) | Give a second field a tiny uniform start near a straight vortex | With strong coupling it grew at the core. With weaker coupling it faded. |
 | [05 · Two fields in 3D](experiments/05-coupled/) | Start both fields from random kicks in the same box | A loop briefly carried a turn along its length and a turn around its strand. It still disappeared. |
 | [06 · Rotation in time](experiments/06-rotation/) | Give the second field an initial spin, then let it evolve freely | A straight core held much of the rotation nearby. Free circular loops still shrank and disappeared. |
@@ -170,7 +173,7 @@ The index keeps the original numbers through 648. Follow a title for its questio
 | [55 · Colliding turns](experiments/55-collisions/) | Launch two vortices with equal or opposite signs | At speed 0.75 opposite turns reappeared after a zero-free interval. Two positive turns stayed apart. |
 | [56 · Interference](experiments/56-interference/) | Overlap opposite phase pulses at six amplitudes | The weakest pair held 99.996% of its energy in motion at overlap. The length change grew quadratically for weak pulses. |
 | [57 · Opposite rotations](experiments/57-rotations/) | Vary speed, charge sign and phase for two rotating clouds | Opposite charges formed two strong outgoing peaks at speed 0.28. At 0.52 the charge was more spread out. |
-| [58 · Multiplication](experiments/58-multiplication/) | Mix two ring waves with two and three turns | A sixth harmonic appeared. Winding stayed at two or three according to which wave started stronger. |
+| [58 · Multiplication](experiments/58-multiplication/) | Mix two ring waves with two and three turns | A sixth harmonic appeared. At the tested 2 to 1 amplitude ratio the winding followed the stronger wave at every recorded step through time 75. |
 | [59 · Independent collision test](experiments/59-recheck/) | Change the numerical method and perturb the approach | All nine fast same-sign trials resolved four positive and two negative zeros from time 9 to 9.25. |
 | [60 · Intended misses](experiments/60-misses/) | Offset the two incoming vortices by up to 18 | None of six launches gave a clean pass on either grid. Some pairs traded sides before disappearing. |
 | [61 · Angle per breath](experiments/61-golden/) | Measure rotation between successive amplitude peaks | The frequency ratio predicted the mean step within 0.8° in the main comparisons. A common golden step failed. |
@@ -1173,6 +1176,56 @@ Compare the [causal camera](READING_NUMBERS.md#can-the-camera-commit-before-the-
 | [646 · Clock bias](experiments/646-phase/) | Can the actual motion predict the asymmetry between early and late pulses? | A change of time gives an exact rotating response. Correcting time and pulse strength cut the worst score error from 0.0068 to under 0.000004 on the shortest control grid. |
 | [647 · Noise and decoding](experiments/647-decoder/) | Keep noise variance fixed but change its possible values. | An odd/even rule fell from optimal to worse than ordinary averaging. With three examples the new exact average loses information available from one original input pair. |
 | [648 · A little friction](experiments/648-loss/) | Follow six reflections and add damping to the receiver. | The ideal proof depends on the lossless receiver. With any positive linear damping the score eventually tends to zero. |
+
+## When does experience help?
+
+[Read the guide](ADAPTATION.md) to see when an earlier input changes the best decision and how we tested which part of the apparatus makes that change.
+
+| Study | What changes | What happened |
+| --- | --- | --- |
+| [649 · One rule for two noises](experiments/649-universal/) | Check both three-example noise laws in 647. | One fixed rule reaches 23/24 and 187/192. Perturbing the timing breaks the wave version. |
+| [650 · When history matters](experiments/650-evidence/) | Give two hidden noise laws the same support, mean and variance. | The best reader of a single pair gets 58.33%. With 64 previous pairs from the same law it gets 69.96%. |
+| [651 · Packing an old difference](experiments/651-history/) | Encode two differences in one velocity. | A wave and a linear oscillator both recover one extra hit per 480 predictions with an external decoder. |
+| [652 · Waiting for the phase](experiments/652-rotation/) | Keep the original nonlinear receiver and two ordinary cuts. | One extra hit per 720 costs over a million periods at width 1/32. A simple cubic gives the same decisions. |
+| [653 · Hidden switches](experiments/653-switching/) | Change laws without warning in paired streams. | The even/odd average helps at 2% switching and hurts at 10%. Correct switch statistics help at both. |
+| [654 · A physical pointer](experiments/654-pointer/) | Let a second oscillator shift the next measured velocity. | With no switches it gets 63.82% on the tested streams. We supplied the even/odd force and the timing. |
+| [655 · All possible pasts](experiments/655-window/) | Bound the next prediction after 128 earlier pairs. | Within the stated error budgets the pointer wins at 2% switching and loses at 10%. |
+| [656 · Estimating noise without labels](experiments/656-unlabeled/) | Infer an unknown error distribution from signed differences. | Four counts raise accuracy on a new pair of laws from a 50.42% memoryless ceiling to 58.90%. A reversal drops it to 33.67%. |
+| [657 · The read changes the write](experiments/657-feedback/) | Drop the inverse impulse or read later. | Omitting the inverse keeps every answer at baseline on the narrow grid. A delayed read needs overlapping receivers. |
+| [658 · A limit on history](experiments/658-ceiling/) | Give a reader the most favorable possible evidence. | From 3/13 through 1/2 switch probability, even unlimited unlabeled history cannot improve accuracy. |
+| [659 · Checking the wave errors](experiments/659-enclosure/) | Enclose the two signals used in 655. | Independent integer calculations certify the error budgets for every input at both widths. |
+| [660 · Two bits of memory](experiments/660-counter/) | Test every even/odd update table with up to four states. | At 10% switching four states are necessary and sufficient for a lasting gain. The best gets 58.499%. |
+| [661 · Reading later under switching](experiments/661-delayed/) | Include the measured input in the memory before reading. | The delayed design still wins at 2% and loses at 10% with exact timing. It needs no inverse impulse. |
+| [662 · How fast can two bits keep up?](experiments/662-cutoff/) | Vary the switch probability continuously for fixed parity updates. | Three consecutive evens give the sharp four-state cutoff, about 11.92%. The best rule at 10% loses sooner. |
+
+## What can replace memory?
+
+[Read the guide](FORGETTING.md) to see what a one-bit program can do with a coin, and how three coupled oscillators can change how much of an earlier input survives.
+
+| Study | What changes | What happened |
+| --- | --- | --- |
+| [663 · One bit and a coin](experiments/663-coin/) | Allow fresh draws in the parity update. | At 2% switching a 1-in-32 draw buys 16.39 extra hits per 100,000. No fixed randomized bit helps from 1/27 through 1/2. |
+| [664 · Recognizing a change of rate](experiments/664-volatility/) | Use unlabeled comparisons to identify the switching rate. | Eight parity observations allow only 52.62%. A block counter gets 94.09% over 1,024 observations at a steady rate. |
+| [665 · Fluctuations or clockwork](experiments/665-fluctuations/) | Give the bit a thermal oscillator and vary how often its phase is renewed. | Gate timing can reverse the gain at an identical opening rate. A periodic clock spends extra state. |
+| [666 · The price of an extra state](experiments/666-flux/) | Bound all randomized parity memories by following probability flow between states. | Three states can help up to about 13.484% switching. Near the limit, useful evidence can be extremely rare. |
+| [667 · Unannounced rate changes](experiments/667-switchboard/) | Use one running average to control the decay of another. | The design lost to a trained fixed average. Right after a rate change its cue usually favored the old rate. |
+| [668 · What the control oscillator changes](experiments/668-attenuator/) | Let internal motion control loss into blank partners. | Changing retention changes later decisions. Rounding the controller can lock it at the longest memory. |
+| [669 · Calibrating the threshold](experiments/669-tuning/) | Choose retention and the read threshold once on separate training streams. | On fresh long runs calibrated fixed memory beat the original changing memory in all 16 seed groups. |
+| [670 · The same mean in bursts](experiments/670-bursts/) | Keep the mean flip rate above the one-bit cutoff while clustering the flips. | A fixed bit gained 0.746 per million on persistent rates and lost 4.556 per million on independent redraws. |
+| [671 · Two useful timescales](experiments/671-timescales/) | Normalize the drive and test two rates that both reward history. | The new design won the primary comparison. Matching the threshold calibration narrowed its lead. Shorter episodes reversed it. |
+| [672 · Replication on fresh paths](experiments/672-replication/) | Freeze the 671 settings and check 48 new seed groups against matched linear receivers. | The original advantage replicated. With two calibrated thresholds it fell to 0.038 ± 0.031 percentage points. A linear receiver gave similar scores. |
+| [673 · Following even inputs backwards](experiments/673-basin/) | Ask whether a deterministic reader can beat the switch limit of counting consecutive evens. | For any finite number of states the counter reaches the deterministic limit. Other designs can score higher below it. |
+
+## When is the number enough?
+
+[Read the guide](SHADOWS.md) for the same winding measurement before and after a fixed operation, and what the missing information can predict.
+
+| Study | What changes | What happened |
+| --- | --- | --- |
+| [674 · When winding is enough](experiments/674-closure/) | Multiply waves, wait and read the same signed winding. | Addition works at every wait for a product with at most two frequencies. On the full family only multiples of π admit a number-only rule. |
+| [675 · Same partner, opposite turns](experiments/675-masks/) | Add a common reference to two waves with identical brightness and mode powers. | The pair gave +1 and −1. Separate slot masks give a sum of selected signs. |
+| [676 · A bit for the next turn](experiments/676-sectors/) | Predict readings of a three-frequency wave through repeated operations. | A previous winding suffices at the tuned step with known carrier. A change of clock broke the prediction at step 17. |
+| [677 · Every answer from zero](experiments/677-reach/) | Fix a wait and restrict angular frequencies to −K through K. | Every integer from −K to K can follow zero, except at multiples of π. [Lean proof](experiments/677-reach/proof/) for the free equation. |
 
 ## What can a wave count on its own?
 

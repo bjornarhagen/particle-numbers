@@ -2,11 +2,11 @@
 
 [Project overview](README.md) · [Study index](EXPERIMENTS.md) · [Guided examples](EXAMPLES.md)
 
-**December 2026 · Selected milestones through study 648**
+**December 2026 · Selected milestones through study 677 and follow-ups**
 
 I started with a question about numbers. A week later I was asking whether a broken simulation could still give the right answers.
 
-I’m the programmer who started Particle Numbers. I brought the initial idea, chose directions to pursue and asked where the results might be misleading. ChatGPT and Codex proposed many follow-ups, wrote and ran simulations, worked through mathematical arguments, checked results and drafted this account. The questions are paraphrased. Dates mark when the study notes first entered the working project. The first public release was on 27 December.
+I’m the programmer who started Particle Numbers. I brought the initial idea, chose directions to pursue and asked where the results might be misleading. ChatGPT and Codex proposed many follow-ups, wrote and ran simulations, worked through mathematical arguments, checked results and drafted this account. The questions are paraphrased. Study dates mark when the notes first entered the working project. Follow-up dates use the project reports. The first public release was on 27 December.
 
 ## 20 December · Could a number be a moving pattern?
 
@@ -59,6 +59,44 @@ A detector can give the right answer for the wrong reason. Measuring what left t
 ## 27 December · First public edition
 
 I wanted other people to be able to inspect the work while it was still in progress. The AI prepared an edition through [study 648](experiments/648-loss/) with 640 studies in full, two in part and six as source notes. [Sources and omissions](ATTRIBUTION.md) explains what readers can reproduce from this edition.
+
+## 27 December · Does remembering more help?
+
+**An AI follow-up** found that [one fixed rule](experiments/649-universal/) handled both of the earlier noise laws at the specified timing. In [a different task](experiments/650-evidence/), the best action depended on the hidden law. Earlier examples could help.
+
+That made the comparison important. In [672](experiments/672-replication/), the changing memory led by 0.454 percentage points on the main comparison. Giving both designs two calibrated thresholds reduced the gap to 0.038 points, with a paired standard error of 0.031. A linear receiver performed similarly.
+
+## 27 December · What can follow zero?
+
+**Back to my original question.** How much can I predict if I keep only the number?
+
+**The AI kept the view fixed.** After the same addition and wait, [two apparently identical readings](experiments/675-masks/) led to opposite turns. [Study 677](experiments/677-reach/) asked how far apart the answers could get if we fixed the waiting time and the highest frequency first. A [shorter argument](experiments/677-reach/proof/NOTE.md) separated that question from how precisely we could prepare the waves.
+
+**I also asked** whether the same object could show 1 and 3, reverse their order and show 4. How much of that work would the observer have to do? In a separate follow-up the AI tried a [receiver that counts signed returns](followups/loops/). Two fields with the same nine visible loops left different answers, 3 and 9. The choice of detector mattered.
+
+**I asked for another look at the earlier work.** An AI review flagged a detail in [03](experiments/03-twist/). The simulated kick depends on the loop ID. Changing which loops qualify can also change their order and the kick each receives. A fair comparison needs to keep the launch and its kick together.
+
+## 27–28 December · Which details can stay hidden?
+
+**An AI follow-up** required the starting waves to agree at every brightness measurement and in the power at every signed frequency. [Small examples](followups/waves/) still gave several later answers. A [second argument](followups/clock/) explored a whole interval of answers when the band can grow. The written estimates depend on how we construct the waves.
+
+## 28 December · What did we actually check?
+
+**The AI formalized the free range result** from 677 in [Lean](experiments/677-reach/proof/). The proof allows a different launch for each answer. A [second Lean proof](followups/shared/) showed that we can keep the whole brightness curve and the power at every signed frequency identical across launches and still cover any requested interval around zero. The wait must be outside the multiples of π, and the proof allows a larger band. It leaves open how practical the preparation would be.
+
+**Two other AI follow-ups** changed the receiver. One passed [sampled outputs between logic gates](followups/logic/) using a clock and fresh memory. The other [held the input still](followups/spatial/) and let a smaller output ring settle. It traded the clock for spatial alignment and calibration. These are different designs.
+
+## 28 December · Can a gate pass its answer along?
+
+**My question about the observer** was how much of the calculation we give it in advance. A proposal to use three arrows per wire made that question concrete.
+
+**The AI tested two places to put a fixed rotation.** Applying it to the input could change the bit. Putting it in the receiver let [36 NAND gates add two four-bit numbers and a carry](followups/triangles/README.md#reuse-and-arithmetic). All 512 combinations passed with held inputs.
+
+**A timing test exposed a limit.** A rotating triangle still read 1 at every instant. With the other input fixed at 1, [the delayed receiver](followups/triangles/README.md#what-time-does-the-answer-describe) returned 1 when simultaneous NAND required 0.
+
+**I asked whether that answer could be right from another perspective.** The AI traced a camera moving one site per tick. On this particular wave, the camera keeps seeing the same direction. That gives zero turns on the moving input, so NAND with the stationary 1 gives 1. The delayed receiver reaches the same answer here, but it skips part of the camera’s path.
+
+**A separate AI test** used [continuous local interactions](followups/continuous/). Changing the angle of a reference changed NAND to NOR. The output triangle supplied the decision rule. Reading before the waves settled could still give a bad answer.
 
 ## The question I came back to
 

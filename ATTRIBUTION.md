@@ -1,6 +1,6 @@
 # Credit, sources and reuse
 
-Please cite **Particle Numbers (2026), *Particle Numbers*, public edition through study 648**. Include the number of the study, a link to its public revision and a description of any changes. [CITATION.cff](CITATION.cff) gives the project name in a machine-readable form. Cite the underlying papers and data providers directly when you rely on their work.
+Please cite **Particle Numbers (2026), *Particle Numbers*, public edition through study 677**. Include the number of the study, a link to its public revision and a description of any changes. [CITATION.cff](CITATION.cff) gives the project name in a machine-readable form. Cite the underlying papers and data providers directly when you rely on their work.
 
 ## What the license covers
 
@@ -28,7 +28,7 @@ I used AI extensively throughout this project, including for candidate explanati
 | [301](experiments/301-projections/), [390](experiments/390-projections/), [403](experiments/403-walks/), [406](experiments/406-shells/) | The notes identify successive projections, assumptions on zeros of L-functions, and Jacobi’s four-square theorem where used. Detector geometry, resource constraints and error models are choices in this notebook. External results are inputs to the arguments. |
 | [588](experiments/588-identity/), [599](experiments/599-fronts/), [637](experiments/637-audit/)–[648](experiments/648-loss/) | See the local references on observability, inverse problems and [verification](OBSERVER_AUDIT.md). The detector tests use simulated inputs. The audit also tries deliberately incorrect dynamics. |
 
-Python, NumPy, C/C++ compilers, Lean and optionally Matplotlib are external tools. Their distributions and source trees are not bundled. The six Lean files import the Lean standard library as indicated in their source. The references above are a reading guide. Citations within individual studies give more precise credit, including equation and page references.
+Python, NumPy, C/C++ compilers, Lean and optionally Matplotlib are external tools. Their distributions and source trees are not bundled. Six Lean files use the standard library. Nine use Mathlib, four for [study 677](experiments/677-reach/proof/) and five more for [shared measurements](followups/shared/). The optional [output diagram](followups/continuous/triangles.png) was drawn from the project solver with Pillow. The renderer requires local fonts. Neither Pillow nor fonts are bundled. See [sources and methods for 649–677](SOURCES.md) for specific credits, external dependencies and the scope of the additional notes. The references above are a reading guide. Citations within individual studies give more precise credit, including equation and page references.
 
 ## Data omissions
 

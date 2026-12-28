@@ -653,7 +653,36 @@ def run(number):
                645:["persistence.py"],
                646:["phase.py"],
                647:["decoder.py"],
-               648:["loss.py"]}
+               648:["loss.py"],
+               649:["universal.py"],
+               650:["evidence.py"],
+               651:["history.py"],
+               652:["rotation.py"],
+               653:["switching.py"],
+               654:["pointer.py"],
+               655:["window.py"],
+               656:["unlabeled.py"],
+               657:["feedback.py"],
+               658:["ceiling.py"],
+               659:["enclosure.py"],
+               660:["counter.py"],
+               661:["delayed.py"],
+               662:["cutoff.py"],
+               663:["coin.py"],
+               664:["volatility.py"],
+               665:["fluctuations.py"],
+               666:["flux.py"],
+               667:["switchboard.py"],
+               668:["attenuator.py"],
+               669:["tuning.py"],
+               670:["bursts.py"],
+               671:["timescales.py"],
+               672:["replication.py"],
+               673:["basin.py"],
+               674:["closure.py"],
+               675:["masks.py"],
+               676:["sectors.py"],
+               677:["reach.py"]}
     build = ROOT / "build"
     build.mkdir(exist_ok=True)
     src = experiment(number)
@@ -1527,6 +1556,12 @@ def run(number):
     if number == 647:
         shutil.copyfile(experiment(632)/"contrast.py", folder/"source632.py")
         shutil.copyfile(experiment(632)/"check.py", folder/"replay632.py")
+    if number in (649, 651, 652, 654, 657):
+        shutil.copyfile(experiment(632)/"contrast.py", folder/"source632.py")
+        shutil.copyfile(experiment(632)/"check.py", folder/"replay632.py")
+    if number in (668, 671, 672):
+        shutil.copyfile(experiment(654)/"tests.csv", folder/"pointer_table.csv")
+        shutil.copyfile(experiment(659)/"tests.csv", folder/"enclosure_table.csv")
     print(f"Running in {folder}",flush=True)
     for script in scripts[number]:
         subprocess.run([sys.executable, "-B", script], cwd=folder, check=True)
@@ -1535,5 +1570,5 @@ def run(number):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("experiment",type=int,choices=range(1,649))
+    parser.add_argument("experiment",type=int,choices=range(1,678))
     run(parser.parse_args().experiment)

@@ -1,0 +1,30 @@
+{
+ "signed": 4225,
+ "prepared": 204,
+ "agreed_all_sites": 4431,
+ "ordered_trials": 60,
+ "nine_loop": [
+  3,
+  9
+ ],
+ "side_depth_packet": [
+  [
+   3,
+   67,
+   71
+  ],
+  [
+   256,
+   320,
+   577
+  ]
+ ],
+ "pause_after_writes": 17,
+ "paused_read": 5,
+ "resumed_read": 9,
+ "changed_field": [
+  1,
+  1,
+  3
+ ]
+}

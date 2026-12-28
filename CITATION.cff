@@ -4,8 +4,8 @@ type: software
 title: Particle Numbers
 authors:
   - name: Particle Numbers
-version: "648-public"
-date-released: "2026-12-27"
+version: "677-public"
+date-released: "2026-12-28"
 license-url: "https://github.com/the-shop/mitnc/blob/v1.1/versions/MITNC-1.0/LICENSE"
 abstract: "An AI-assisted computational notebook on waves, winding, measurement and memory. This edition includes simulations, mathematical arguments, saved-result checks and selected Lean proofs."
 keywords:

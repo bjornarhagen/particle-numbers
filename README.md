@@ -84,7 +84,7 @@ python3 -B verify.py --quick
 
 It checks saved loop counts, merger records and replay endpoints in 02 and 03. To generate the arrow example in a new directory under `build/`, run `python3 -B run.py 291`.
 
-The [full instructions](REPRODUCIBILITY.md) cover NumPy, compiled simulations, longer checks and six optional Lean files. The [index](EXPERIMENTS.md) keeps all 648 study numbers. **640 studies are included in full, two in part and six as source notes only.** See [data omissions](ATTRIBUTION.md#data-omissions).
+The [full instructions](REPRODUCIBILITY.md) cover NumPy, compiled simulations, longer checks and 15 optional Lean files. The [index](EXPERIMENTS.md) keeps all 677 study numbers. **669 studies are included in full, two in part and six as source notes only.** See [data omissions](ATTRIBUTION.md#data-omissions).
 
 ## Where the checks changed my mind
 
@@ -107,12 +107,17 @@ A simulation describes a chosen setup and time window. A numerical bound depends
 | [When do two waves count as the same particle?](IDENTITY.md) | Which differences can another wave detect? Can waves remember, count and combine two signs? |
 | [Can a wave learn to read another?](CALIBRATION.md) | What remains after an earlier encounter? When does even a perfect reader lose count? |
 | [What does the observer actually compute?](OBSERVER_AUDIT.md) | Can a simple oscillator or even a broken equation give the same answers? Can a reflection replace a scheduled pulse? |
+| [When does experience help?](ADAPTATION.md) | When does a reader need yesterday’s measurements to decide what to do today? |
+| [What can replace memory?](FORGETTING.md) | Can one bit and a coin do better than one bit alone? What changes when we tune the comparison fairly? |
+| [When is a number enough?](SHADOWS.md) | How many different answers can follow zero? [Study 677](experiments/677-reach/proof/) includes a Lean proof. |
+| [What two measurements miss](FOLLOWUPS.md#one-observation-many-futures) | Can waves with identical brightness and mode powers still give different answers? [Lean proof](followups/shared/) |
+| [When can one gate feed another?](FOLLOWUPS.md#when-can-one-gate-feed-another) | Can three arrows carry a bit through an adder? What happens if the receiver mixes readings from different times? |
 | [What fits in a wave?](REPRESENTATIONS.md) | How much storage, computation and precision does a wave representation really take? |
 
 [Failure criteria and outcomes](FALSIFICATION.md) · [Open questions](EXAMPLES.md#open-questions)
 
 ## Credit and reuse
 
-Please cite **Particle Numbers (2026), *Particle Numbers*, public edition through study 648**, with the study number and public commit you used. See [CITATION.cff](CITATION.cff).
+Please cite **Particle Numbers (2026), *Particle Numbers*, public edition through study 677**, with the study number and public commit you used. See [CITATION.cff](CITATION.cff).
 
 This edition is source-available under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE) for eligible original material, including notes and datasets. It excludes Anthropic and the other parties defined in Section 2. Keep the notices and exclusion with copies or substantial portions. [Attribution and scope](ATTRIBUTION.md) explains prior grants, third-party rights and the limits of the exclusion.
