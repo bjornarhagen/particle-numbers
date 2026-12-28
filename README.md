@@ -18,7 +18,7 @@ The second was watching xQc try his hand at game development. Seeing how far he 
 
 I’ve used AI extensively to develop questions, write code, work through arguments, design checks and draft these notes. Mistakes can survive all of those steps. This is a personal project in progress, with no peer review or independent validation. I make no claim of new physics or mathematical priority.
 
-[Research timeline](TIMELINE.md) · [Experiment index](EXPERIMENTS.md) · [Guided examples](EXAMPLES.md) · [Reproduction guide](REPRODUCIBILITY.md) · [Sources and omissions](ATTRIBUTION.md)
+[Where the project stands](#where-the-project-stands) · [Research timeline](TIMELINE.md) · [Experiment index](EXPERIMENTS.md) · [Guided examples](EXAMPLES.md) · [Reproduction guide](REPRODUCIBILITY.md) · [Sources and omissions](ATTRIBUTION.md)
 
 ## What gets lost in a shadow?
 
@@ -57,6 +57,16 @@ The dots trace 100 arrow tips sampled from [run 152 at time 448](experiments/93-
 The choice of what to measure is part of the experiment. Here the **observer** just chooses a view. In [other experiments](OBSERVER_AUDIT.md), the observer is a second system that interacts with the wave and can retain a trace of an earlier encounter.
 
 There's also a difference between walking around the ring and standing still while time passes. Some models track [**charge**](experiments/06-rotation/), a measure of internal rotation over time that can vary continuously.
+
+## Where the project stands
+
+**How much can zero hide?** In one ring model, three waves can start with zero turns, the same brightness at every point and the same power at every signed frequency. After π/2 units of model time, one can wind backwards once, one can still have zero net turns and one can wind forwards once. Each wave has a definite future. Those measurements leave out information needed to predict it. [See what the Lean proof covers](followups/shared/).
+
+**Can a wave carry an answer into the next calculation?** In one simulation, three arrows represent each bit. A [four-bit adder](followups/triangles/README.md#reuse-and-arithmetic) passed all **512 combinations** of two inputs and a carry when the inputs held still. In a [separate test of a single gate](followups/triangles/README.md#what-time-does-the-answer-describe), one input rotated. Both inputs still read 1 in every snapshot. The gate mixed readings from different moments and returned **1 instead of 0** on all 74 readings after startup.
+
+**Can one model reveal several arithmetic operations just by changing the view?** I’m exploring whether an observer can find a useful view without being shown the answers, and how it could tell when the result is ready to read.
+
+[Follow the experiments](FOLLOWUPS.md) · [See how the questions changed](TIMELINE.md)
 
 ## Try it on paper
 
