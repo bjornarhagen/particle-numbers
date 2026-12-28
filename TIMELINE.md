@@ -98,6 +98,16 @@ That made the comparison important. In [672](experiments/672-replication/), the 
 
 **A separate AI test** used [continuous local interactions](followups/continuous/). Changing the angle of a reference changed NAND to NOR. The output triangle supplied the decision rule. Reading before the waves settled could still give a bad answer.
 
+## 28 December · Could I choose the calculation later?
+
+**I asked** if one preparation could give me several arithmetic operations. Could I get rid of a second lane that supplied a reference count?
+
+**An AI suggestion combined two earlier ideas.** Keep the shapes and guides from the two-lane model. Let one side stand still and give each point two faces. The direction of approach chooses which sign to record. This became the [one-lane model](followups/six-views/).
+
+**AI follow-ups tested what the observer had to keep.** The [formal proof](followups/six-views/Encounters.lean) places four labelled points on each branch before the query. A complete recording gives six answers. Pooling all the signs and counting the hits loses information. A [different reader](followups/six-views/FineReadout.lean) recovers the numbers with finer measurements and an integer grid.
+
+**A test changed the question.** A simpler detector got all six readings right. At [one more setting](followups/six-views/MATH.md#a-seventh-question), it gave 2 where the full rule gave 1. The original recording with just four labels cannot answer that extra question. The test used the whole shape. I can choose among the recorded views after a lap. Using an answer in another calculation takes a fresh launch.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

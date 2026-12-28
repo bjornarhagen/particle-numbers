@@ -60,11 +60,15 @@ There's also a difference between walking around the ring and standing still whi
 
 ## Where the project stands
 
+**Can I choose the calculation after the experiment?** I wanted to see whether the same recording could give me a sum or a product. In a [model with one moving lane](followups/six-views/), it can. I put marks worth +1 or −1 on two sets of strips. One set travels past the other. I label four points on each branch before anything moves. If I record every qualifying meeting with both labels and its sign, I can read either input, their sum, both differences and their product from one lap.
+
+**What did we build into it?** Each stationary point has two faces. The direction of approach picks a sign, so the device already knows how to multiply two signs. The [Lean proof](followups/six-views/MATH.md#why-the-six-views-work) assumes every qualifying meeting counts. Give the inputs +1 and −1 the same center. Their only product hit comes at time 15¾. A detector that checks only at whole ticks reports zero instead of −1.
+
 **How much can zero hide?** In one ring model, three waves can start with zero turns, the same brightness at every point and the same power at every signed frequency. After π/2 units of model time, one can wind backwards once, one can still have zero net turns and one can wind forwards once. Each wave has a definite future. Those measurements leave out information needed to predict it. [See what the Lean proof covers](followups/shared/).
 
 **Can a wave carry an answer into the next calculation?** In one simulation, three arrows represent each bit. A [four-bit adder](followups/triangles/README.md#reuse-and-arithmetic) passed all **512 combinations** of two inputs and a carry when the inputs held still. In a [separate test of a single gate](followups/triangles/README.md#what-time-does-the-answer-describe), one input rotated. Both inputs still read 1 in every snapshot. The gate mixed readings from different moments and returned **1 instead of 0** on all 74 readings after startup.
 
-**Can one model reveal several arithmetic operations just by changing the view?** I’m exploring whether an observer can find a useful view without being shown the answers, and how it could tell when the result is ready to read.
+**How could an observer find a useful view without being shown the answers?** [One simpler design](followups/six-views/MATH.md#a-seventh-question) matched all six readings. An extra test at a label outside the recording exposed the difference. How would I know which test to try next, or when I’d seen enough to read an answer?
 
 [Follow the experiments](FOLLOWUPS.md) · [See how the questions changed](TIMELINE.md)
 
@@ -94,7 +98,7 @@ python3 -B verify.py --quick
 
 It checks saved loop counts, merger records and replay endpoints in 02 and 03. To generate the arrow example in a new directory under `build/`, run `python3 -B run.py 291`.
 
-The [full instructions](REPRODUCIBILITY.md) cover NumPy, compiled simulations, longer checks and 15 optional Lean files. The [index](EXPERIMENTS.md) keeps all 677 study numbers. **669 studies are included in full, two in part and six as source notes only.** See [data omissions](ATTRIBUTION.md#data-omissions).
+The [full instructions](REPRODUCIBILITY.md) cover NumPy, compiled simulations, longer checks and 18 optional Lean files. The [index](EXPERIMENTS.md) keeps all 677 study numbers. **669 studies are included in full, two in part and six as source notes only.** See [data omissions](ATTRIBUTION.md#data-omissions).
 
 ## Where the checks changed my mind
 
@@ -122,12 +126,13 @@ A simulation describes a chosen setup and time window. A numerical bound depends
 | [When is a number enough?](SHADOWS.md) | How many different answers can follow zero? [Study 677](experiments/677-reach/proof/) includes a Lean proof. |
 | [What two measurements miss](FOLLOWUPS.md#one-observation-many-futures) | Can waves with identical brightness and mode powers still give different answers? [Lean proof](followups/shared/) |
 | [When can one gate feed another?](FOLLOWUPS.md#when-can-one-gate-feed-another) | Can three arrows carry a bit through an adder? What happens if the receiver mixes readings from different times? |
+| [Can I choose the calculation later?](followups/six-views/) | Which hits do I need to keep to read a sum or product from the same motion? |
 | [What fits in a wave?](REPRESENTATIONS.md) | How much storage, computation and precision does a wave representation really take? |
 
 [Failure criteria and outcomes](FALSIFICATION.md) · [Open questions](EXAMPLES.md#open-questions)
 
 ## Credit and reuse
 
-Please cite **Particle Numbers (2026), *Particle Numbers*, public edition through study 677**, with the study number and public commit you used. See [CITATION.cff](CITATION.cff).
+Please cite **Particle Numbers (2026), *Particle Numbers*, public edition through study 677**, with the study number or follow-up title and the public commit you used. See [CITATION.cff](CITATION.cff).
 
 This edition is source-available under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE) for eligible original material, including notes and datasets. It excludes Anthropic and the other parties defined in Section 2. Keep the notices and exclusion with copies or substantial portions. [Attribution and scope](ATTRIBUTION.md) explains prior grants, third-party rights and the limits of the exclusion.

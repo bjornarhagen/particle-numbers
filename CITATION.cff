@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite Particle Numbers, the study number and the public commit you used. Credit the underlying sources separately."
+message: "Please cite Particle Numbers, the study number or follow-up title and the public commit you used. Credit the underlying sources separately."
 type: software
 title: Particle Numbers
 authors:

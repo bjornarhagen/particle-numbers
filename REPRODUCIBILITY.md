@@ -67,6 +67,19 @@ The second command checks 129 declarations altogether and tests that a witness f
 
 In a replay of 649–677 with Python 3.12 on Apple silicon, 54 of the 58 CSVs matched byte for byte. The test tables in 649, 651, 652 and 657 differed by one unit in the last stored digit in 31 cells altogether. The decision columns were unchanged. All four checkers passed on the regenerated files. Keep the full-precision computations and compare outcomes as well as file bytes.
 
+## Six views from one lap
+
+This [unnumbered follow-up](followups/six-views/) is separate from the 671 numbered checks. Use Python 3.12 with assertions enabled. From the project root, run the short example and the grid test.
+
+~~~sh
+python3 -B followups/six-views/example.py
+python3 -B followups/six-views/sweep.py
+~~~
+
+The program keeps 266 records across 16 label pairs. The sum is −1 from 29 of the records. The sweep checks 11,532 target readings across two layouts. See [all five Python checks](followups/six-views/MATH.md#replay) for the decoder, fractional positions, controls and branch comparisons. They use only the standard library.
+
+The [three additional Lean files](followups/six-views/MATH.md#replay-the-proof) use the same Lean and Mathlib versions as 677. With their imports available, run `python3 -B followups/six-views/verify.py --negative-control`. Expect 77 declaration checks and rejection of the wrong product. The 18 optional Lean files in this edition include these three, the nine for the two wave proofs and the six standard-library files below.
+
 ## Examples by topic
 
 The commands below are a menu. Use the [index](EXPERIMENTS.md) for the full list.

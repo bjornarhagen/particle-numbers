@@ -2,7 +2,19 @@
 
 [Overview](README.md) · [Numbered studies](EXPERIMENTS.md) · [Sources and related work](SOURCES.md#follow-up-methods)
 
-These follow-ups sit outside the numbered experiments. Particle Numbers used substantial AI assistance. Lean checks the shared-measurement existence theorem. The estimates, receiver designs and gate experiments rely on written arguments, integer checks and simulations. The scripts use Python 3.12 with NumPy 2.3.5 and assertions enabled. Run each command inside its linked folder. The project uses separate calculations as internal checks.
+These follow-ups sit outside the numbered experiments. Particle Numbers used substantial AI assistance. Lean checks the shared-measurement existence theorem and selected results for [six views](#one-lap-and-six-readings). The quantitative wave estimates and logic gates rely on written arguments, integer checks and simulations. Use Python 3.12 with assertions enabled. Some studies also need NumPy 2.3.5. Run each command inside its linked folder. The project uses separate calculations as internal checks.
+
+## One lap and six readings
+
+I asked whether I could prepare two numbers once and decide what to calculate later. An AI proposal combined two-sided marks with a height test. In the [worked example](followups/six-views/), one set of strips makes a lap past another. At each qualifying meeting the direction of travel selects a sign. Different pairs of labels select different lists of hits. A sum of −1 can take 29 hits in one view. The example keeps 266 across all 16 label pairs so the choice can come later.
+
+| Question | Answer and limit |
+| --- | --- |
+| What does [Lean check](followups/six-views/MATH.md#why-the-six-views-work)? | One fixed bank supports both inputs, their sum, either difference and their product. Every hit counts. Reuse needs a completed reading and a new preparation. |
+| [What can I discard?](followups/six-views/README.md#what-can-we-throw-away) | Pooling just the number of hits and their signed sum can lose the inputs. Exact fractional time and position plus sign suffice with integer centers and extra decoding. |
+| [What failed?](followups/six-views/MATH.md#when-measurements-fail) | Sampling at whole ticks missed the only product hit for +1 against −1 at center zero. A different design matched six answers yet failed [a seventh](followups/six-views/MATH.md#a-seventh-question). |
+
+Try `python3 -B example.py` in [six-views](followups/six-views/) or [replay the checks](followups/six-views/MATH.md#replay). This is a model of prescribed motion. Its proof gives no automatic selection rule, readiness signal or physical performance claim.
 
 ## One observation, many futures
 
