@@ -157,3 +157,9 @@ The [derivation](followups/six-views/MATH.md) uses modular arithmetic, signed co
 Particle Numbers generated the test marks. The AI-assisted work includes the model, formalization, comparisons and controls. The [decoder](followups/six-views/decoder.py) shares the grid walk with [sweep.py](followups/six-views/sweep.py). The [rational replay](followups/six-views/lane.py) uses a different implementation. [Lean and Mathlib](experiments/677-reach/proof/README.md#replay-from-source) are external dependencies. These checks and the literature comparison are internal. They establish no priority or independent validation.
 
 The [project license and prior grants](ATTRIBUTION.md#what-the-license-covers) apply as stated there. External papers, software and research data remain with their respective rights holders.
+
+## Wave clock
+
+[One wave at different times](followups/wave-clock/) uses the periodic free Schrödinger equation. The finite sum of translated waves at rational fractions of a revival is established. See Lyonell Boulton, George Farmakis and Beatrice Pelloni, [Beyond periodic revivals for linear dispersive PDEs](https://arxiv.org/pdf/2103.01663v2#page=7), Definition 2.2 and Lemmas 2.3–2.4. We use position in turns and frequency multiplier exp(−2πitk²).
+
+For invariance of winding under a deformation avoiding zero, see Jonny Evans, [Winding numbers and the fundamental theorem of algebra](https://www.jde27.uk/tg/pi1-01.html). Adding continuous phase changes gives the product rule for winding. The eighths argument and four-wait construction are project calculations using these tools. Historical priority is open.

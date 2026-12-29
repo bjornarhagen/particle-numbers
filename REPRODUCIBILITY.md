@@ -80,6 +80,17 @@ The program keeps 266 records across 16 label pairs. The sum is −1 from 29 of 
 
 The [three additional Lean files](followups/six-views/MATH.md#replay-the-proof) use the same Lean and Mathlib versions as 677. With their imports available, run `python3 -B followups/six-views/verify.py --negative-control`. Expect 77 declaration checks and rejection of the wrong product. The 18 optional Lean files in this edition include these three, the nine for the two wave proofs and the six standard-library files below.
 
+## Wave clock
+
+From the public root with Python 3.12 and assertions enabled, run
+
+```sh
+python3 -B followups/wave-clock/demo.py --test
+python3 -B followups/wave-clock/check_demo.py
+```
+
+The standard-library demo checks 625 combinations by adding readings of eight signed blocks and measures four complete examples. The second command uses NumPy 2.3.5 to check 625 full inputs at five times each. Look for `[2, 5, None, -1]` on a separate input and a final `PASS`. The [written arguments](followups/wave-clock/MATH.md) cover continuous curves. Neither program writes output files.
+
 ## Examples by topic
 
 The commands below are a menu. Use the [index](EXPERIMENTS.md) for the full list.

@@ -60,6 +60,8 @@ There's also a difference between walking around the ring and standing still whi
 
 ## Where the project stands
 
+**What can I predict from one number?** Imagine a wave on a ring. Its arrows all start with length one. Count their net turns as you walk around. If the count starts at 2 and reaches 5 after one eighth of a revival under the free ring equation, it must be **−1 at three eighths**. At exactly a quarter an arrow somewhere must have length zero, so the count is undefined. At 1/16, 3/16, 5/16 and 7/16 of a revival, we can [choose all four turn counts in advance](followups/wave-clock/). Even a wave that starts at zero turns can carry any four integers. How much of the starting wave do we need to keep to predict them?
+
 **Can I choose the calculation after the experiment?** I wanted to see whether the same recording could give me a sum or a product. In a [model with one moving lane](followups/six-views/), it can. I put marks worth +1 or −1 on two sets of strips. One set travels past the other. I label four points on each branch before anything moves. If I record every qualifying meeting with both labels and its sign, I can read either input, their sum, both differences and their product from one lap.
 
 **What did we build into it?** Each stationary point has two faces. The direction of approach picks a sign, so the device already knows how to multiply two signs. The [Lean proof](followups/six-views/MATH.md#why-the-six-views-work) assumes every qualifying meeting counts. Give the inputs +1 and −1 the same center. Their only product hit comes at time 15¾. A detector that checks only at whole ticks reports zero instead of −1.

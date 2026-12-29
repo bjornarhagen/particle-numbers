@@ -108,6 +108,14 @@ That made the comparison important. In [672](experiments/672-replication/), the 
 
 **A test changed the question.** A simpler detector got all six readings right. At [one more setting](followups/six-views/MATH.md#a-seventh-question), it gave 2 where the full rule gave 1. The original recording with just four labels cannot answer that extra question. The test used the whole shape. I can choose among the recorded views after a lap. Using an answer in another calculation takes a fresh launch.
 
+## 29 December · Can waiting change what a number tells us?
+
+**The question I asked.** Could an intermediate view explain something the ordinary number misses, even if the full object is more complicated? I wanted to try both building in familiar rules and looking for relationships we hadn’t supplied.
+
+**The AI-assisted investigation.** Keep the ring equation and turn counter fixed. At [four waits](followups/wave-clock/) a pattern of initial directions can store four chosen integers. This is deliberate encoding. At two other waits the changes from the starting integer have to cancel whenever the readings exist. That restriction follows from the equation and equal starting lengths.
+
+**A correction during review.** In two cases we mistook the shortest sampled arrow for a bound along the whole curve. For example, the sampled minimum exceeded 0.13607 while the curve dipped below 0.13604. The [new construction](followups/wave-clock/MATH.md#what-protects-the-sampled-count) gives a bound along every segment.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

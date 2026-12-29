@@ -4,6 +4,12 @@
 
 These follow-ups sit outside the numbered experiments. Particle Numbers used substantial AI assistance. Lean checks the shared-measurement existence theorem and selected results for [six views](#one-lap-and-six-readings). The quantitative wave estimates and logic gates rely on written arguments, integer checks and simulations. Use Python 3.12 with assertions enabled. Some studies also need NumPy 2.3.5. Run each command inside its linked folder. The project uses separate calculations as internal checks.
 
+## One wave at different times
+
+[Wave clock](followups/wave-clock/) · [Two proofs](followups/wave-clock/MATH.md)
+
+At one eighth and three eighths of a revival, changes in winding must balance if the wave starts with unit amplitude and both readings exist. At the odd sixteenths before halfway, all four answers can be chosen independently. The starting pattern carries the choices. Written arguments cover the continuous waves. The programs check examples.
+
 ## One lap and six readings
 
 I asked whether I could prepare two numbers once and decide what to calculate later. An AI proposal combined two-sided marks with a height test. In the [worked example](followups/six-views/), one set of strips makes a lap past another. At each qualifying meeting the direction of travel selects a sign. Different pairs of labels select different lists of hits. A sum of −1 can take 29 hits in one view. The example keeps 266 across all 16 label pairs so the choice can come later.
