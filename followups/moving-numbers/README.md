@@ -45,3 +45,11 @@ python3 -B followups/moving-numbers/bounded.py
 * [bounded.py](bounded.py) follows all sites for 40 launches, checks momentum and tests three settings that fail. Its reported positions use 24 integer units per original unit.
 
 These are internal checks of a discrete mathematical model. Its familiar arithmetic comes from deliberate choices of wiring, clock, input patterns and reference pulses. The [derivation](MATH.md) separates what the designer supplies from what the movement does. This AI-assisted work is in progress. It has no external validation or claim of new physics.
+
+## Does the motion forget when the answer does?
+
+**Experimental follow-up.** Run `python3 -B followups/moving-numbers/reverse.py` from the project root. The [reversal test](reverse.py) uses the bounded integer update. Write I(x) for the vector of rounded, capped impulses at position x. Given consecutive snapshots y and z, the previous position is 2y + I(y) − z. The rule recomputes the impulse. There is no need to undo rounding. This requires exact arithmetic on both complete snapshots and access to the update rule.
+
+Fix B=(2,1), C=(1,1) and D=(0,0) in (A*B+C)*D. Every output is zero. All 25 choices of A with both components from −2 to 2 can still be recovered from the last two snapshots. Keeping just the output sites fails. Saving a copy of the answer before reversing uses an extra register, as in [Bennett's reversible computation procedure](https://www.cs.princeton.edu/courses/archive/fall06/cos576/papers/bennett73.html). Running backward is an external operation here.
+
+In an exploratory search at tick six, the best single site gave 23 different position readings. Two sites together, numbered 392 and 460 from zero in this program, distinguished all 25 inputs. Keep the sites fixed and change B to (1,1). Only 13 readings remain. For B=(0,0) just one remains. This is a finite lookup using exact positions. The pair was selected after seeing the data.
