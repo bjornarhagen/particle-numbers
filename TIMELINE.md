@@ -116,6 +116,16 @@ That made the comparison important. In [672](experiments/672-replication/), the 
 
 **A correction during review.** In two cases we mistook the shortest sampled arrow for a bound along the whole curve. For example, the sampled minimum exceeded 0.13607 while the curve dipped below 0.13604. The [new construction](followups/wave-clock/MATH.md#what-protects-the-sampled-count) gives a bound along every segment.
 
+## 31 December · Can one result drive the next?
+
+**The question I asked.** Could we give particle numbers their own simple world and watch what happens? I wanted to keep one ordinary reading throughout a calculation and see what other readings of the same objects might reveal.
+
+**Ongoing experiment.** The AI first tried a clocked spring model in which one multiplication fed another. One exact reading depended on the chosen tick. Refining the clock changed the answer. We now study [the discrete rule on its own terms](followups/moving-numbers/).
+
+Three pairs representing one passed through a multiplication, an addition and another multiplication. The resulting pairs were (6, 4), (4, 6) and (8, 2). A fixed sum gives ten every time. Their differences retain information about the initial choice. The wiring and two reference signals supply essential parts of the arithmetic.
+
+**What the final answer hid.** The output looked right even with extreme motion elsewhere. We limited the force on every link and checked all sites through six ticks. Longer sequences, reuse of the same physical sites and input errors remain open in this version.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

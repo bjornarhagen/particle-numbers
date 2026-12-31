@@ -158,6 +158,16 @@ Particle Numbers generated the test marks. The AI-assisted work includes the mod
 
 The [project license and prior grants](ATTRIBUTION.md#what-the-license-covers) apply as stated there. External papers, software and research data remain with their respective rights holders.
 
+## Moving numbers
+
+The [experimental calculation](followups/moving-numbers/) uses two-cell cyclic convolution, its two real Fourier readings and the classical expression of a product as a signed sum of cubes. The [derivation](followups/moving-numbers/MATH.md) expands the identities directly.
+
+- Carlini, Catalisano and Geramita, [The Solution to Waring’s Problem for Monomials](https://arxiv.org/abs/1110.0745), give general results on decomposing monomials into powers of linear forms.
+- Omidvar and Serra-Garcia, [Synthesis of mass-spring networks from high-level code descriptions](https://arxiv.org/abs/2511.17588), study mechanical computation compiled from a description of a task.
+- Parsa and colleagues, [Universal Mechanical Polycomputation in Granular Matter](https://arxiv.org/abs/2305.17872), use different frequencies to read two logic operations from one simulated grain.
+
+These comparisons put the design in context. The signed launch pattern, fixed clock, bounds and controls here are project calculations. The network is an abstract discrete system. We have no hardware results or priority claim.
+
 ## Wave clock
 
 [One wave at different times](followups/wave-clock/) uses the periodic free Schrödinger equation. The finite sum of translated waves at rational fractions of a revival is established. See Lyonell Boulton, George Farmakis and Beatrice Pelloni, [Beyond periodic revivals for linear dispersive PDEs](https://arxiv.org/pdf/2103.01663v2#page=7), Definition 2.2 and Lemmas 2.3–2.4. We use position in turns and frequency multiplier exp(−2πitk²).

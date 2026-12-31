@@ -1,0 +1,47 @@
+# Can one moving number feed the next calculation?
+
+**Ongoing experiment · 31 December 2026**
+
+[Overview](../../README.md) · [Arithmetic and limits](MATH.md) · [Related work](../../SOURCES.md#moving-numbers)
+
+Suppose one is a pair of numbers whose sum is one. I can write it as (1, 0), (0, 1) or even (2, −1). If I multiply by three, add two and multiply by two, do I always get ten? Does the result remember which one I started with?
+
+In this designed example, **yes to both**. The pairs below come from the positions of moving sites. The same connections are used in every row.
+
+| Start | After ×3, tick 3 | After +2, tick 4 | After ×2, tick 6 | Add the final cells | Subtract them |
+|---|---|---|---|---:|---:|
+| (1, 0) | (2, 1) | (3, 2) | (6, 4) | 10 | 2 |
+| (0, 1) | (1, 2) | (2, 3) | (4, 6) | 10 | −2 |
+| (2, −1) | (3, 0) | (4, 1) | (8, 2) | 10 | 6 |
+
+Three enters as (2, 1). The two being added is (1, 1). The two in the final multiplication is (2, 0). The difference between those two representations matters. Try changing the last pair to (1, 1). Every answer becomes (5, 5). This alternative view can lose information too.
+
+## What moves?
+
+All 1,172 sites start at zero. Only the inputs and two copies of a reference receive an initial push. Each of 10,856 links pushes its two endpoints in opposite directions. Every tick uses one snapshot of all positions. No site asks which operation is in progress.
+
+A number travels as a pattern of signed movements. The next group of sites responds to those movements directly. There is no measurement and relaunch between operations. The same arrangement of 36 sites represents each cell at every stage. This costs far more than calculating with two ordinary registers.
+
+The timing is important. Each pulse works on its first arrival at a fresh group of sites. All inputs, delays and operations are prepared before the run. There is no way here to store the result indefinitely or plug a new operation into the moving system after release.
+
+## What went wrong?
+
+At tick six the unbounded model gives the right answer while a distant site's absolute position exceeds 10¹³³. An observer who looked only at the result would miss that failure.
+
+The [bounded version](bounded.py) limits the force of each link. It uses integer units and preserves every intended first arrival for this six-tick circuit with input cells from −2 through 2 and unit references. There is a price for changing the settings. With (2, 2) in all four inputs, changing the extension limit from 20 to 19 changes the final pair from (40, 40) to (0, 0).
+
+## Try it
+
+Use Python 3.12 with assertions enabled. From the project root, run
+
+```sh
+python3 -B followups/moving-numbers/verify.py
+python3 -B followups/moving-numbers/audit.py
+python3 -B followups/moving-numbers/bounded.py
+```
+
+* [verify.py](verify.py) updates all the moving sites and checks their first arrivals against a shorter calculation. Look for the line `cells 6 4 sum 10 difference 2`.
+* [audit.py](audit.py) compares both cells at each stage with direct arithmetic. It permutes the sites, changes the reference, removes a link and changes the clock.
+* [bounded.py](bounded.py) follows all sites for 40 launches, checks momentum and tests three settings that fail. Its reported positions use 24 integer units per original unit.
+
+These are internal checks of a discrete mathematical model. Its familiar arithmetic comes from deliberate choices of wiring, clock, input patterns and reference pulses. The [derivation](MATH.md) separates what the designer supplies from what the movement does. This AI-assisted work is in progress. It has no external validation or claim of new physics.

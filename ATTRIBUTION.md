@@ -30,6 +30,8 @@ I used AI extensively throughout this project, including for candidate explanati
 
 Python, NumPy, C/C++ compilers, Lean and optionally Matplotlib are external tools. Their distributions and source trees are not bundled. Six Lean files use the standard library. Twelve use Mathlib, four for [study 677](experiments/677-reach/proof/), five for [shared measurements](followups/shared/) and three for [six views](followups/six-views/). The [six-view source notes](SOURCES.md#six-views) credit the proposed model and compare earlier work on signed counts, substitution and cancellation. The project generated the examples and test data. AI assistance included the implementations, formalization and internal reviews. The cited papers supply background. No tables, illustrations or code from them are bundled here. The optional [output diagram](followups/continuous/triangles.png) was drawn from the project solver with Pillow. The renderer requires local fonts. Neither Pillow nor fonts are bundled. See [sources and methods for 649–677](SOURCES.md) for specific credits, external dependencies and the scope of the additional notes. The references above are a reading guide. Citations within individual studies give more precise credit, including equation and page references.
 
+[Moving numbers](followups/moving-numbers/) is an ongoing AI-assisted model study. Its inputs are synthetic. The team wrote the examples, arguments and programs for this project. See [method references](SOURCES.md#moving-numbers) for the background.
+
 The [wave clock](followups/wave-clock/) includes AI-assisted arguments and Python programs written for this project. The [method references](SOURCES.md#wave-clock) explain the established mathematical tools.
 
 ## Data omissions

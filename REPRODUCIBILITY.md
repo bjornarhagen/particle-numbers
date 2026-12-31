@@ -80,6 +80,18 @@ The program keeps 266 records across 16 label pairs. The sum is −1 from 29 of 
 
 The [three additional Lean files](followups/six-views/MATH.md#replay-the-proof) use the same Lean and Mathlib versions as 677. With their imports available, run `python3 -B followups/six-views/verify.py --negative-control`. Expect 77 declaration checks and rejection of the wrong product. The 18 optional Lean files in this edition include these three, the nine for the two wave proofs and the six standard-library files below.
 
+## Moving numbers
+
+The [experimental follow-up](followups/moving-numbers/) uses the Python standard library. With assertions enabled, run
+
+```sh
+python3 -B followups/moving-numbers/verify.py
+python3 -B followups/moving-numbers/audit.py
+python3 -B followups/moving-numbers/bounded.py
+```
+
+Check for the final pair (6, 4), 61 cases on unchanged wiring and 40 complete integer runs. The failed controls are expected. These programs do not write files. The six-tick guarantee depends on range, timing and the explicit input encoding.
+
 ## Wave clock
 
 From the public root with Python 3.12 and assertions enabled, run

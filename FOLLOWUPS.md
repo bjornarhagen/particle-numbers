@@ -4,6 +4,12 @@
 
 These follow-ups sit outside the numbered experiments. Particle Numbers used substantial AI assistance. Lean checks the shared-measurement existence theorem and selected results for [six views](#one-lap-and-six-readings). The quantitative wave estimates and logic gates rely on written arguments, integer checks and simulations. Use Python 3.12 with assertions enabled. Some studies also need NumPy 2.3.5. Run each command inside its linked folder. The project uses separate calculations as internal checks.
 
+## Moving numbers
+
+[Worked example](followups/moving-numbers/) · [Derivation and limits](followups/moving-numbers/MATH.md)
+
+**Experimental.** In a synchronous network a two-cell result drives the next calculation without a measurement between stages. Try three versions of one. Check the sum and difference, then remove a reference signal. The exact and bounded programs share a fixed six-tick schedule. The working example uses fresh sites at each stage.
+
 ## One wave at different times
 
 [Wave clock](followups/wave-clock/) · [Two proofs](followups/wave-clock/MATH.md)
