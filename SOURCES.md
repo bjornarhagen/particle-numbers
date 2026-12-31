@@ -158,6 +158,15 @@ Particle Numbers generated the test marks. The AI-assisted work includes the mod
 
 The [project license and prior grants](ATTRIBUTION.md#what-the-license-covers) apply as stated there. External papers, software and research data remain with their respective rights holders.
 
+## Observing a clocked network
+
+[The observer study](followups/moving-numbers/OBSERVERS.md) uses a graph symmetry to identify information that a group of sites cannot reveal. Its grouped simulation counts neighbors in each class and checks the counts exactly. Both ideas have established precedents.
+
+- Whalen, Brennan, Sauer and Schiff, [Observability and Controllability of Nonlinear Networks: The Role of Symmetry](https://arxiv.org/abs/1307.5478).
+- Neuberger, Sieben and Swift, [Invariant Synchrony Subspaces of Sets of Matrices](https://arxiv.org/abs/1908.05797), on synchrony and equitable partitions.
+
+The permutation, integer simulations, sensor choices, specified error tests and return controls here are project calculations. The articles provide background. Neither paper validates this particular device.
+
 ## Moving numbers
 
 The [experimental calculation](followups/moving-numbers/) uses two-cell cyclic convolution, its two real Fourier readings and the classical expression of a product as a signed sum of cubes. The [derivation](followups/moving-numbers/MATH.md) expands the identities directly.

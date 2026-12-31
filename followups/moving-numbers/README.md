@@ -16,6 +16,8 @@ In this designed example, **yes to both**. The pairs below come from the positio
 
 Three enters as (2, 1). The two being added is (1, 1). The two in the final multiplication is (2, 0). The difference between those two representations matters. Try changing the last pair to (1, 1). Every answer becomes (5, 5). This alternative view can lose information too.
 
+**Update · 1 January 2027.** When the other inputs vary, every reading of the earlier two-site observer becomes ambiguous. [Three different sites](OBSERVERS.md) recover the first input across a stated finite range. That follow-up also tests reuse and the origin of the unit pulse.
+
 ## What moves?
 
 All 1,172 sites start at zero. Only the inputs and two copies of a reference receive an initial push. Each of 10,856 links pushes its two endpoints in opposite directions. Every tick uses one snapshot of all positions. No site asks which operation is in progress.

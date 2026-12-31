@@ -4,6 +4,12 @@
 
 These follow-ups sit outside the numbered experiments. Particle Numbers used substantial AI assistance. Lean checks the shared-measurement existence theorem and selected results for [six views](#one-lap-and-six-readings). The quantitative wave estimates and logic gates rely on written arguments, integer checks and simulations. Use Python 3.12 with assertions enabled. Some studies also need NumPy 2.3.5. Run each command inside its linked folder. The project uses separate calculations as internal checks.
 
+## What survives multiplication by zero?
+
+[Three sites and a lost distinction](followups/moving-numbers/OBSERVERS.md) · Experimental
+
+With the other inputs unknown, the earlier two positions cannot identify the first input. A smaller set of early layers contains the distinction. Test the new observer, change its calibration, then try two ways of changing the device itself.
+
 ## Moving numbers
 
 [Worked example](followups/moving-numbers/) · [Derivation and limits](followups/moving-numbers/MATH.md)

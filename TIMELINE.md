@@ -126,6 +126,14 @@ Three pairs representing one passed through a multiplication, an addition and an
 
 **What the final answer hid.** The output looked right even with extreme motion elsewhere. We limited the force on every link and checked all sites through six ticks. Longer sequences, reuse of the same physical sites and input errors remain open in this version.
 
+## 1 January 2027 · Which part of the motion remembers?
+
+**The question.** Could a fixed observer recover the original pair after multiplying by zero? The earlier example used two positions chosen after looking at the results. It held the other inputs fixed.
+
+**A failed generalization.** Vary the other inputs and every one of the old pair’s 377 possible readings becomes ambiguous. A symmetry explains the problem. Interchanging the first two inputs changes nothing from the third layer onward.
+
+**Ongoing experiment.** The AI found [three sites in the second layer](followups/moving-numbers/OBSERVERS.md) that recover the first input for all 15,625 combinations in the chosen box. A new table works at several times and force limits, then rejects most readings at other limits. The same study tests drawing a unit pulse from an ordered input and clearing the work sites for a second job. Each requires additional structure.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
