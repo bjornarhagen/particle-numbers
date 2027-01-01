@@ -286,6 +286,10 @@ One [three-position stock](followups/moving-numbers/ONE_STOCK.md) tests the [ord
 
 A [nearest-neighbor line](followups/moving-numbers/LOCAL_SIGNAL.md) gives a sharp timing baseline. A [finite vibrating string](followups/moving-numbers/STRING_RETURN.md) can mediate reciprocal contacts and [carry two readings](followups/moving-numbers/LOCAL_READING.md) in separate uses. In a different model, [straight moving links](followups/moving-numbers/LINKED_STREAM.md) carry a [difference of oscillator energies](followups/moving-numbers/ENERGY_SIGNAL.md). A [writer test](followups/moving-numbers/PHASE_WRITER.md) separates phase-independent transmission from preparation. These are ideal classical models.
 
+## 1 January 2027 · What can a finite observer still recover?
+
+For [grid stocks](followups/moving-numbers/GRID_RANGE.md) the direct range depends on distinct roots. [Repeating a cancellation](followups/moving-numbers/BINOMIAL_RANGE.md) can increase the gap between a single average and the full cloud. A [finite array of measurements](followups/moving-numbers/BIN_READER.md) recovers the second input below half the stock width. For two fair steps, [noise](followups/moving-numbers/BIN_NOISE.md) changes the [sample rate](followups/moving-numbers/CLOUD_SAMPLES.md) before information disappears.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

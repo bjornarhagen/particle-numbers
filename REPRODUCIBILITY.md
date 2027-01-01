@@ -573,6 +573,27 @@ python3 -B followups/moving-numbers/phase_bias.py
 
 Check 98 initially vibrating string contacts, the residual from a late echo and the restored string carrying zero then seven. On the separate moving device look for 343 two-stage tests, 1,000 rotations and the failed quarter-turned blank.
 
+## Measurement limits on a grid
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/speed_cost.py
+python3 -B followups/moving-numbers/cost_checks.py
+python3 -B followups/moving-numbers/binomial_range.py
+python3 -B followups/moving-numbers/binomial_collision.py
+python3 -B followups/moving-numbers/grid_range.py
+python3 -B followups/moving-numbers/grid_constraints.py
+python3 -B followups/moving-numbers/bin_reader.py
+python3 -B followups/moving-numbers/bin_checks.py
+python3 -B followups/moving-numbers/bin_noise.py
+python3 -B followups/moving-numbers/cloud_noise.py
+python3 -B followups/moving-numbers/cloud_samples.py
+python3 -B followups/moving-numbers/sample_fit.py
+```
+
+Look for 240 exact coefficient signs, 3,156 linear systems, 350 bin tests and a cubic signal gap. The last two checks compare an analytic separation bound with a small random sampling illustration. The illustration alone does not establish a rate.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

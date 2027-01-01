@@ -110,6 +110,10 @@ Read the [one-stock experiment](followups/moving-numbers/ONE_STOCK.md), [local m
 
 Compare the [discrete line](followups/moving-numbers/LOCAL_SIGNAL.md) with the [string](followups/moving-numbers/STRING_RETURN.md) and its [later shear](followups/moving-numbers/LOCAL_READING.md). The separate [straight link](followups/moving-numbers/LINKED_STREAM.md) has a [positive internal energy version](followups/moving-numbers/ENERGY_SIGNAL.md) with a [phase control](followups/moving-numbers/PHASE_WRITER.md). [Replay the checks](REPRODUCIBILITY.md#local-transmission-and-phase).
 
+## What can a finite observer still recover?
+
+Compare the [unrestricted speed cost](followups/moving-numbers/SPEED_COST.md) with the [grid rule](followups/moving-numbers/GRID_RANGE.md) and [fair-step family](followups/moving-numbers/BINOMIAL_RANGE.md). The [finite observer](followups/moving-numbers/BIN_READER.md), [distribution error](followups/moving-numbers/BIN_NOISE.md) and [independent sample cost](followups/moving-numbers/CLOUD_SAMPLES.md) describe three different measurement questions. [Replay the checks](REPRODUCIBILITY.md#measurement-limits-on-a-grid).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

@@ -60,6 +60,8 @@ There's also a difference between walking around the ring and standing still whi
 
 ## Where the project stands
 
+**When does a hidden input disappear?** In one [two-step model](followups/moving-numbers/BINOMIAL_RANGE.md), a single reading fails first. [Four complex bin averages](followups/moving-numbers/BIN_READER.md) still recover the input. The [number of samples required](followups/moving-numbers/CLOUD_SAMPLES.md) can rise steeply before even the full distribution loses the distinction. These are experimental results for specified preparations.
+
 **Can zero send seven onward?** In the experimental moving model, one reading of 0 × 7 gives zero. A [separate calibrated contact](followups/moving-numbers/TILT_DRIVER.md) can pass seven to a later operation. [Why the shape matters](followups/moving-numbers/SHEAR_READERS.md) and [what a 51/49 split changes](followups/moving-numbers/LOBE_IMBALANCE.md) explain which part depends on preparation.
 
 **How much arithmetic did we put in?** If we [leave both motions unspecified](followups/moving-numbers/MOTION_LAWS.md), exchanging the inputs and regrouping a repeated input allow just two forms of arithmetic under strong assumptions. The [starting shape test](followups/moving-numbers/BLANK_TEST.md) shows why it matters which shapes we try.
