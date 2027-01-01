@@ -177,6 +177,10 @@ The [experimental calculation](followups/moving-numbers/) uses two-cell cyclic c
 
 These comparisons put the design in context. The signed launch pattern, fixed clock, bounds and controls here are project calculations. The network is an abstract discrete system. We have no hardware results or priority claim.
 
+## Driving a stream
+
+The [repeat experiment](followups/moving-numbers/REPEAT.md) uses the earlier multiplier. The [driven adder](followups/moving-numbers/STREAM.md) uses its rounded edge rule in a different graph. Shaping a command to cancel further vibration is established. See Singer and Seering, [Preshaping Command Inputs to Reduce System Vibration](https://doi.org/10.1115/1.2894142), and the [two-impulse explanation](https://repository.gatech.edu/server/api/core/bitstreams/1cff79e5-4161-41e0-baa0-5eb895ad3a3b/content#page=62) in the Georgia Tech repository. Here the two pushes act on the second difference of each symbol stream. The graph, integer ranges, replay and counterexamples are project calculations. There is no priority or physical implementation claim.
+
 ## Timing references
 
 The [arrival reader](followups/moving-numbers/ARRIVAL.md) uses the signed taps of the [clocked network](followups/moving-numbers/MATH.md). Its graph proof propagates signs along edges. The [phase test](followups/moving-numbers/PHASE.md) subtracts squared distances to obtain linear readings, as in the [circle experiment](#modular-circles). The two ordinary coordinates are the sum and difference channels of the two-point discrete Fourier transform. We designed the reference and test cases within the project. No priority claim.

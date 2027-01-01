@@ -146,6 +146,12 @@ Three pairs representing one passed through a multiplication, an addition and an
 
 **On the grid, an unknown start can change the answer.** A [second moving point](followups/moving-numbers/PHASE.md) supplies a rotating reference. It lets one alternating sensor recover the phase and two arithmetic readings. The shift is deliberate and the observer must know which point comes first.
 
+## 1 January 2027 · Can the next answer move another site?
+
+**A second zero can disappear for a while.** Send another zero into the multiplier without clearing the first motion. In 59,682 of 187,500 tests, every position outside the launch layer agreed with silence for at least 12 ticks. [Seven positions](followups/moving-numbers/REPEAT.md) later recover the second factors under a particular preparation.
+
+**A different [15-site adder](followups/moving-numbers/STREAM.md) gives a sum every tick.** Each sender shapes its own signal over five ticks. The passive positions stay so close to zero that even connecting them all to another resting site has no effect. Offsetting a probe lets it notice an arrival but changes later answers. A rounded linear force reproduces the adder's behavior.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

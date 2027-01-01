@@ -4,6 +4,12 @@
 
 These follow-ups sit outside the numbered experiments. Particle Numbers used substantial AI assistance. Lean checks the shared-measurement existence theorem and selected results for [six views](#one-lap-and-six-readings). The quantitative wave estimates and logic gates rely on written arguments, integer checks and simulations. Use Python 3.12 with assertions enabled. Some studies also need NumPy 2.3.5. Run each command inside its linked folder. The project uses separate calculations as internal checks.
 
+## What happens on the second job?
+
+[A second launch](followups/moving-numbers/REPEAT.md) · [Continuous addition](followups/moving-numbers/STREAM.md) · Experimental
+
+Can a second zero become visible without clearing the first motion? Can the receiver use a result to drive another site? Try `python3 -B stream.py` and `python3 -B probe.py` in the moving-numbers folder, then the longer `python3 -B repeat.py` test.
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

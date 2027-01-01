@@ -16,6 +16,8 @@ In this designed example, **yes to both**. The pairs below come from the positio
 
 Three enters as (2, 1). The two being added is (1, 1). The two in the final multiplication is (2, 0). The difference between those two representations matters. Try changing the last pair to (1, 1). Every answer becomes (5, 5). This alternative view can lose information too.
 
+**Can we run again?** [Repeating a launch](REPEAT.md) tests what stays hidden. A [different adder](STREAM.md) gives one sum per tick but cannot directly drive a resting copy.
+
 **When should we read?** A [first movement test](ARRIVAL.md) handles delayed launches in the multiplier. In the grid comparison, [four alternating readings](PHASE.md) use a prepared offset to recover the phase.
 
 **Earlier experiments · 1 January 2027.** [Two measurements that cancel a shared input](TWINS.md) give a reader without a fitted table. [A moving point on a grid](CIRCLES.md) separates predicting a sequence from recovering a sum.
