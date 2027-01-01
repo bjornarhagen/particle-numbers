@@ -60,6 +60,8 @@ There's also a difference between walking around the ring and standing still whi
 
 ## Where the project stands
 
+**Which view gives ordinary arithmetic?** In one [wave overlap model](followups/moving-numbers/OVERLAP.md), asking that a reading [survive a change of grouping](followups/moving-numbers/GROUPING.md) selects the total. The conclusion depends on how a result is reused. Two [continuous detectors](followups/moving-numbers/RECORDER.md) illustrate what recording it costs.
+
 **Can two answers interact in the same format?** [Two position records](followups/moving-numbers/RECORDS.md) can meet through fixed oriented links. [Repeated use](followups/moving-numbers/REUSE.md) preserves two readings of the result with a steep precision cost. [The force check](followups/moving-numbers/FORCE.md) separates required and arbitrary parameters.
 
 **Can the record move into another calculation?** A [fixed network](followups/moving-numbers/HANDOFF.md) carries a product to a third input. [Two views of zero](followups/moving-numbers/BANDS.md) survive this test. The same force samples can give very different behavior [in continuous time](followups/moving-numbers/MECHANICS.md).

@@ -194,6 +194,25 @@ python3 -B followups/moving-numbers/force_rank.py
 
 These scripts check coefficient transfer, alternate spellings, integer scale bounds in the tested cases, superposition of earlier impulses and freedom in the spring law.
 
+## Wave profiles, grouping and energy
+
+From the root with Python 3 and assertions enabled, run
+
+```sh
+python3 -B followups/moving-numbers/overlap.py
+python3 -B followups/moving-numbers/windows.py
+python3 -B followups/moving-numbers/grouping.py
+python3 -B followups/moving-numbers/grouping_check.py
+python3 -B followups/moving-numbers/spread.py
+python3 -B followups/moving-numbers/blind_spot.py
+python3 -B followups/moving-numbers/aperture_bounds.py
+python3 -B followups/moving-numbers/budget_check.py
+python3 -B followups/moving-numbers/sampled_string.py
+python3 -B followups/moving-numbers/recorder.py
+```
+
+Only recorder.py in this section requires NumPy. Compare [string samples](followups/moving-numbers/sampled_string.txt) and [two detector simulations](followups/moving-numbers/recorder.txt). Floating-point diagnostics may vary slightly.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

@@ -1,0 +1,20 @@
+L 1 finite mechanical u0(1) 1.000000000 distributed energy 1/2 feedback first ten 2 -2 -2 2 2 -2 -2 2 2 -2
+L 2 finite mechanical u0(1) 0.849227999 distributed energy 3/4 feedback first ten 2 -2 0 0 -2 2 2 -2 0 0
+L 3 finite mechanical u0(1) 0.849045509 distributed energy 5/6 feedback first ten 2 -2 0 0 0 0 -2 2 2 -2
+L 4 finite mechanical u0(1) 0.849045485 distributed energy 7/8 feedback first ten 2 -2 0 0 0 0 0 0 -2 2
+L 5 finite mechanical u0(1) 0.849045485 distributed energy 9/10 feedback first ten 2 -2 0 0 0 0 0 0 0 0
+L 6 finite mechanical u0(1) 0.849045485 distributed energy 11/12 feedback first ten 2 -2 0 0 0 0 0 0 0 0
+L 7 finite mechanical u0(1) 0.849045485 distributed energy 13/14 feedback first ten 2 -2 0 0 0 0 0 0 0 0
+L 8 finite mechanical u0(1) 0.849045485 distributed energy 15/16 feedback first ten 2 -2 0 0 0 0 0 0 0 0
+L 9 finite mechanical u0(1) 0.849045485 distributed energy 17/18 feedback first ten 2 -2 0 0 0 0 0 0 0 0
+L 10 finite mechanical u0(1) 0.849045485 distributed energy 19/20 feedback first ten 2 -2 0 0 0 0 0 0 0 0
+L 11 finite mechanical u0(1) 0.849045485 distributed energy 21/22 feedback first ten 2 -2 0 0 0 0 0 0 0 0
+L 12 finite mechanical u0(1) 0.849045485 distributed energy 23/24 feedback first ten 2 -2 0 0 0 0 0 0 0 0
+exact line vs three string realizations, site-time pairs 9204
+localized and distributed preparations agree through 6L for L=1..12
+same energy, support and histogram, quarter-cell capture 3/4 and 1/4
+exchange stream and feedback energy, momentum and output checks passed
+full-slot or shifted x gives 1/2, box recoil -3/4, early capture energy 9/16
+attached mass 0.125 position 1.509157819 corrected 2.000000000
+attached mass 0.5 position 0.735758882 corrected 2.000000000
+attached mass 2.0 position 0.230406265 corrected 2.000000000

@@ -201,6 +201,10 @@ The clipped recurrence in [the train proof](followups/moving-numbers/TRAINS.md) 
 
 [Smith](https://arxiv.org/abs/physics/0407032) compares digital waveguides and finite differences on the ideal string. [Hairer, Lubich and Wanner](https://www.math.mcgill.ca/gantumur/docs/down/gniverlet.pdf) cover the Störmer–Verlet method. [UConn numerical analysis notes](https://www.phys.uconn.edu/~rozman/Courses/m3510_19f/downloads/runge-kutta.pdf) give the Runge–Kutta comparison method. The discrete calibration and the launch-specific bounds are internal experiments.
 
+## Meeting positions, observation and convolution
+
+[Bartoszek, Domsta and Pułka](https://link.springer.com/article/10.1007/s40840-017-0575-8) study the noisy midpoint operation on measures. [Analysis notes on convolution](https://fenix.tecnico.ulisboa.pt/downloadFile/2815368242416196/Notas_AR_2425_Ineq_convol_fenix.pdf#page=5) give the background for the grouping proof. [Kino](https://patents.google.com/patent/US3816753A/en) describes an acoustic convolver. [On-chip nonlinear photodetection](https://www.nature.com/articles/s41467-026-74291-7) provides a comparison for spatially resolved optical autocorrelation. Neither physical example verifies the present arithmetic models. Further references on wave impedance and the Heisenberg group appear in the individual notes.
+
 ## Timing references
 
 The [arrival reader](followups/moving-numbers/ARRIVAL.md) uses the signed taps of the [clocked network](followups/moving-numbers/MATH.md). Its graph proof propagates signs along edges. The [phase test](followups/moving-numbers/PHASE.md) subtracts squared distances to obtain linear readings, as in the [circle experiment](#modular-circles). The two ordinary coordinates are the sum and difference channels of the two-point discrete Fourier transform. We designed the reference and test cases within the project. No priority claim.

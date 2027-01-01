@@ -188,6 +188,10 @@ A passive [record of the encounter](followups/moving-numbers/PROBES.md) works on
 
 [Two independent results](followups/moving-numbers/RECORDS.md) can serve as operands. A [six-factor run](followups/moving-numbers/REUSE.md) checks two evaluations after repeated use. The network is designed for a bounded computation. The coefficient positions used in the demonstration have a 225-bit grid denominator.
 
+## 1 January 2027 · What makes a reading ordinary?
+
+A [grouping test](followups/moving-numbers/GROUPING.md) singles out total signed area for a family of ideal wave interactions. Changing the output scale can remove the restriction. A [string experiment](followups/moving-numbers/SAMPLING.md) shows how identical position samples conceal different transfers of momentum. The [reciprocal model](followups/moving-numbers/RECORDER.md) pays for the energy of a recorded result.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

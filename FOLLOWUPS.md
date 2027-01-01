@@ -38,6 +38,10 @@ Start with [one collision](followups/moving-numbers/METER.md). [Multiple links](
 
 [Two earlier results](followups/moving-numbers/RECORDS.md) · [Several interactions](followups/moving-numbers/REUSE.md) · [Which spring choices matter?](followups/moving-numbers/FORCE.md)
 
+## What is a number in a wave profile?
+
+[Hidden motion](followups/moving-numbers/SAMPLING.md) · [Passing profiles](followups/moving-numbers/OVERLAP.md) · [Grouping](followups/moving-numbers/GROUPING.md) · [Fixed blur](followups/moving-numbers/BLUR.md) · [Energy and range](followups/moving-numbers/RANGE.md) · [Reciprocal continuous models](followups/moving-numbers/RECORDER.md)
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

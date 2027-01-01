@@ -46,6 +46,8 @@ The [connected calculation](followups/moving-numbers/HANDOFF.md), marker tests a
 
 The [record interaction](followups/moving-numbers/RECORDS.md), repetition and force classification are AI-assisted construction and internal checks. Their finite calculations and arguments address a specified discrete apparatus. No experimental physics or priority claim follows.
 
+The [grouping argument](followups/moving-numbers/GROUPING.md), receiver comparisons, wave equations and checks were developed with AI assistance. The primary sources give background and comparisons. The proposed devices are mathematical models with internal tests.
+
 The [arrival](followups/moving-numbers/ARRIVAL.md) and [phase](followups/moving-numbers/PHASE.md) experiments use project-generated inputs, AI-assisted derivations and internal checks. See [timing references](SOURCES.md#timing-references).
 
 The [paired observations](followups/moving-numbers/TWINS.md) and [color study](followups/moving-numbers/CIRCLES.md) use synthetic data and AI-assisted code and analysis. See [the original color rule and background](SOURCES.md#modular-circles). No external images or code are bundled with these two studies.
