@@ -42,6 +42,10 @@ Start with [one collision](followups/moving-numbers/METER.md). [Multiple links](
 
 [Hidden motion](followups/moving-numbers/SAMPLING.md) · [Passing profiles](followups/moving-numbers/OVERLAP.md) · [Grouping](followups/moving-numbers/GROUPING.md) · [Fixed blur](followups/moving-numbers/BLUR.md) · [Energy and range](followups/moving-numbers/RANGE.md) · [Reciprocal continuous models](followups/moving-numbers/RECORDER.md)
 
+## Can the answer keep moving?
+
+[Coupled strings](followups/moving-numbers/TRAVELLING.md) · [Speed and accuracy](followups/moving-numbers/RESOLUTION.md) · [Sharper estimate](followups/moving-numbers/CALIBRATION.md) · [Rotations](followups/moving-numbers/POLARIZATION.md) · [Dimension cost of zero](followups/moving-numbers/ZERO.md) · [A nonlinear test](followups/moving-numbers/ZERO_TEST.md) · [One ratio](followups/moving-numbers/RATIO.md) · [Why φ](followups/moving-numbers/SHEAR.md) · [Units](followups/moving-numbers/UNITS.md) · [Accumulated error](followups/moving-numbers/NOISE.md)
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

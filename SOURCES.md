@@ -205,6 +205,10 @@ The clipped recurrence in [the train proof](followups/moving-numbers/TRAINS.md) 
 
 [Bartoszek, Domsta and Pułka](https://link.springer.com/article/10.1007/s40840-017-0575-8) study the noisy midpoint operation on measures. [Analysis notes on convolution](https://fenix.tecnico.ulisboa.pt/downloadFile/2815368242416196/Notas_AR_2425_Ineq_convol_fenix.pdf#page=5) give the background for the grouping proof. [Kino](https://patents.google.com/patent/US3816753A/en) describes an acoustic convolver. [On-chip nonlinear photodetection](https://www.nature.com/articles/s41467-026-74291-7) provides a comparison for spatially resolved optical autocorrelation. Neither physical example verifies the present arithmetic models. Further references on wave impedance and the Heisenberg group appear in the individual notes.
 
+## Traveling records and rotations
+
+[Atanasov, Furlan and Hadjiivanov](https://arxiv.org/pdf/hep-th/0311170#page=2) describe classical factorization of opposite traveling group fields. [Ambainis and Freivalds](https://arxiv.org/abs/quant-ph/9802062) give a related finite automata perspective on rotations. [University of Michigan data science notes](https://socr.umich.edu/DSPA3/DSPA3_notes/DSPA3_03_LinearAlgebra_MatrixComputing_Regression.html) cover singular values of a shear. The wave probes and resource limits here are internal tests with their own assumptions.
+
 ## Timing references
 
 The [arrival reader](followups/moving-numbers/ARRIVAL.md) uses the signed taps of the [clocked network](followups/moving-numbers/MATH.md). Its graph proof propagates signs along edges. The [phase test](followups/moving-numbers/PHASE.md) subtracts squared distances to obtain linear readings, as in the [circle experiment](#modular-circles). The two ordinary coordinates are the sum and difference channels of the two-point discrete Fourier transform. We designed the reference and test cases within the project. No priority claim.

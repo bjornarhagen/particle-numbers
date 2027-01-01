@@ -192,6 +192,14 @@ A passive [record of the encounter](followups/moving-numbers/PROBES.md) works on
 
 A [grouping test](followups/moving-numbers/GROUPING.md) singles out total signed area for a family of ideal wave interactions. Changing the output scale can remove the restriction. A [string experiment](followups/moving-numbers/SAMPLING.md) shows how identical position samples conceal different transfers of momentum. The [reciprocal model](followups/moving-numbers/RECORDER.md) pays for the energy of a recorded result.
 
+## 1 January 2027 · Does an answer have to stop?
+
+I asked that each round consider the mathematics, possible physical models, how they connect, and what could improve the next test.
+
+In one [continuous construction](followups/moving-numbers/TRAVELLING.md) a wave carries a result directly into the next interaction. A [sharper error estimate](followups/moving-numbers/CALIBRATION.md) reduced the sufficient gain by a factor of 654,350 for one three-input task. It also explained a small false signal when we reversed two waves. The [initial accuracy guarantee](followups/moving-numbers/RESOLUTION.md) depends on a small signal. In another [the moving direction](followups/moving-numbers/POLARIZATION.md) can supply exact products by using extra axes. We also checked whether the answer could be sitting in the starting orientation.
+
+A question about constants returned. [Adding one](followups/moving-numbers/SHEAR.md) gives an inverse golden ratio limit on the amplitude under a particular convention. [Changing units](followups/moving-numbers/UNITS.md) changes the limit, and [errors at every step](followups/moving-numbers/NOISE.md) are more restrictive than a noisy last measurement. This gives us a way of testing what a constant means before trying to interpret it physically.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

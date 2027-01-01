@@ -213,6 +213,36 @@ python3 -B followups/moving-numbers/recorder.py
 
 Only recorder.py in this section requires NumPy. Compare [string samples](followups/moving-numbers/sampled_string.txt) and [two detector simulations](followups/moving-numbers/recorder.txt). Floating-point diagnostics may vary slightly.
 
+## Traveling and rotating states
+
+From the root, run with assertions enabled. The three traveling-wave solvers and calibrated.py require NumPy. All other scripts in this group use the standard library.
+
+```sh
+python3 -B followups/moving-numbers/travelling.py
+python3 -B followups/moving-numbers/travelling_check.py
+python3 -B followups/moving-numbers/precision.py
+python3 -B followups/moving-numbers/rays.py
+python3 -B followups/moving-numbers/polarization.py
+python3 -B followups/moving-numbers/diamond.py
+python3 -B followups/moving-numbers/zero_span.py
+python3 -B followups/moving-numbers/permutations.py
+python3 -B followups/moving-numbers/ratio.py
+python3 -B followups/moving-numbers/ratio_check.py
+python3 -B followups/moving-numbers/shear.py
+python3 -B followups/moving-numbers/gram.py
+python3 -B followups/moving-numbers/units.py
+python3 -B followups/moving-numbers/corners.py
+python3 -B followups/moving-numbers/angles.py
+python3 -B followups/moving-numbers/noise.py
+python3 -B followups/moving-numbers/schedule.py
+python3 -B followups/moving-numbers/zero_test.py
+python3 -B followups/moving-numbers/displacement.py
+python3 -B followups/moving-numbers/calibrated.py
+python3 -B followups/moving-numbers/wedge_check.py
+```
+
+Compare normalized wave readings across resolutions. Floating-point diagnostics are separate from the exact algebraic checks and error bounds.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

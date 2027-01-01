@@ -48,6 +48,8 @@ The [record interaction](followups/moving-numbers/RECORDS.md), repetition and fo
 
 The [grouping argument](followups/moving-numbers/GROUPING.md), receiver comparisons, wave equations and checks were developed with AI assistance. The primary sources give background and comparisons. The proposed devices are mathematical models with internal tests.
 
+The [traveling detector](followups/moving-numbers/TRAVELLING.md), [rotation programs](followups/moving-numbers/POLARIZATION.md) and associated bounds, numerical schemes and audits were developed with AI assistance. They are ongoing internal research. No laboratory validation is claimed.
+
 The [arrival](followups/moving-numbers/ARRIVAL.md) and [phase](followups/moving-numbers/PHASE.md) experiments use project-generated inputs, AI-assisted derivations and internal checks. See [timing references](SOURCES.md#timing-references).
 
 The [paired observations](followups/moving-numbers/TWINS.md) and [color study](followups/moving-numbers/CIRCLES.md) use synthetic data and AI-assisted code and analysis. See [the original color rule and background](SOURCES.md#modular-circles). No external images or code are bundled with these two studies.

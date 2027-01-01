@@ -60,17 +60,13 @@ There's also a difference between walking around the ring and standing still whi
 
 ## Where the project stands
 
-**Which view gives ordinary arithmetic?** In one [wave overlap model](followups/moving-numbers/OVERLAP.md), asking that a reading [survive a change of grouping](followups/moving-numbers/GROUPING.md) selects the total. The conclusion depends on how a result is reused. Two [continuous detectors](followups/moving-numbers/RECORDER.md) illustrate what recording it costs.
+**What if multiplication has to work whichever pair meets first?** In a [model of two passing waves](followups/moving-numbers/OVERLAP.md), the same three inputs can leave the entire answer on opposite sides of a line. Both patterns have total area 6. The [grouping test](followups/moving-numbers/GROUPING.md) explains why that total survives, and what changes if the next interaction uses a different scale.
 
-**Can two answers interact in the same format?** [Two position records](followups/moving-numbers/RECORDS.md) can meet through fixed oriented links. [Repeated use](followups/moving-numbers/REUSE.md) preserves two readings of the result with a steep precision cost. [The force check](followups/moving-numbers/FORCE.md) separates required and arbitrary parameters.
+**Can the answer move straight into the next calculation?** The [three-against-five encounter](followups/moving-numbers/METER.md) gives 8 and 15. The original readout requires a running record. [Extra masses](followups/moving-numbers/PROBES.md) keep one, and [additional links](followups/moving-numbers/REUSE.md) let results interact more than once. The precision cost grows quickly.
 
-**Can the record move into another calculation?** A [fixed network](followups/moving-numbers/HANDOFF.md) carries a product to a third input. [Two views of zero](followups/moving-numbers/BANDS.md) survive this test. The same force samples can give very different behavior [in continuous time](followups/moving-numbers/MECHANICS.md).
+**What would a physical detector see?** [Refining the clock](followups/moving-numbers/MECHANICS.md) can spoil the discrete arithmetic. A different [continuous wave model](followups/moving-numbers/TRAVELLING.md) gives a controlled approximation under explicit assumptions. These are theoretical models.
 
-**Can an answer be stored inside the model?** Extra masses [keep the product in their velocities](followups/moving-numbers/PROBES.md) for a chosen time. They also push back. A [comparison with linear waves](followups/moving-numbers/MOTION.md) shows why one total from a collision can be misleading.
-
-**How much does the reader need to see?** In the [packed example](followups/moving-numbers/APERTURE.md), three adjacent sites suffice for every input count. Any two fixed sites eventually fail with a linear reader.
-
-**Can the same run give addition and multiplication?** [Three pulses meet five](followups/moving-numbers/METER.md). The relative positions of three sites give 8 and 15. Changing the spacing inside each packet distributes the calculation across more sites. With [one fixed reading](followups/moving-numbers/READERS.md), different representations of the same signed integer give the same arithmetic. Another reading can tell them apart. We supply the launch, the observation window and the accumulators. Chaining full calculations still requires a restart.
+**Why does the golden ratio turn up?** In a [rotating signal](followups/moving-numbers/RATIO.md) it sets an [amplitude limit](followups/moving-numbers/SHEAR.md) for one operation. [Changing the relative units](followups/moving-numbers/UNITS.md) changes that limit.
 
 **What if we stop driving the chain?** [Two launched pulses](followups/moving-numbers/COLLISION.md) can give a sum or a product at the very same point and tick. A [second description](followups/moving-numbers/TRAINS.md) predicts the motion from freely moving coordinates.
 

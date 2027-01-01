@@ -1,0 +1,32 @@
+Exact budget tests 2112
+T=1, N=2, D=263->16, G=14793.8->900, new scaled error <= 0.13286705 (rounded), new area margin 0.000407926, gain ratio 16.4375
+T=2, N=3, D=29930->37, G=2.55094e+12->3.89844e+06, new scaled error <= 0.19745209 (rounded), new area margin 7.76074e-08, gain ratio 654350
+T=3, N=3, D=1659817->68, G=2.92989e+23->2.01464e+10, new scaled error <= 0.20329454 (rounded), new area margin 1.47275e-11, gain ratio 1.4543e+13
+T=4, N=5, D=309114038->451, G=1.69267e+41->7.67013e+17, new scaled error <= 0.20291642 (rounded), new area margin 3.87326e-19, gain ratio 2.20683e+23
+T=8, N=10, D=161152179145731721->311449, G=8.53849e+153->1.66183e+60, new scaled error <= 0.2028421 (rounded), new area margin 1.78814e-61, gain ratio 5.138e+93
+Sign patterns 2044
+Cone maxima 1/2 3/2 1/2 3/2 1
+Stress tests at epsilon=1/16, raw sign inferred from normalized answer
+T=1 n=64 area=0.999934550 energy error=1.03e-08
+T=1 n=128 area=0.999934735 energy error=2.58e-09
+T=2 n=64 area=0.999870735 energy error=1.01e-08
+T=2 n=128 area=0.999871041 energy error=2.54e-09
+T=3 n=64 area=0.999798268 energy error=9.77e-09
+T=3 n=128 area=0.999798697 energy error=2.44e-09
+D=29930 n=64 calibrated=-11.9999978541 energy error=1.78e-15
+D=29930 n=128 calibrated=-11.9999998657 energy error=0.00e+00
+D=29930 n=256 calibrated=-11.9999999915 energy error=0.00e+00
+D=29930 reversed=0 one sign and three zero controls passed
+D=37 n=64 calibrated=-11.9998887303 energy error=8.56e-10
+D=37 n=128 calibrated=-11.9998908844 energy error=2.14e-10
+D=37 n=256 calibrated=-11.9998910458 energy error=5.36e-11
+D=37 reversed=0 one sign and three zero controls passed
+T=1, D=16, amplitude exponents [0, 3, 9, 20], largest relative area error 6.544969e-05
+T=2, D=32, amplitude exponents [0, 3, 9, 20], largest relative area error 3.245167e-05
+T=3, D=48, amplitude exponents [0, 3, 9, 20], largest relative area error 2.262822e-05
+T=4, D=64, amplitude exponents [0, 3, 9, 20], largest relative area error 1.741834e-05
+All nontrivial permutations gave exact numerical zero 29
+Split free displacement n=32, residual peak 0.00640106201 agrees with telescoping formula
+Split free displacement n=64, residual peak 0.00177335739 agrees with telescoping formula
+Split free displacement n=128, residual peak 0.000465601683 agrees with telescoping formula
+Split free displacement n=256, residual peak 0.000119222328 agrees with telescoping formula
