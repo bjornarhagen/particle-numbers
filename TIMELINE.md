@@ -140,6 +140,12 @@ Three pairs representing one passed through a multiplication, an addition and an
 
 **A separate [modular circle experiment](followups/moving-numbers/CIRCLES.md) starts with an image and adds a motion.** At width 2026 two possible starts always have the same sum. At 2028 identical readings can hide different sums forever. At either width we can predict all future readings from three colors. The choice of motion determines which combination of coordinates the observer sees.
 
+## 1 January 2027 · How does the observer know when to read?
+
+**A valid pulse can look like silence.** One selection of four positions identified both factors when sampled at the right time, yet gave four zeroes on a valid launch. A [different choice](followups/moving-numbers/ARRIVAL.md) puts the silent case just outside our input range. Allow one extra unit per cell and a fifth sensor becomes necessary among the signed rows we tested.
+
+**On the grid, an unknown start can change the answer.** A [second moving point](followups/moving-numbers/PHASE.md) supplies a rotating reference. It lets one alternating sensor recover the phase and two arithmetic readings. The shift is deliberate and the observer must know which point comes first.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

@@ -16,7 +16,9 @@ In this designed example, **yes to both**. The pairs below come from the positio
 
 Three enters as (2, 1). The two being added is (1, 1). The two in the final multiplication is (2, 0). The difference between those two representations matters. Try changing the last pair to (1, 1). Every answer becomes (5, 5). This alternative view can lose information too.
 
-**New experiments · 1 January 2027.** [Two measurements that cancel a shared input](TWINS.md) give a reader without a fitted table. [A moving point on a grid](CIRCLES.md) separates predicting a sequence from recovering a sum.
+**When should we read?** A [first movement test](ARRIVAL.md) handles delayed launches in the multiplier. In the grid comparison, [four alternating readings](PHASE.md) use a prepared offset to recover the phase.
+
+**Earlier experiments · 1 January 2027.** [Two measurements that cancel a shared input](TWINS.md) give a reader without a fitted table. [A moving point on a grid](CIRCLES.md) separates predicting a sequence from recovering a sum.
 
 **Update · 1 January 2027.** When the other inputs vary, every reading of the earlier two-site observer becomes ambiguous. [Three different sites](OBSERVERS.md) recover the first input across a stated finite range. That follow-up also tests reuse and the origin of the unit pulse.
 

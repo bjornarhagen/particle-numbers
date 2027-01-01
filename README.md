@@ -60,6 +60,8 @@ There's also a difference between walking around the ring and standing still whi
 
 ## Where the project stands
 
+**How does an observer know when to read?** Four [initially resting sites](followups/moving-numbers/ARRIVAL.md) distinguish a genuine zero from silence on the original input range. On a grid, a [shifted copy](followups/moving-numbers/PHASE.md) lets four color readings recover the launch phase. Both experiments use a prepared reference.
+
 **Two new experiments.** [Paired sensors](followups/moving-numbers/TWINS.md) recover both inputs without a fitted table. A [moving dot on a grid](followups/moving-numbers/CIRCLES.md) shows how a perfect forecast can still leave the ordinary sum unknown.
 
 **Ongoing experiment · Where does the input go when we multiply by zero?** Three [positions inside the first multiplication](followups/moving-numbers/OBSERVERS.md) reveal which pair entered first in 15,625 test launches. Watching every later layer cannot settle that question. Swapping the factors leaves those layers unchanged.

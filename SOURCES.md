@@ -177,6 +177,10 @@ The [experimental calculation](followups/moving-numbers/) uses two-cell cyclic c
 
 These comparisons put the design in context. The signed launch pattern, fixed clock, bounds and controls here are project calculations. The network is an abstract discrete system. We have no hardware results or priority claim.
 
+## Timing references
+
+The [arrival reader](followups/moving-numbers/ARRIVAL.md) uses the signed taps of the [clocked network](followups/moving-numbers/MATH.md). Its graph proof propagates signs along edges. The [phase test](followups/moving-numbers/PHASE.md) subtracts squared distances to obtain linear readings, as in the [circle experiment](#modular-circles). The two ordinary coordinates are the sum and difference channels of the two-point discrete Fourier transform. We designed the reference and test cases within the project. No priority claim.
+
 ## Modular circles
 
 The starting rule for the [color experiment](followups/moving-numbers/CIRCLES.md) came from [@Hermit_Thrush’s image](https://x.com/Hermit_Thrush/status/2138627970595946992) of x²+y² modulo 2027 and a question about 2026. For established finite-field counts see [The circle equation over finite fields](https://backend.orbit.dtu.dk/ws/portalfiles/portal/142081202/SubmissionQM_CircleEquationFields.pdf). Recovering linear measurements by subtracting squared distances is standard. The project added the affine updates, tested composite widths and compared the resulting information with two-cell convolution. No priority claim.

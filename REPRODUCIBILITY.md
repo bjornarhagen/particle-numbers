@@ -80,6 +80,10 @@ The program keeps 266 records across 16 label pairs. The sum is −1 from 29 of 
 
 The [three additional Lean files](followups/six-views/MATH.md#replay-the-proof) use the same Lean and Mathlib versions as 677. With their imports available, run `python3 -B followups/six-views/verify.py --negative-control`. Expect 77 declaration checks and rejection of the wrong product. The 18 optional Lean files in this edition include these three, the nine for the two wave proofs and the six standard-library files below.
 
+## Timing references
+
+Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).
+
 ## Paired measurements and modular circles
 
 Run `python3 -B followups/moving-numbers/twins.py` and `python3 -B followups/moving-numbers/circles.py` with NumPy 2.3.5. Expect 15,625 correct two-tick recoveries per known limit from 17 to 40 and 54,756 affine predictions. The deliberate failures are described in [the paired sensor study](followups/moving-numbers/TWINS.md) and [the circle experiment](followups/moving-numbers/CIRCLES.md). These checks run separately.
