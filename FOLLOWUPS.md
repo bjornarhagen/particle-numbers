@@ -146,6 +146,10 @@ Try a [fixed detector](followups/moving-numbers/FIXED_DETECTOR.md) on different 
 
 Compare the [ratio theorem](followups/moving-numbers/ONE_RATIO.md) with [finite precision](followups/moving-numbers/NEAR_READERS.md), the [cost of a new view](followups/moving-numbers/SPLIT_READERS.md) and a [bounded reuse test](followups/moving-numbers/CHAIN_TEST.md) with a [depth certificate](followups/moving-numbers/WITNESS_DEPTH.md). Find the possible readings from [one table](followups/moving-numbers/BLIND_READERS.md), then [change one rule](followups/moving-numbers/COMMON_READER.md) and [identify the common direction](followups/moving-numbers/HIDDEN_PLANE.md). [Replay the checks](REPRODUCIBILITY.md#testing-an-arithmetic-perspective).
 
+## What if the two devices disagree about the coordinates?
+
+Move the origin of the formal variable inside one apparatus. A [fitted reading](followups/moving-numbers/FRAME_SHIFT.md) can make the two products agree everywhere while failing multiplication by a small amount under both. [Replay the checks](REPRODUCIBILITY.md#relative-frame-control).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

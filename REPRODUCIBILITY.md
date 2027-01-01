@@ -742,6 +742,17 @@ python3 -B followups/moving-numbers/support_scan.py
 
 Check finite grids against the uniform proofs, then run the bounded disagreement test. The prefix and support calculations use exact arithmetic. The two-table search selects rows numerically before checking both multiplication tables exactly.
 
+## Relative frame control
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/frame_shift.py
+python3 -B followups/moving-numbers/frame_change.py
+```
+
+Check the shifted product directly and by translating inputs and outputs. A common change of coordinates preserves the number of shared exact readings. A relative change need not.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).
