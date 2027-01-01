@@ -60,6 +60,8 @@ There's also a difference between walking around the ring and standing still whi
 
 ## Where the project stands
 
+**What can a zero keep?** In an experimental [moving cloud](followups/moving-numbers/PACKET_SHEAR.md), 0 × 7 has average height zero and [tilt seven](followups/moving-numbers/PACKET_VIEWS.md). The cloud itself can [drive the next calculation](followups/moving-numbers/PACKET_CHAIN.md). The connection rules supply the operations. The model has no demonstrated physical implementation.
+
 **What else is in a wave that reads zero?** Two [balanced pulses](followups/moving-numbers/MOMENTS.md) can multiply their first moments. In the same model, [five readings of one outgoing wave](followups/moving-numbers/TRIPLES.md) recover three coefficients of a polynomial product. The [precision requirement](followups/moving-numbers/SIXTH.md) grows rapidly.
 
 **Can a moving zero affect the next wave?** Two [balanced inputs](followups/moving-numbers/BALANCED.md) leave a small signal in a string model. In a [different wave equation](followups/moving-numbers/CURRENTS.md), retracing a path undoes its effect exactly. A [square loop](followups/moving-numbers/LOOPS.md) can turn the next wave even though it ends where it started.

@@ -238,6 +238,12 @@ In one two-stage wave model, [requiring bounded measurement gain](followups/movi
 
 A [median of three observations](followups/moving-numbers/MEDIAN.md) handles a carrier family that defeats any common linear reading in the ideal setting. It also gives a [finite integer guarantee](followups/moving-numbers/MEDIAN_WINDOW.md). For arbitrary real inputs a finite set of spatial averages can give [exactly the same measurements as silence](followups/moving-numbers/APERTURE_COLLISION.md) even without noise. The receiver assumptions decide which claims survive.
 
+## 1 January 2027 · Can the product remember both inputs?
+
+**I wanted one ordinary view through a whole calculation, then a chance to look at that same object from another direction.** The [moving packet](followups/moving-numbers/PACKET_SHEAR.md) uses its vertical center as the number. Sliding the cloud horizontally and then shearing it multiplies. For 2 × 3 the vertical center is six, the horizontal center two and the tilt three.
+
+**What did we supply?** The shear already contains a product. Each result needs a fresh cloud and fixed connections to the right senders. [Eight tracks](followups/moving-numbers/PACKET_CHAIN.md) carry a calculation without stopping to measure the intermediate values. On the [last cloud](followups/moving-numbers/PACKET_VIEWS.md) you can still tell 0 × 7 from 7 × 0. Their effects on the next blank are identical.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

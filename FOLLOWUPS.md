@@ -70,6 +70,10 @@ Compare [one measurement for ordinary multiplication](followups/moving-numbers/S
 
 Start with [how a carrier can change](followups/moving-numbers/CARRIER_ERROR.md), [a selection rule for ordinary arithmetic](followups/moving-numbers/STABLE_CHOICE.md) and [the limits of averaging](followups/moving-numbers/APERTURE_LIMIT.md). [Replay the checks](REPRODUCIBILITY.md#ordinary-gain-and-alternate-views).
 
+## Can the product remember both inputs?
+
+The [packet model](followups/moving-numbers/PACKET_SHEAR.md) gives a [reusable answer](followups/moving-numbers/PACKET_CHAIN.md) with [more than one property](followups/moving-numbers/PACKET_VIEWS.md). Test the [cost of a program](followups/moving-numbers/PACKET_CAPACITY.md), the [bound on rotations](followups/moving-numbers/GENERATOR.md), the [periodic grid](followups/moving-numbers/GRID_PACKET.md) and a [finite board](followups/moving-numbers/PACKET_TILES.md) that computes with wraparound. [Replay the checks](REPRODUCIBILITY.md#moving-packet-checks).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

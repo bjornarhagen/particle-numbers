@@ -377,6 +377,29 @@ python3 -B followups/moving-numbers/null_bracket.py
 
 The proofs use the normalized mixed velocity unless the note states that it treats the full system. The field programs include deliberate failures. The power-series programs bound measured errors and test finite coefficient identities.
 
+## Moving packet checks
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/generator_bound.py
+python3 -B followups/moving-numbers/rotation_control.py
+python3 -B followups/moving-numbers/packet_shear.py
+python3 -B followups/moving-numbers/packet_maps.py
+python3 -B followups/moving-numbers/packet_chain.py
+python3 -B followups/moving-numbers/packet_crossings.py
+python3 -B followups/moving-numbers/grid_packet.py
+python3 -B followups/moving-numbers/deposit_check.py
+python3 -B followups/moving-numbers/packet_views.py
+python3 -B followups/moving-numbers/packet_tilt.py
+python3 -B followups/moving-numbers/packet_program.py
+python3 -B followups/moving-numbers/packet_scale.py
+python3 -B followups/moving-numbers/packet_tiles.py
+python3 -B followups/moving-numbers/tile_period.py
+```
+
+These programs check moment identities, crossing order, hidden tilt, propagation through generated programs, finite-resolution failures and exact finite-board permutations. A fixed interval bound applies only to the stated rotation model.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).
