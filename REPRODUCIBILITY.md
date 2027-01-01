@@ -717,6 +717,31 @@ python3 -B followups/moving-numbers/detector_range.py
 
 Check two coupled oscillators, a finite observation aperture, the full orbit and a clocked rational flow. Two further programs test Gaussian blur on a uniform interval. These are controlled models.
 
+## Testing an arithmetic perspective
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/one_ratio.py
+python3 -B followups/moving-numbers/rotation_bounds.py
+python3 -B followups/moving-numbers/near_readers.py
+python3 -B followups/moving-numbers/cube_readers.py
+python3 -B followups/moving-numbers/split_readers.py
+python3 -B followups/moving-numbers/feedback_check.py
+python3 -B followups/moving-numbers/chain_test.py
+python3 -B followups/moving-numbers/chain_bounds.py
+python3 -B followups/moving-numbers/blind_readers.py
+python3 -B followups/moving-numbers/blind_tests.py
+python3 -B followups/moving-numbers/common_reader.py
+python3 -B followups/moving-numbers/scaled_change.py
+python3 -B followups/moving-numbers/hidden_plane.py
+python3 -B followups/moving-numbers/plane_noise.py
+python3 -B followups/moving-numbers/witness_depth.py
+python3 -B followups/moving-numbers/support_scan.py
+```
+
+Check finite grids against the uniform proofs, then run the bounded disagreement test. The prefix and support calculations use exact arithmetic. The two-table search selects rows numerically before checking both multiplication tables exactly.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

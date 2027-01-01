@@ -142,6 +142,10 @@ Start with the [width test](followups/moving-numbers/WIDTH_TEST.md) and compare 
 
 Try a [fixed detector](followups/moving-numbers/FIXED_DETECTOR.md) on different clouds, [turn its reading into a motion](followups/moving-numbers/LOCAL_DIVIDER.md) and [move its starting point](followups/moving-numbers/PROBE_RECOIL.md). Compare the [clocked reset](followups/moving-numbers/RATIONAL_SCALE.md) with the [best sensitivity](followups/moving-numbers/MINIMAL_RECOIL.md). The [mixed stock](followups/moving-numbers/MIXED_STOCK.md) separates the cost of sampling from exact detection. [Replay the checks](REPRODUCIBILITY.md#physical-detector-and-sensitivity).
 
+## Which arithmetic view survives a change inside?
+
+Compare the [ratio theorem](followups/moving-numbers/ONE_RATIO.md) with [finite precision](followups/moving-numbers/NEAR_READERS.md), the [cost of a new view](followups/moving-numbers/SPLIT_READERS.md) and a [bounded reuse test](followups/moving-numbers/CHAIN_TEST.md) with a [depth certificate](followups/moving-numbers/WITNESS_DEPTH.md). Find the possible readings from [one table](followups/moving-numbers/BLIND_READERS.md), then [change one rule](followups/moving-numbers/COMMON_READER.md) and [identify the common direction](followups/moving-numbers/HIDDEN_PLANE.md). [Replay the checks](REPRODUCIBILITY.md#testing-an-arithmetic-perspective).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

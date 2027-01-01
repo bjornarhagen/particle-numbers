@@ -60,6 +60,8 @@ There's also a difference between walking around the ring and standing still whi
 
 ## Where the project stands
 
+**Can a second arithmetic view pass every local test and still be wrong?** A [twelve-coordinate example](followups/moving-numbers/NEAR_READERS.md) passes to within one millionth, yet a [bounded program](followups/moving-numbers/CHAIN_TEST.md) exposes the difference. Keeping one reader fixed across [two internal rules](followups/moving-numbers/COMMON_READER.md) can isolate the ordinary view. A [blind test](followups/moving-numbers/HIDDEN_PLANE.md) recovers that direction without labeling it. These are experimental results for constructed laws.
+
 **When does a hidden input disappear?** In one [two-step model](followups/moving-numbers/BINOMIAL_RANGE.md), a single reading fails first. [Four complex bin averages](followups/moving-numbers/BIN_READER.md) still recover the input. The [number of samples required](followups/moving-numbers/CLOUD_SAMPLES.md) can rise steeply before even the full distribution loses the distinction. These are experimental results for specified preparations.
 
 **Can zero send seven onward?** In the experimental moving model, one reading of 0 × 7 gives zero. A [separate calibrated contact](followups/moving-numbers/TILT_DRIVER.md) can pass seven to a later operation. [Why the shape matters](followups/moving-numbers/SHEAR_READERS.md) and [what a 51/49 split changes](followups/moving-numbers/LOBE_IMBALANCE.md) explain which part depends on preparation.

@@ -318,6 +318,10 @@ For [any known compact horizontal stock](followups/moving-numbers/WIDTH_TEST.md)
 
 One [calibrated shape](followups/moving-numbers/FIXED_DETECTOR.md) launches a [mechanical divider](followups/moving-numbers/LOCAL_DIVIDER.md) across many disturbances. [Misalignment](followups/moving-numbers/PROBE_RECOIL.md) leaves a trace. A [clocked correction](followups/moving-numbers/RATIONAL_SCALE.md) removes the golden boundary at a [quantifiable cost](followups/moving-numbers/MINIMAL_RECOIL.md).
 
+## 1 January 2027 · Which arithmetic view survives a change inside?
+
+The [ordinary ratio](followups/moving-numbers/ONE_RATIO.md) is forced under a common scale update. Another model admits a [false second view](followups/moving-numbers/NEAR_READERS.md) to within one millionth. [A second law](followups/moving-numbers/COMMON_READER.md) restores a stable common reading. [Product differences](followups/moving-numbers/HIDDEN_PLANE.md) can reveal its direction without labeling it.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
