@@ -112,6 +112,31 @@ python3 -B gaps.py
 
 The first three compare direct pulses with the logic reading. The next two test the independent-coordinate solution. The last uses increments of distance. These programs use only the standard library.
 
+## Reading the collision records
+
+From `followups/moving-numbers` run the following Python 3 programs with assertions enabled. They use generated inputs and the standard library.
+
+```sh
+python3 -B meter.py
+python3 -B meter_check.py
+python3 -B polynomial.py
+python3 -B contact_check.py
+python3 -B marked.py
+python3 -B guard.py
+python3 -B guard_check.py
+python3 -B digits.py
+python3 -B digits_check.py
+python3 -B positions.py
+python3 -B compose.py
+python3 -B staggered.py
+python3 -B half_rate.py
+python3 -B control.py
+python3 -B finish.py
+python3 -B finish_check.py
+```
+
+The coefficient, band, sampling and timing checks are separate. The composition script feeds the measured coefficients to a new launch. No formal proof assistant or physical apparatus is involved.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

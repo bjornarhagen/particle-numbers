@@ -36,6 +36,8 @@ The [listener](followups/moving-numbers/TAP.md), [bit product](followups/moving-
 
 The [collision](followups/moving-numbers/COLLISION.md), [train](followups/moving-numbers/TRAINS.md) and [gap](followups/moving-numbers/GAPS.md) studies include AI-assisted proofs and independent implementations. See the [Toda comparison](SOURCES.md#pulses-and-the-ultradiscrete-toda-equation).
 
+The [integer](followups/moving-numbers/METER.md), [polynomial](followups/moving-numbers/POLYNOMIAL.md), [reader](followups/moving-numbers/READERS.md) and [timing](followups/moving-numbers/TIMING.md) studies include AI-assisted designs, arguments, programs and internal review. See [prior computation and numeration](SOURCES.md#polynomial-readings-and-prior-computation).
+
 The [arrival](followups/moving-numbers/ARRIVAL.md) and [phase](followups/moving-numbers/PHASE.md) experiments use project-generated inputs, AI-assisted derivations and internal checks. See [timing references](SOURCES.md#timing-references).
 
 The [paired observations](followups/moving-numbers/TWINS.md) and [color study](followups/moving-numbers/CIRCLES.md) use synthetic data and AI-assisted code and analysis. See [the original color rule and background](SOURCES.md#modular-circles). No external images or code are bundled with these two studies.

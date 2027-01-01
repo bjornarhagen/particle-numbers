@@ -22,6 +22,8 @@ Three enters as (2, 1). The two being added is (1, 1). The two in the final mult
 
 **What can move freely?** A [pulse collision](COLLISION.md) gives arithmetic on bits. A [change of coordinates](TRAINS.md) predicts an entire train. [Gap measurements](GAPS.md) allow denser collisions.
 
+**Can both operations use the same run?** Start with [one central link](METER.md), then explore [coefficients](POLYNOMIAL.md), [two arithmetic readings](READERS.md) and [timing faults](TIMING.md).
+
 **When should we read?** A [first movement test](ARRIVAL.md) handles delayed launches in the multiplier. In the grid comparison, [four alternating readings](PHASE.md) use a prepared offset to recover the phase.
 
 **Earlier experiments · 1 January 2027.** [Two measurements that cancel a shared input](TWINS.md) give a reader without a fitted table. [A moving point on a grid](CIRCLES.md) separates predicting a sequence from recovering a sum.

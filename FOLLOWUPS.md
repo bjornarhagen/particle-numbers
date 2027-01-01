@@ -18,6 +18,10 @@ An [extra reader](followups/moving-numbers/TAP.md) keeps the original sum intact
 
 [Bit arithmetic](followups/moving-numbers/COLLISION.md) needs no further pushes. [Pulse trains](followups/moving-numbers/TRAINS.md) admit a change of coordinates, with a sharp limit. [Gap measurements](followups/moving-numbers/GAPS.md) reveal where saturation matters.
 
+## Can one observation recover arithmetic?
+
+Start with [one collision](followups/moving-numbers/METER.md). [Multiple links](followups/moving-numbers/POLYNOMIAL.md) give the coefficients of a product. [Two evaluations](followups/moving-numbers/READERS.md) show what changes with representation. [Timing controls](followups/moving-numbers/TIMING.md) separate arrival from completion.
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

@@ -164,6 +164,14 @@ Three pairs representing one passed through a multiplication, an addition and an
 
 **There is another way to follow [a whole train](followups/moving-numbers/TRAINS.md).** Shift the starting points, move them freely, sort and undo the shifts by rank. A close pair can break the rule. Measuring [gaps between neighbors](followups/moving-numbers/GAPS.md) instead of displacements makes the description work for denser inputs under specified settings.
 
+## 1 January 2027 · Can the same motion give two kinds of arithmetic?
+
+**The first test used [three pulses and five pulses](followups/moving-numbers/METER.md).** Two neighboring gaps register totals of 8 and 38 in prepared units. The first total gives the sum. Half the difference gives the product. Both come from the same run with no commands after launch.
+
+**The [location of each meeting](followups/moving-numbers/POLYNOMIAL.md) can stand for a different power of x.** We used this to build inputs with two spellings of zero. Under [one fixed reading](followups/moving-numbers/READERS.md), both zeros keep giving the same ordinary sums and products. The same records give different answers when we change the evaluation point.
+
+**The limits matter.** The inputs use a particular order and timing. A [delivery marker](followups/moving-numbers/TIMING.md) can appear before the calculation finishes. The proof concerns prepared integers. A new full calculation needs a way to launch the recorded coefficients again.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

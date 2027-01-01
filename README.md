@@ -60,6 +60,8 @@ There's also a difference between walking around the ring and standing still whi
 
 ## Where the project stands
 
+**Can the same run give addition and multiplication?** [Three pulses meet five](followups/moving-numbers/METER.md). The relative positions of three sites give 8 and 15. Changing the spacing inside each packet distributes the calculation across more sites. With [one fixed reading](followups/moving-numbers/READERS.md), different representations of the same signed integer give the same arithmetic. Another reading can tell them apart. We supply the launch, the observation window and the accumulators. Chaining full calculations still requires a restart.
+
 **What if we stop driving the chain?** [Two launched pulses](followups/moving-numbers/COLLISION.md) can give a sum or a product at the very same point and tick. A [second description](followups/moving-numbers/TRAINS.md) predicts the motion from freely moving coordinates.
 
 **Can a passive site multiply?** A [driven network](followups/moving-numbers/PRODUCT.md) shows the product of two bits three ticks after each submission. A [control](followups/moving-numbers/ROUTING.md) shows how readily the wiring can supply a whole answer table.
