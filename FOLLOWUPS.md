@@ -190,6 +190,10 @@ Try a [complete shorter message inside a longer one](followups/moving-numbers/LE
 
 Compare [an unordered stream](followups/moving-numbers/COUNTED_COMPARE.md) with [a fresh sender](followups/moving-numbers/FRESH_REFERENCE.md). The [exact state cost](followups/moving-numbers/COMPARE_MEMORY.md) changes when the device also receives [neutral species and zero](followups/moving-numbers/MARKED_DELIVERY.md). A [timing calculation](followups/moving-numbers/FLASH_LIMIT.md) identifies what the entrance counter contributes. [Replay the checks](REPRODUCIBILITY.md#arrival-and-flash-tests).
 
+## Can the collision table itself reveal a word comparison?
+
+Start with a [fixed two-port preparation](followups/moving-numbers/BLIND_COMPARISON.md) and its [stock bound](followups/moving-numbers/STOCK_MINIMUM.md). Then try the [consumptive receiver](followups/moving-numbers/CONTACT_REDUCTION.md) and [allow the reverse orientation](followups/moving-numbers/CONTACT_ERRORS.md). [Replay the checks](REPRODUCIBILITY.md#selective-contacts).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

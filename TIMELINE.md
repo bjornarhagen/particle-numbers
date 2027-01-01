@@ -366,6 +366,10 @@ An [old criterion for unordered arrival](followups/moving-numbers/COMPLETION_ORD
 
 A [known size](followups/moving-numbers/COUNTED_COMPARE.md) lets a receiver wait for every signal particle. We counted the [minimum states](followups/moving-numbers/COMPARE_MEMORY.md) and [included explicit zero](followups/moving-numbers/MARKED_DELIVERY.md). Even [perfect binding times](followups/moving-numbers/FLASH_LIMIT.md) leave substantial uncertainty between a missing particle and a different word.
 
+## 2 January 2027 · Can the collision table itself reveal a word comparison?
+
+A [fixed preparation](followups/moving-numbers/BLIND_COMPARISON.md) compares arbitrary lengths at a shared unknown integer setting. [Choosing and consuming the contacts](followups/moving-numbers/CONTACT_REDUCTION.md) turns the difference into a visible packet. A small rate of [reverse encounters](followups/moving-numbers/CONTACT_ERRORS.md) can spoil it.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

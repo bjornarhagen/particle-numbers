@@ -951,6 +951,23 @@ python3 -B followups/moving-numbers/flash_integrals.py
 
 The checks cover prefix distinctions, whole delivery with an explicit zero, a conventional unordered sender and exact small-case integrations of the timing error.
 
+## Selective contacts
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/blind_comparison.py
+python3 -B followups/moving-numbers/comparison_gate.py
+python3 -B followups/moving-numbers/contact_reduction.py
+python3 -B followups/moving-numbers/contact_paths.py
+python3 -B followups/moving-numbers/contact_errors.py
+python3 -B followups/moving-numbers/contact_races.py
+python3 -B followups/moving-numbers/stock_minimum.py
+python3 -B followups/moving-numbers/stock_collisions.py
+```
+
+Replay the direct comparisons, all reduction orders from small seeds, exact orientation races and restricted single-use calibration bound.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).
