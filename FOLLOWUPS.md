@@ -22,6 +22,10 @@ An [extra reader](followups/moving-numbers/TAP.md) keeps the original sum intact
 
 Start with [one collision](followups/moving-numbers/METER.md). [Multiple links](followups/moving-numbers/POLYNOMIAL.md) give the coefficients of a product. [Two evaluations](followups/moving-numbers/READERS.md) show what changes with representation. [Timing controls](followups/moving-numbers/TIMING.md) separate arrival from completion.
 
+## How much must be measured?
+
+[The two-site bound](followups/moving-numbers/APERTURE.md) gives an exact tradeoff between separation and input range for one family of linear observers.
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

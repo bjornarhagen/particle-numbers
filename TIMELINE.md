@@ -172,6 +172,10 @@ Three pairs representing one passed through a multiplication, an addition and an
 
 **The limits matter.** The inputs use a particular order and timing. A [delivery marker](followups/moving-numbers/TIMING.md) can appear before the calculation finishes. The proof concerns prepared integers. A new full calculation needs a way to launch the recorded coefficients again.
 
+## 1 January 2027 · How far apart should two sensors be?
+
+**For a particular [linear measurement](followups/moving-numbers/APERTURE.md), a third nearby site can replace an arbitrarily long spatial separation.** The two central histories for the launches (2,0) and (0,2) add up to those for (1,1). That prevents a linear reader at those two sites from giving the correct product. We derived a bound on how large the inputs can be for any chosen pair and checked it by constructing the measuring schedules.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

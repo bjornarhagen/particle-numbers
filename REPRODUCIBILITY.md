@@ -137,6 +137,19 @@ python3 -B finish_check.py
 
 The coefficient, band, sampling and timing checks are separate. The composition script feeds the measured coefficients to a new launch. No formal proof assistant or physical apparatus is involved.
 
+## Counting observed sites
+
+From `followups/moving-numbers` use Python 3.9 or later with assertions enabled.
+
+```sh
+python3 -B central.py
+python3 -B span.py
+python3 -B cycles.py
+python3 -B two_sites.py
+```
+
+These programs check a trace identity, linear span, a cycle obstruction and explicit sampling weights on the original chain.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

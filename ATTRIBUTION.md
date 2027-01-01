@@ -38,6 +38,8 @@ The [collision](followups/moving-numbers/COLLISION.md), [train](followups/moving
 
 The [integer](followups/moving-numbers/METER.md), [polynomial](followups/moving-numbers/POLYNOMIAL.md), [reader](followups/moving-numbers/READERS.md) and [timing](followups/moving-numbers/TIMING.md) studies include AI-assisted designs, arguments, programs and internal review. See [prior computation and numeration](SOURCES.md#polynomial-readings-and-prior-computation).
 
+The [two-site study](followups/moving-numbers/APERTURE.md) includes AI-assisted analysis, an independent mathematical review and exact integer checks. These are internal checks.
+
 The [arrival](followups/moving-numbers/ARRIVAL.md) and [phase](followups/moving-numbers/PHASE.md) experiments use project-generated inputs, AI-assisted derivations and internal checks. See [timing references](SOURCES.md#timing-references).
 
 The [paired observations](followups/moving-numbers/TWINS.md) and [color study](followups/moving-numbers/CIRCLES.md) use synthetic data and AI-assisted code and analysis. See [the original color rule and background](SOURCES.md#modular-circles). No external images or code are bundled with these two studies.

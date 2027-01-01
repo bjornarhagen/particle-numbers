@@ -44,6 +44,10 @@ Away from edge zero, adjacent differences are two disjoint trains of binary indi
 
 Afterwards both central positions are b−a. Reversing the operands leaves the complete gap history at zero unchanged but reverses this final signed displacement. If the two counts agree, the late central positions alone can no longer distinguish 0 × 0 from 5 × 5.
 
+## How many sites?
+
+[The two-site bound](APERTURE.md) shows why three neighboring positions matter. For larger and larger packed inputs, a pair of fixed sites cannot keep giving the correct product by a linear measurement, even with a longer observation window.
+
 ## What this costs
 
 The example uses unary input. Each extra unit costs a site, the position range increases with the counts, and a full record takes time proportional to their sum. The direct serial path simulation uses a quadratic number of local updates at capacity N. The two measurements are external accumulators. No advantage over conventional multiplication or autonomous calculator is claimed.
