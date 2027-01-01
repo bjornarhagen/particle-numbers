@@ -170,6 +170,10 @@ Check [a deceptive pair](followups/moving-numbers/FINDING_WEIGHTS.md), [the squa
 
 Compare [the ordinary values and the order record](followups/moving-numbers/WHOLE_WORD.md) with a triangular matrix. For motion, try [a failed second multiplication](followups/moving-numbers/REUSED_PHASE.md), [the two-gate repair](followups/moving-numbers/CONTACT_CURE.md) and the [cost in random bits](followups/moving-numbers/RING_COST.md). [Replay the checks](REPRODUCIBILITY.md#complete-words-and-contact-motion).
 
+## What does retaining every letter cost?
+
+Check [the minimum population](followups/moving-numbers/EXACT_COST.md), [random sampling](followups/moving-numbers/READOUT_COST.md) and [what preprocessing can do](followups/moving-numbers/OBSERVER_LIMIT.md). Compare [writing by grouping](followups/moving-numbers/INTEGER_TREES.md) and try [a change invisible in every ordinary value](followups/moving-numbers/RESEARCH_CHECKS.md). [Replay the checks](REPRODUCIBILITY.md#population-minima-and-observation).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

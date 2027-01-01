@@ -856,6 +856,31 @@ python3 -B followups/moving-numbers/three_launches.py
 
 Expect 4,096 distinct length-twelve packets, 174 schedule profiles in the repeated launch experiment and 65,536 offset tuples for the four-gate controller. These are exact finite tests of the respective formulas.
 
+## Population minima and observation
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/weight_cost.py
+python3 -B followups/moving-numbers/small_weights.py
+python3 -B followups/moving-numbers/readout_cost.py
+python3 -B followups/moving-numbers/split_errors.py
+python3 -B followups/moving-numbers/integer_trees.py
+python3 -B followups/moving-numbers/grouping_writer.py
+python3 -B followups/moving-numbers/research_checks.py
+python3 -B followups/moving-numbers/order_mutation.py
+python3 -B followups/moving-numbers/exact_cost.py
+python3 -B followups/moving-numbers/cost_control.py
+python3 -B followups/moving-numbers/matched_pairs.py
+python3 -B followups/moving-numbers/reaction_times.py
+python3 -B followups/moving-numbers/observer_limit.py
+python3 -B followups/moving-numbers/label_channel.py
+python3 -B followups/moving-numbers/subtraction_view.py
+python3 -B followups/moving-numbers/signed_controls.py
+```
+
+Expect minimum letter weight six, 310,970,271 final particles for twelve single-species letters and a change that passes all three arithmetic readings but fails thirteen grouping tests. The computations support model-specific results.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

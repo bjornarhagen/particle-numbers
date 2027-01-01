@@ -346,6 +346,10 @@ With identical inputs, [parentheses](followups/moving-numbers/GROUPING_MEMORY.md
 
 An [associative product](followups/moving-numbers/WHOLE_WORD.md) retains an entire binary word even though its [three real arithmetic readings](followups/moving-numbers/THREE_READINGS.md) all forget the order. In a separate [moving model](followups/moving-numbers/PAIR_COVERAGE.md) we checked whether a single correct gate keeps working when reused. [Correlated launches](followups/moving-numbers/REUSED_PHASE.md) can give the wrong answer on every run.
 
+## 1 January 2027 · What does retaining every letter cost?
+
+With four species and single-particle letters, [six is the least possible weight](followups/moving-numbers/WEIGHT_COST.md) under the stated assumptions. An [exact count](followups/moving-numbers/EXACT_COST.md) prices the population for each word length from three. [An extra pairing reaction](followups/moving-numbers/MATCHED_PAIRS.md) tests equality. [Signed pairs](followups/moving-numbers/SUBTRACTION_VIEW.md) carry rational operations. Both additions cost resources.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
