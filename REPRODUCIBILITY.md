@@ -898,6 +898,19 @@ python3 -B followups/moving-numbers/budget_controls.py
 
 The twelve-letter prepared packet contains 11,184,811 particles. Directly reversing the two operands tests all 15,876 ordered pairs per writer through length six. At sixteen sites the moving pulse example records 480 empty runs among the 512 trials.
 
+## Criteria for complete words
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/word_criterion.py
+python3 -B followups/moving-numbers/all_letters.py
+python3 -B followups/moving-numbers/identity_sweep.py
+python3 -B followups/moving-numbers/letter_gaps.py
+```
+
+Expect 92 length-six successes in the 224 eligible pairs. For zero and one added identities there are two length-ten packets. For each of two through five added identities, all 1,024 packets are distinct.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

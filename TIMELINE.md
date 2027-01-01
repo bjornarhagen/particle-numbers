@@ -354,6 +354,10 @@ With four species and single-particle letters, [six is the least possible weight
 
 [Adding two identity particles](followups/moving-numbers/COMPOSITE_INPUTS.md) turns a one-bit memory into a complete history under the same binary rule. [Reversing the order](followups/moving-numbers/ORDER_TEST.md) tests a familiar relation between words. The [cost comparison](followups/moving-numbers/BUDGETED_WORDS.md) prices both preparations. [A single run](followups/moving-numbers/ONE_SHOT_MOTION.md) of the moving model can miss the whole payload even when the average is correct.
 
+## 1 January 2027 · When does a letter pair retain every word?
+
+The [two signed readings](followups/moving-numbers/WORD_CRITERION.md) predict whether a full record is possible for any two packet letters with equal arithmetic readings in this four-species setting. [Varying the preparation](followups/moving-numbers/IDENTITY_SWEEP.md) selects the first letter, the last letter or every letter without changing the collision rule.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

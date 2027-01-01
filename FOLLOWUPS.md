@@ -178,6 +178,10 @@ Check [the minimum population](followups/moving-numbers/EXACT_COST.md), [random 
 
 Change the [input letters](followups/moving-numbers/COMPOSITE_INPUTS.md), test [commuting histories](followups/moving-numbers/ORDER_TEST.md) and compare [population limits](followups/moving-numbers/BUDGETED_WORDS.md). Then try the [missed delivery control](followups/moving-numbers/ONE_SHOT_MOTION.md). [Replay the checks](REPRODUCIBILITY.md#prepared-letters-and-delivery).
 
+## When does a letter pair retain every word?
+
+Use the [exact criterion](followups/moving-numbers/WORD_CRITERION.md) to predict what happens before [adding identities](followups/moving-numbers/IDENTITY_SWEEP.md). Full retention need not give a larger gap between nearby records. [Replay the checks](REPRODUCIBILITY.md#criteria-for-complete-words).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental
