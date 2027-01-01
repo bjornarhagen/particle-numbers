@@ -474,6 +474,25 @@ python3 -B followups/moving-numbers/copy_controls.py
 
 These programs test the internal maps and inverse order. They do not simulate physical return tracks.
 
+## Return orbits
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/return_orbit.py
+python3 -B followups/moving-numbers/orbit_roots.py
+python3 -B followups/moving-numbers/copy_views.py
+python3 -B followups/moving-numbers/probe_order.py
+python3 -B followups/moving-numbers/return_margin.py
+python3 -B followups/moving-numbers/margin_roots.py
+python3 -B followups/moving-numbers/return_energy.py
+python3 -B followups/moving-numbers/contact_bracket.py
+python3 -B followups/moving-numbers/return_dynamics.py
+python3 -B followups/moving-numbers/orbit_force.py
+```
+
+The tests compare signed crossings against their opposite orientation and direct integration against a separate force calculation. Finite contact range alone does not establish finite transmission speed.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

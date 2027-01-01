@@ -264,6 +264,12 @@ A [reciprocal internal interaction](followups/moving-numbers/DRIVER_RECOIL.md) p
 
 The [internal contact maps](followups/moving-numbers/CLEAN_COPY.md) can copy a result onto a centered packet, then restore every other packet by reversing the contacts. This uses Bennett's established reversible computation method. A physical return route and sign controller are still missing.
 
+## 1 January 2027 · Can the motion itself put the work packets back?
+
+The [return path](followups/moving-numbers/RETURN_ORBIT.md) makes the same packets meet twice. A fixed [energy law](followups/moving-numbers/RETURN_ENERGY.md) gives the interactions opposite signs. A separate copy leaves between the two passes. In an eight-packet calculation, all 343 answers remained correct even when we deliberately kept the wrong sign. The wrong sign failed to restore even one of the 343 working states.
+
+The [overlapping contact test](followups/moving-numbers/RETURN_DYNAMICS.md) showed that a model can conserve energy and give a wrong answer. We also found a way to [keep both operands](followups/moving-numbers/COPY_VIEWS.md) after restoration. It costs additional measurements and timing.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

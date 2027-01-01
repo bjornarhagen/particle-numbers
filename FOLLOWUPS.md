@@ -90,6 +90,10 @@ Compare the [classification of two motions](followups/moving-numbers/MOTION_LAWS
 
 The [clean copy](followups/moving-numbers/CLEAN_COPY.md) uses an extra initialized receiver and an externally ordered inverse sequence. Test separate errors in copying and restoration. [Replay the checks](REPRODUCIBILITY.md#clean-copy-checks).
 
+## Can the motion itself put the work packets back?
+
+The [oscillator schedule](followups/moving-numbers/RETURN_ORBIT.md) and [finite-width estimate](followups/moving-numbers/RETURN_MARGIN.md) give a full return. Test [additional copies](followups/moving-numbers/COPY_VIEWS.md), the [Hamiltonian](followups/moving-numbers/RETURN_ENERGY.md) and [two independent solvers](followups/moving-numbers/RETURN_DYNAMICS.md). [Replay the checks](REPRODUCIBILITY.md#return-orbits).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental
