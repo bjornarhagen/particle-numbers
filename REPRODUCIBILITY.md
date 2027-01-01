@@ -753,6 +753,23 @@ python3 -B followups/moving-numbers/frame_change.py
 
 Check the shifted product directly and by translating inputs and outputs. A common change of coordinates preserves the number of shared exact readings. A relative change need not.
 
+## Counting from collision laws
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/blind_tables.py
+python3 -B followups/moving-numbers/tables_matrix.py
+python3 -B followups/moving-numbers/positive_view.py
+python3 -B followups/moving-numbers/positive_controls.py
+python3 -B followups/moving-numbers/table_changes.py
+python3 -B followups/moving-numbers/tables_ternary.py
+python3 -B followups/moving-numbers/mixing_reader.py
+python3 -B followups/moving-numbers/mixing_bounds.py
+```
+
+The second census ranges over 531,441 tables in small batches. Exact integer span tests decide shared weights. Independent numerical iteration checks the decisions. The last two scripts aggregate exact populations.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

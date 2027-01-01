@@ -150,6 +150,10 @@ Compare the [ratio theorem](followups/moving-numbers/ONE_RATIO.md) with [finite 
 
 Move the origin of the formal variable inside one apparatus. A [fitted reading](followups/moving-numbers/FRAME_SHIFT.md) can make the two products agree everywhere while failing multiplication by a small amount under both. [Replay the checks](REPRODUCIBILITY.md#relative-frame-control).
 
+## Can the collision rules tell us how to count?
+
+Generate [all small tables](followups/moving-numbers/BLIND_TABLES.md), apply the [positive dimension theorem](followups/moving-numbers/POSITIVE_VIEW.md) and [compare every pair](followups/moving-numbers/TABLE_CHANGES.md). The [detector](followups/moving-numbers/MIXING_READER.md) uses a reference population and repeated interactions. The pair rule still supplies distributivity and an explicit counting cost. [Replay the checks](REPRODUCIBILITY.md#counting-from-collision-laws).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

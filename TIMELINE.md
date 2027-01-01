@@ -326,6 +326,10 @@ The [ordinary ratio](followups/moving-numbers/ONE_RATIO.md) is forced under a co
 
 A [relative frame shift](followups/moving-numbers/FRAME_SHIFT.md) preserves the shared unit but defeats the approximate two-rule test. A useful intervention needs an independently checked reference for the other coordinates.
 
+## 1 January 2027 · Can the collision rules tell us how to count?
+
+A [complete finite search](followups/moving-numbers/BLIND_TABLES.md) filters particle laws before choosing any scalar weights. An [established result](followups/moving-numbers/POSITIVE_VIEW.md) gives each survivor a positive arithmetic reading. [Different tables](followups/moving-numbers/TABLE_CHANGES.md) rarely share one. A [repeated bath](followups/moving-numbers/MIXING_READER.md) can expose the weights through population counts.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
