@@ -186,6 +186,10 @@ Use the [exact criterion](followups/moving-numbers/WORD_CRITERION.md) to predict
 
 Try a [complete shorter message inside a longer one](followups/moving-numbers/LENGTH_OVERLAP.md). The [delivery code](followups/moving-numbers/ORDER_CAPACITY.md) fixes this ambiguity on a bounded interval. An [uncorrected multiplication](followups/moving-numbers/PRODUCT_CONFLICT.md) can undo that guarantee. [Replay the checks](REPRODUCIBILITY.md#unordered-packet-completion).
 
+## What can a receiver certify from arrivals and flashes?
+
+Compare [an unordered stream](followups/moving-numbers/COUNTED_COMPARE.md) with [a fresh sender](followups/moving-numbers/FRESH_REFERENCE.md). The [exact state cost](followups/moving-numbers/COMPARE_MEMORY.md) changes when the device also receives [neutral species and zero](followups/moving-numbers/MARKED_DELIVERY.md). A [timing calculation](followups/moving-numbers/FLASH_LIMIT.md) identifies what the entrance counter contributes. [Replay the checks](REPRODUCIBILITY.md#arrival-and-flash-tests).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

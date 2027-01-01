@@ -932,6 +932,25 @@ python3 -B followups/moving-numbers/tag_lists.py
 
 Check 511 small code families and 480 messages at lengths five through eight. No deletion creates another valid packet in the prepared set. A single B-to-A substitution produces a valid alias in 476 cases.
 
+## Arrival and flash tests
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/counted_compare.py
+python3 -B followups/moving-numbers/compare_prefixes.py
+python3 -B followups/moving-numbers/compare_memory.py
+python3 -B followups/moving-numbers/suffix_checks.py
+python3 -B followups/moving-numbers/fresh_reference.py
+python3 -B followups/moving-numbers/fresh_chains.py
+python3 -B followups/moving-numbers/marked_delivery.py
+python3 -B followups/moving-numbers/marked_suffixes.py
+python3 -B followups/moving-numbers/flash_limit.py
+python3 -B followups/moving-numbers/flash_integrals.py
+```
+
+The checks cover prefix distinctions, whole delivery with an explicit zero, a conventional unordered sender and exact small-case integrations of the timing error.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

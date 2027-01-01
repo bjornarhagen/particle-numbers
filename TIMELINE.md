@@ -362,6 +362,10 @@ The [two signed readings](followups/moving-numbers/WORD_CRITERION.md) predict wh
 
 An [old criterion for unordered arrival](followups/moving-numbers/COMPLETION_ORDER.md) reveals a failure in the [six-weight writer](followups/moving-numbers/LENGTH_OVERLAP.md). Reassigning only the [hidden count](followups/moving-numbers/ORDER_CAPACITY.md) can protect a bounded range without changing any of the three arithmetic readings. We [price the relabeling](followups/moving-numbers/PREPARE_LENGTH.md) and [compare a separate tag](followups/moving-numbers/RECEIPT_PRICE.md).
 
+## 2 January 2027 · What can a receiver certify from arrivals and flashes?
+
+A [known size](followups/moving-numbers/COUNTED_COMPARE.md) lets a receiver wait for every signal particle. We counted the [minimum states](followups/moving-numbers/COMPARE_MEMORY.md) and [included explicit zero](followups/moving-numbers/MARKED_DELIVERY.md). Even [perfect binding times](followups/moving-numbers/FLASH_LIMIT.md) leave substantial uncertainty between a missing particle and a different word.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
