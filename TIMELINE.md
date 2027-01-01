@@ -330,6 +330,10 @@ A [relative frame shift](followups/moving-numbers/FRAME_SHIFT.md) preserves the 
 
 A [complete finite search](followups/moving-numbers/BLIND_TABLES.md) filters particle laws before choosing any scalar weights. An [established result](followups/moving-numbers/POSITIVE_VIEW.md) gives each survivor a positive arithmetic reading. [Different tables](followups/moving-numbers/TABLE_CHANGES.md) rarely share one. A [repeated bath](followups/moving-numbers/MIXING_READER.md) can expose the weights through population counts.
 
+## 1 January 2027 · Can a packet keep a history while its value forgets it?
+
+When we [remove associativity](followups/moving-numbers/DROP_ASSOCIATIVITY.md), two of 700 small mixing tables preserve ordinary arithmetic while the packets depend on both order and grouping. In [one of them](followups/moving-numbers/HIDDEN_ORDER.md) a single scalar has [145 possible packets](followups/moving-numbers/FIBONACCI_MEMORY.md) after twelve inputs. The new controls test [imperfect mixing](followups/moving-numbers/READER_GAP.md), [changing laws](followups/moving-numbers/SINGLE_CHANGE.md) and [loss](followups/moving-numbers/GROWTH_NOISE.md).
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

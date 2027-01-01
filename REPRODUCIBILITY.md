@@ -770,6 +770,29 @@ python3 -B followups/moving-numbers/mixing_bounds.py
 
 The second census ranges over 531,441 tables in small batches. Exact integer span tests decide shared weights. Independent numerical iteration checks the decisions. The last two scripts aggregate exact populations.
 
+## Order and population readings
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/reader_gap.py
+python3 -B followups/moving-numbers/gap_controls.py
+python3 -B followups/moving-numbers/growth_noise.py
+python3 -B followups/moving-numbers/shared_loss.py
+python3 -B followups/moving-numbers/drop_associativity.py
+python3 -B followups/moving-numbers/right_bath.py
+python3 -B followups/moving-numbers/switching_bath.py
+python3 -B followups/moving-numbers/switching_controls.py
+python3 -B followups/moving-numbers/single_change.py
+python3 -B followups/moving-numbers/change_counts.py
+python3 -B followups/moving-numbers/hidden_order.py
+python3 -B followups/moving-numbers/literal_hits.py
+python3 -B followups/moving-numbers/fibonacci_memory.py
+python3 -B followups/moving-numbers/literal_memory.py
+```
+
+The table census runs twice using different methods. Expect 18 and 439 successful tables at the respective caps. The writer visits 2,599 targets and the independent emission replay counts 145 distinct states at length twelve.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

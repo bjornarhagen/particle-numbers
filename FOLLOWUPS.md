@@ -154,6 +154,10 @@ Move the origin of the formal variable inside one apparatus. A [fitted reading](
 
 Generate [all small tables](followups/moving-numbers/BLIND_TABLES.md), apply the [positive dimension theorem](followups/moving-numbers/POSITIVE_VIEW.md) and [compare every pair](followups/moving-numbers/TABLE_CHANGES.md). The [detector](followups/moving-numbers/MIXING_READER.md) uses a reference population and repeated interactions. The pair rule still supplies distributivity and an explicit counting cost. [Replay the checks](REPRODUCIBILITY.md#counting-from-collision-laws).
 
+## Can a packet keep a history while its value forgets it?
+
+Start with [a three-particle example](followups/moving-numbers/HIDDEN_ORDER.md) and the [exact count of stored alternatives](followups/moving-numbers/FIBONACCI_MEMORY.md). The [larger census](followups/moving-numbers/DROP_ASSOCIATIVITY.md) tests how often the split occurs. The [switching experiment](followups/moving-numbers/SWITCHING_BATH.md) asks when changing populations still expose the right value. [Replay the checks](REPRODUCIBILITY.md#order-and-population-readings).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental
