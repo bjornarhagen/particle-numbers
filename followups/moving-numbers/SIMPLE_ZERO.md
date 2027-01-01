@@ -18,6 +18,8 @@ For s in [0,1] take v=2s−1 and
 
 Extend f by zero. Differentiating F gives f. The coefficient 7 comes from this derivative. The extrema in v² occur at 0, 3/7 and 1, giving values 1, −32/49 and 0. The amplitude bound matches the nonnegative quartic. At s=1/2 the accumulated area crosses zero with slope one. A sensor at x=3/2 at time two therefore reads the mixed area product after multiplying by 1/λ.
 
+See the [finite-width extension](CROSSING_WINDOW.md) for a bound on the placement and width of the sensor.
+
 ## A separate finite-pulse calculation
 
 Use any two smooth pulses in the original slots, each bounded by one with slope bounded by five. Let their areas be 2a/(15N), 2b/(15N) for signed integers |a|,|b|≤N with N≥1. These include the [original triples](TRIPLES.md), with other coordinates free. Set ε=1/2, α=1/(20N) and send α times each pulse. Observe the actual negative velocity p₂ at the same point. Multiply it by 1440000 N⁴ and round once.

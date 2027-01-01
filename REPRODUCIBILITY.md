@@ -329,6 +329,8 @@ The characteristic envelope uses integer upper bounds. The rotation and interpol
 
 ## Mixed response and ordinary gain
 
+The [finite-width test](followups/moving-numbers/CROSSING_WINDOW.md) uses the same code and carrier. Run `python3 -B followups/moving-numbers/crossing_window.py` and `python3 -B followups/moving-numbers/crossing_check.py` to check the bound and the sample positions.
+
 Run these checks with Python 3.12 and NumPy 2. Keep assertions enabled.
 
 ```sh
