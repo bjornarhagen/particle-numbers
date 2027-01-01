@@ -82,6 +82,10 @@ A [second moving coordinate](followups/moving-numbers/TWIN_VIEWS.md) can give a 
 
 Compare [two positive products](followups/moving-numbers/POINT_PAIR.md) and [an unknown carrier history](followups/moving-numbers/MOVING_ZERO.md) with the [first arriving wave](followups/moving-numbers/EDGE_PAIR.md). Test the [minimum number of readings](followups/moving-numbers/EDGE_MINIMUM.md), [gain](followups/moving-numbers/EDGE_GAIN.md), [best sensor](followups/moving-numbers/BEST_SENSOR.md) and [coupling](followups/moving-numbers/FRONT_TUNING.md). A [full set of channels](followups/moving-numbers/FULL_FRONT.md) permits a [sharp estimate](followups/moving-numbers/QUARTER_GAIN.md). Compare a [finite common window](followups/moving-numbers/FRONT_STRIP.md) with [misalignment](followups/moving-numbers/STRIP_FIELD.md) and [overlap](followups/moving-numbers/FRONT_ORDER.md). [Replay the checks](REPRODUCIBILITY.md#wavefront-checks).
 
+## What if we leave the motions unspecified?
+
+Compare the [classification of two motions](followups/moving-numbers/MOTION_LAWS.md) with [calibration on unseen shapes](followups/moving-numbers/BLANK_TEST.md). The [internal reaction](followups/moving-numbers/DRIVER_RECOIL.md) leaves later arithmetic intact under the stated wiring. The [register check](followups/moving-numbers/REUSE_LIMIT.md) isolates the role of fresh blanks. [Replay the checks](REPRODUCIBILITY.md#testing-the-motion-laws).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

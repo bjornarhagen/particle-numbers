@@ -60,6 +60,8 @@ There's also a difference between walking around the ring and standing still whi
 
 ## Where the project stands
 
+**How much arithmetic did we put in?** If we [leave both motions unspecified](followups/moving-numbers/MOTION_LAWS.md), exchanging the inputs and regrouping a repeated input allow just two forms of arithmetic under strong assumptions. The [starting shape test](followups/moving-numbers/BLANK_TEST.md) shows why it matters which shapes we try.
+
 **What does one extra sensor buy?** For eight inputs in a [string model](followups/moving-numbers/EDGE_PAIR.md), keeping [all nine signals](followups/moving-numbers/FULL_FRONT.md) at the first wavefront lets one fixed setting handle measurement errors. [Finite averages](followups/moving-numbers/FRONT_STRIP.md) expose the cost in timing and precision.
 
 **What can a zero keep?** In an experimental [moving cloud](followups/moving-numbers/PACKET_SHEAR.md), 0 × 7 has average height zero and [tilt seven](followups/moving-numbers/PACKET_VIEWS.md). The cloud itself can [drive the next calculation](followups/moving-numbers/PACKET_CHAIN.md). The connection rules supply the operations. The model has no demonstrated physical implementation.

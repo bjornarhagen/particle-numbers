@@ -254,6 +254,12 @@ One [smooth wave sample](followups/moving-numbers/POINT_PAIR.md) can hide two di
 
 Real measurements have width. A [common finite window](followups/moving-numbers/FRONT_STRIP.md) works for bounded integer products in the complete equations. [Different windows](followups/moving-numbers/STRIP_FIELD.md) can turn one into zero. The noise tolerance for smooth signals is very demanding.
 
+## 1 January 2027 · What if we leave the motions unspecified?
+
+**I wanted to try both routes.** Build the arithmetic into a model, then take some rules away and see what survives. Two [unspecified motions](followups/moving-numbers/MOTION_LAWS.md) allow just γab or a+b+γab when exchange and one grouping law hold for every centered starting cloud. The clock of each motion already adds signed strengths. We still need a calibration. On a [previously untested shape](followups/moving-numbers/BLANK_TEST.md) an apparently perfect multiplier can change its gain by over 30%.
+
+A [reciprocal internal interaction](followups/moving-numbers/DRIVER_RECOIL.md) preserves the arithmetic even while a zero pushes back. The [fresh receiver](followups/moving-numbers/REUSE_LIMIT.md) does real work. A smooth reversible device cannot overwrite an unrestricted linear register with a product near two simultaneous zeros.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

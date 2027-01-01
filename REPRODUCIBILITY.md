@@ -446,6 +446,23 @@ python3 -B followups/moving-numbers/setting_interval.py
 
 These checks cover the ideal one-sided trace, continuous measurements and the full nonlinear equations. The two independent field schemes use different coupling regimes. A first arrival is an idealized measurement.
 
+## Testing the motion laws
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/motion_laws.py
+python3 -B followups/moving-numbers/law_checks.py
+python3 -B followups/moving-numbers/driver_recoil.py
+python3 -B followups/moving-numbers/recoil_form.py
+python3 -B followups/moving-numbers/reuse_limit.py
+python3 -B followups/moving-numbers/register_check.py
+python3 -B followups/moving-numbers/blank_test.py
+python3 -B followups/moving-numbers/blank_grid.py
+```
+
+The proofs cover the stated classes of smooth motion. The tests include a nonlinear change of number coordinates, a bounded rotation, hidden recoil, reversible updates, unseen blank shapes and a finite grid certificate.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).
