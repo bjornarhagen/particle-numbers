@@ -374,6 +374,10 @@ A [fixed preparation](followups/moving-numbers/BLIND_COMPARISON.md) compares arb
 
 A [full numerical history](followups/moving-numbers/OBSERVATION_STOP.md) can be misleading. [Two reversed preparations](followups/moving-numbers/TWO_DIRECTIONS.md) fix that problem. The [unordered contacts](followups/moving-numbers/NO_ORIENTATION.md) explain the cost. Separately, [message spacing](followups/moving-numbers/NOISY_RECEIPT.md) distinguishes loss, damage and correction.
 
+## 2 January 2027 · Can a single arithmetic reading recover the entire packet?
+
+In the binary model, [four controlled experiments](followups/moving-numbers/ONE_VIEW.md) on copies recover every hidden count using only changes in the positive weight. A [matching lower bound](followups/moving-numbers/ONE_VIEW_BOUNDS.md) explains four. The same static reading still hides distinctions. This is an experimental result about a constructed observer.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

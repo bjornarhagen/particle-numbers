@@ -198,6 +198,10 @@ Start with a [fixed two-port preparation](followups/moving-numbers/BLIND_COMPARI
 
 Explore [the indistinguishable traces](followups/moving-numbers/OBSERVATION_STOP.md), the [two-chamber fix](followups/moving-numbers/TWO_DIRECTIONS.md) and [every unordered contact selection](followups/moving-numbers/NO_ORIENTATION.md). For the six-weight writer see [substitution limits](followups/moving-numbers/NOISY_RECEIPT.md) and the [price of widening the gaps](followups/moving-numbers/SPACED_WRITER.md). [Replay the checks](REPRODUCIBILITY.md#observation-and-spacing-controls).
 
+## Can a single arithmetic reading recover the entire packet?
+
+Start with [one weight across four samples](followups/moving-numbers/ONE_VIEW.md), compare [two samples with three readings](followups/moving-numbers/TWIN_EXPOSURES.md), and check [the lower bounds](followups/moving-numbers/ONE_VIEW_BOUNDS.md). Explore [other contact choices](followups/moving-numbers/ONE_VIEW_SEARCH.md), [bad readings](followups/moving-numbers/ONE_VIEW_DAMAGE.md) and [waiting times](followups/moving-numbers/ONE_VIEW_TIME.md). [Replay the checks](REPRODUCIBILITY.md#one-weight-across-four-experiments).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

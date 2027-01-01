@@ -987,6 +987,27 @@ python3 -B followups/moving-numbers/spaced_letters.py
 
 The controls test whole event histories, asynchronous chambers, every unordered contact selection, clipped error intervals and two ways to widen the transmission gaps.
 
+## One weight across four experiments
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/twin_exposures.py
+python3 -B followups/moving-numbers/doubled_samples.py
+python3 -B followups/moving-numbers/one_view.py
+python3 -B followups/moving-numbers/one_view_states.py
+python3 -B followups/moving-numbers/one_view_bounds.py
+python3 -B followups/moving-numbers/one_cell_histories.py
+python3 -B followups/moving-numbers/one_view_search.py
+python3 -B followups/moving-numbers/one_view_controls.py
+python3 -B followups/moving-numbers/one_view_damage.py
+python3 -B followups/moving-numbers/damage_witness.py
+python3 -B followups/moving-numbers/one_view_time.py
+python3 -B followups/moving-numbers/pair_time_checks.py
+```
+
+The controls explore every reachable weight tuple on small inputs. They also enumerate two-contact choices, test a lower bound, construct ambiguous noisy readings and check exact kinetic recurrences.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).
