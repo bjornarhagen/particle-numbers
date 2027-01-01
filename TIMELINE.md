@@ -176,6 +176,10 @@ Three pairs representing one passed through a multiplication, an addition and an
 
 **For a particular [linear measurement](followups/moving-numbers/APERTURE.md), a third nearby site can replace an arbitrarily long spatial separation.** The two central histories for the launches (2,0) and (0,2) add up to those for (1,1). That prevents a linear reader at those two sites from giving the correct product. We derived a bound on how large the inputs can be for any chosen pair and checked it by constructing the measuring schedules.
 
+## 1 January 2027 · A detector that pushes back
+
+A passive [record of the encounter](followups/moving-numbers/PROBES.md) works on a finite schedule with an explicit precision cost. A [motion balance](followups/moving-numbers/MOTION.md) recovers a product even in a linear control. The location of the signal distinguishes the two paths.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

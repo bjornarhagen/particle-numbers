@@ -40,6 +40,8 @@ The [integer](followups/moving-numbers/METER.md), [polynomial](followups/moving-
 
 The [two-site study](followups/moving-numbers/APERTURE.md) includes AI-assisted analysis, an independent mathematical review and exact integer checks. These are internal checks.
 
+The [reciprocal probe](followups/moving-numbers/PROBES.md) and [motion](followups/moving-numbers/MOTION.md) arguments, code, checks and prose were developed with AI assistance. Their independent implementations are internal checks. They have no external validation.
+
 The [arrival](followups/moving-numbers/ARRIVAL.md) and [phase](followups/moving-numbers/PHASE.md) experiments use project-generated inputs, AI-assisted derivations and internal checks. See [timing references](SOURCES.md#timing-references).
 
 The [paired observations](followups/moving-numbers/TWINS.md) and [color study](followups/moving-numbers/CIRCLES.md) use synthetic data and AI-assisted code and analysis. See [the original color rule and background](SOURCES.md#modular-circles). No external images or code are bundled with these two studies.

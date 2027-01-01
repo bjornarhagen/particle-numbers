@@ -193,6 +193,10 @@ The clipped recurrence in [the train proof](followups/moving-numbers/TRAINS.md) 
 
 [Kung on systolic convolution, section 3](https://www.eecs.harvard.edu/~htk/publication/1984-kung.pdf#page=9) and [Squier and Steiglitz on particle arithmetic, figure 5](https://content.wolfram.com/sites/13/2018/02/08-5-1.pdf#page=7) describe existing ways of bringing data together to compute products. We compare mechanisms in [the polynomial study](followups/moving-numbers/POLYNOMIAL.md). The elementary classification of [readers](followups/moving-numbers/READERS.md) uses the substitution principle illustrated by [Leinster's notes](https://www.math.mcgill.ca/darmon/courses/24-25/algebra4/leinster.pdf#page=37). See [Gilbert on negative bases](https://www.math.uwaterloo.ca/~wgilbert/Research/GilbertNegBases.pdf) for established numeration results.
 
+## Mechanical interpretation
+
+[Marsden and West, Discrete mechanics and variational integrators](https://authors.library.caltech.edu/records/1h96d-ymc40) review discrete variational principles and momentum. The [motion balance](followups/moving-numbers/MOTION.md) here is a direct sum for a specified discrete update. The paper does not establish this model as a physical law.
+
 ## Timing references
 
 The [arrival reader](followups/moving-numbers/ARRIVAL.md) uses the signed taps of the [clocked network](followups/moving-numbers/MATH.md). Its graph proof propagates signs along edges. The [phase test](followups/moving-numbers/PHASE.md) subtracts squared distances to obtain linear readings, as in the [circle experiment](#modular-circles). The two ordinary coordinates are the sum and difference channels of the two-point discrete Fourier transform. We designed the reference and test cases within the project. No priority claim.

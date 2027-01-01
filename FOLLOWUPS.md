@@ -26,6 +26,10 @@ Start with [one collision](followups/moving-numbers/METER.md). [Multiple links](
 
 [The two-site bound](followups/moving-numbers/APERTURE.md) gives an exact tradeoff between separation and input range for one family of linear observers.
 
+## Can the calculation leave a record?
+
+[Extra masses](followups/moving-numbers/PROBES.md) keep a measurable difference after the trains leave. [Motion and forces](followups/moving-numbers/MOTION.md) identify a weaker test that can pass for purely kinematic reasons.
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

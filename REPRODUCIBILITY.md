@@ -150,6 +150,19 @@ python3 -B two_sites.py
 
 These programs check a trace identity, linear span, a cycle obstruction and explicit sampling weights on the original chain.
 
+## Reciprocal probes and motion
+
+From the repository root with assertions enabled, run
+
+```sh
+python3 -B followups/moving-numbers/probes.py
+python3 -B followups/moving-numbers/recoil.py
+python3 -B followups/moving-numbers/motion.py
+python3 -B followups/moving-numbers/areas.py
+```
+
+The checks cover finite recording times, a late failure, exact reversal, both wave laws, and two interpolated potentials.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

@@ -60,6 +60,8 @@ There's also a difference between walking around the ring and standing still whi
 
 ## Where the project stands
 
+**Can an answer be stored inside the model?** Extra masses [keep the product in their velocities](followups/moving-numbers/PROBES.md) for a chosen time. They also push back. A [comparison with linear waves](followups/moving-numbers/MOTION.md) shows why one total from a collision can be misleading.
+
 **How much does the reader need to see?** In the [packed example](followups/moving-numbers/APERTURE.md), three adjacent sites suffice for every input count. Any two fixed sites eventually fail with a linear reader.
 
 **Can the same run give addition and multiplication?** [Three pulses meet five](followups/moving-numbers/METER.md). The relative positions of three sites give 8 and 15. Changing the spacing inside each packet distributes the calculation across more sites. With [one fixed reading](followups/moving-numbers/READERS.md), different representations of the same signed integer give the same arithmetic. Another reading can tell them apart. We supply the launch, the observation window and the accumulators. Chaining full calculations still requires a restart.
