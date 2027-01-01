@@ -200,6 +200,12 @@ In one [continuous construction](followups/moving-numbers/TRAVELLING.md) a wave 
 
 A question about constants returned. [Adding one](followups/moving-numbers/SHEAR.md) gives an inverse golden ratio limit on the amplitude under a particular convention. [Changing units](followups/moving-numbers/UNITS.md) changes the limit, and [errors at every step](followups/moving-numbers/NOISE.md) are more restrictive than a noisy last measurement. This gives us a way of testing what a constant means before trying to interpret it physically.
 
+## 1 January 2027 · What kind of zero can another wave detect?
+
+**Two [balanced zeros](followups/moving-numbers/BALANCED.md) moved the receiver.** The leading result cancels as expected. A cubic correction survives in both the displacement and integrated velocity of a coupled string.
+
+**A [change of equation](followups/moving-numbers/CURRENTS.md) made cancellation exact.** In a known three-component field model, a pulse that travels along one internal axis and returns can leave an arbitrary opposing stream unchanged. The [discrete version](followups/moving-numbers/SPINS.md) matches an established spin interaction on unit inputs. We checked 961 pairs of signed sequences. Returning along a [different path](followups/moving-numbers/LOOPS.md) can turn the next wave.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

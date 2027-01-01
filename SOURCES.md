@@ -209,6 +209,10 @@ The clipped recurrence in [the train proof](followups/moving-numbers/TRAINS.md) 
 
 [Atanasov, Furlan and Hadjiivanov](https://arxiv.org/pdf/hep-th/0311170#page=2) describe classical factorization of opposite traveling group fields. [Ambainis and Freivalds](https://arxiv.org/abs/quant-ph/9802062) give a related finite automata perspective on rotations. [University of Michigan data science notes](https://socr.umich.edu/DSPA3/DSPA3_notes/DSPA3_03_LinearAlgebra_MatrixComputing_Regression.html) cover singular values of a shear. The wave probes and resource limits here are internal tests with their own assumptions.
 
+## Currents and signed paths
+
+[Rajeev and Ranken](https://arxiv.org/pdf/1603.08256#page=2) and [Curtright and Zachos](https://arxiv.org/abs/hep-th/9401006) give the field theory behind the [current test](followups/moving-numbers/CURRENTS.md). On unit steps the [discrete rule](followups/moving-numbers/SPINS.md) is [Krajnik and Prosen's two-spin propagator](https://arxiv.org/pdf/1909.03799#page=3) after a sign, parameter and ordering change. [Hambly and Lyons](https://annals.math.princeton.edu/2010/171-1/p02) give a broader account of path signatures. Our finite observation does not classify all paths.
+
 ## Timing references
 
 The [arrival reader](followups/moving-numbers/ARRIVAL.md) uses the signed taps of the [clocked network](followups/moving-numbers/MATH.md). Its graph proof propagates signs along edges. The [phase test](followups/moving-numbers/PHASE.md) subtracts squared distances to obtain linear readings, as in the [circle experiment](#modular-circles). The two ordinary coordinates are the sum and difference channels of the two-point discrete Fourier transform. We designed the reference and test cases within the project. No priority claim.

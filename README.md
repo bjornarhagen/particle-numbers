@@ -60,6 +60,8 @@ There's also a difference between walking around the ring and standing still whi
 
 ## Where the project stands
 
+**Can a moving zero affect the next wave?** Two [balanced inputs](followups/moving-numbers/BALANCED.md) leave a small signal in a string model. In a [different wave equation](followups/moving-numbers/CURRENTS.md), retracing a path undoes its effect exactly. A [square loop](followups/moving-numbers/LOOPS.md) can turn the next wave even though it ends where it started.
+
 **What if multiplication has to work whichever pair meets first?** In a [model of two passing waves](followups/moving-numbers/OVERLAP.md), the same three inputs can leave the entire answer on opposite sides of a line. Both patterns have total area 6. The [grouping test](followups/moving-numbers/GROUPING.md) explains why that total survives, and what changes if the next interaction uses a different scale.
 
 **Can the answer move straight into the next calculation?** The [three-against-five encounter](followups/moving-numbers/METER.md) gives 8 and 15. The original readout requires a running record. [Extra masses](followups/moving-numbers/PROBES.md) keep one, and [additional links](followups/moving-numbers/REUSE.md) let results interact more than once. The precision cost grows quickly.

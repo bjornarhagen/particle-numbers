@@ -243,6 +243,23 @@ python3 -B followups/moving-numbers/wedge_check.py
 
 Compare normalized wave readings across resolutions. Floating-point diagnostics are separate from the exact algebraic checks and error bounds.
 
+## Balanced inputs and spin interactions
+
+Use Python 3.12 with NumPy 2 and assertions enabled. The first two commands compare weak-coupling coefficients with finite evolution. The others check a reciprocal field equation and a discrete spin interaction.
+
+```sh
+python3 -B followups/moving-numbers/balanced.py
+python3 -B followups/moving-numbers/balanced_grid.py
+python3 -B followups/moving-numbers/currents.py
+python3 -B followups/moving-numbers/current_grid.py
+python3 -B followups/moving-numbers/spins.py
+python3 -B followups/moving-numbers/spin_check.py
+python3 -B followups/moving-numbers/loops.py
+python3 -B followups/moving-numbers/loop_grid.py
+```
+
+The exact tests include 961 pairs of words and 300 comparisons with the published two-spin map. Grid tests use numerical tolerances.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

@@ -46,6 +46,10 @@ Start with [one collision](followups/moving-numbers/METER.md). [Multiple links](
 
 [Coupled strings](followups/moving-numbers/TRAVELLING.md) · [Speed and accuracy](followups/moving-numbers/RESOLUTION.md) · [Sharper estimate](followups/moving-numbers/CALIBRATION.md) · [Rotations](followups/moving-numbers/POLARIZATION.md) · [Dimension cost of zero](followups/moving-numbers/ZERO.md) · [A nonlinear test](followups/moving-numbers/ZERO_TEST.md) · [One ratio](followups/moving-numbers/RATIO.md) · [Why φ](followups/moving-numbers/SHEAR.md) · [Units](followups/moving-numbers/UNITS.md) · [Accumulated error](followups/moving-numbers/NOISE.md)
 
+## How far can a zero travel?
+
+Start with [two zeros in a spring model](followups/moving-numbers/BALANCED.md). Compare a [reciprocal current](followups/moving-numbers/CURRENTS.md) that cancels exactly, a [signed count calculation](followups/moving-numbers/SPINS.md) and [three loops with equal energy](followups/moving-numbers/LOOPS.md). The [replay list](REPRODUCIBILITY.md#balanced-inputs-and-spin-interactions) includes independent checks.
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental
