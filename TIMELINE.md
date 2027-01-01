@@ -278,6 +278,10 @@ One oscillator accepts different synchronized [incoming pairs](followups/moving-
 
 Recovering the two ordered inputs continuously near zero needs [three scalar outputs](followups/moving-numbers/ROLE_LIMIT.md) if one must equal their product. For one direct average of the second input there is an [exact frequency criterion](followups/moving-numbers/SHEAR_READERS.md). Unequal weights incur a [sharp response cost](followups/moving-numbers/LOBE_IMBALANCE.md). A [reciprocal copy](followups/moving-numbers/TILT_DRIVER.md) passes the hidden seven from 0 × 7 into a later shear. This is an engineered interaction.
 
+## 1 January 2027 · When does a second view stop revealing the input?
+
+One [three-position stock](followups/moving-numbers/ONE_STOCK.md) tests the [ordinary motion law](followups/moving-numbers/BOUNDED_MOTION.md) with a [finite noise budget](followups/moving-numbers/FINITE_STOCK.md). A hidden speed change leaves every product right but defeats a direct reading. In a larger family of disturbances, [two averages work beyond the reach of one](followups/moving-numbers/CENTERED_RANGE.md) until even the entire final cloud can coincide for two different inputs.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

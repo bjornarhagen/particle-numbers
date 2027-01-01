@@ -102,6 +102,10 @@ Try the [frequency control](followups/moving-numbers/RETURN_CLOCK.md), [repeated
 
 Read the [minimum count](followups/moving-numbers/ROLE_LIMIT.md), [Fourier condition](followups/moving-numbers/SHEAR_READERS.md), [finite range calculation](followups/moving-numbers/LOBE_IMBALANCE.md) and [contact model](followups/moving-numbers/TILT_DRIVER.md). [Replay the checks](REPRODUCIBILITY.md#direct-input-readings).
 
+## When does a second view stop revealing the input?
+
+Read the [one-stock experiment](followups/moving-numbers/ONE_STOCK.md), [local motion conditions](followups/moving-numbers/BOUNDED_MOTION.md) and [finite grid error](followups/moving-numbers/FINITE_STOCK.md). Compare the [speed obstruction](followups/moving-numbers/SPEED_LIMIT.md), [finite weighted test](followups/moving-numbers/FINITE_SPEED_TEST.md) and [stable combination](followups/moving-numbers/SPEED_READER.md). The exact shift threshold differs for [unknown bias](followups/moving-numbers/OFFSET_RANGE.md) and [centered heights](followups/moving-numbers/CENTERED_RANGE.md). [Replay the checks](REPRODUCIBILITY.md#motion-and-hidden-shifts).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

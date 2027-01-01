@@ -527,6 +527,31 @@ python3 -B followups/moving-numbers/tilt_controls.py
 
 Check 625 complete returns and 300 exact feasibility calculations. In the last contact the ordinary product is zero, the additional output seven and the later result fourteen. Doubling the frequency incorrectly gives fourteen at the additional output itself.
 
+## Motion and hidden shifts
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/one_stock.py
+python3 -B followups/moving-numbers/stock_rank.py
+python3 -B followups/moving-numbers/bounded_motion.py
+python3 -B followups/moving-numbers/motion_interval.py
+python3 -B followups/moving-numbers/speed_limit.py
+python3 -B followups/moving-numbers/speed_shifts.py
+python3 -B followups/moving-numbers/speed_reader.py
+python3 -B followups/moving-numbers/speed_errors.py
+python3 -B followups/moving-numbers/offset_range.py
+python3 -B followups/moving-numbers/offset_rank.py
+python3 -B followups/moving-numbers/finite_stock.py
+python3 -B followups/moving-numbers/stock_noise.py
+python3 -B followups/moving-numbers/centered_range.py
+python3 -B followups/moving-numbers/centered_collision.py
+python3 -B followups/moving-numbers/finite_speed_test.py
+python3 -B followups/moving-numbers/speed_rank.py
+```
+
+Check that all 1,089 ordinary products agree while 1,056 hidden readings change. Look for 6,120 error corners, a pair of identical clouds with different factors and a weighted contradiction using 54 requests.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).
