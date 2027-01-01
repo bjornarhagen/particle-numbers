@@ -158,6 +158,10 @@ Generate [all small tables](followups/moving-numbers/BLIND_TABLES.md), apply the
 
 Start with [a three-particle example](followups/moving-numbers/HIDDEN_ORDER.md) and the [exact count of stored alternatives](followups/moving-numbers/FIBONACCI_MEMORY.md). The [larger census](followups/moving-numbers/DROP_ASSOCIATIVITY.md) tests how often the split occurs. The [switching experiment](followups/moving-numbers/SWITCHING_BATH.md) asks when changing populations still expose the right value. [Replay the checks](REPRODUCIBILITY.md#order-and-population-readings).
 
+## How much does grouping alone remember?
+
+A single number can hide many histories. Try [writing a packet with parentheses](followups/moving-numbers/GROUPING_MEMORY.md), [measuring the sampling cost](followups/moving-numbers/FIBONACCI_NOISE.md) and [using a reversible species exchange](followups/moving-numbers/READING_ORDER.md) to see what ordinary programs cannot distinguish. [Replay the checks](REPRODUCIBILITY.md#grouping-and-hidden-counts).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

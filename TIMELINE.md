@@ -334,6 +334,10 @@ A [complete finite search](followups/moving-numbers/BLIND_TABLES.md) filters par
 
 When we [remove associativity](followups/moving-numbers/DROP_ASSOCIATIVITY.md), two of 700 small mixing tables preserve ordinary arithmetic while the packets depend on both order and grouping. In [one of them](followups/moving-numbers/HIDDEN_ORDER.md) a single scalar has [145 possible packets](followups/moving-numbers/FIBONACCI_MEMORY.md) after twelve inputs. The new controls test [imperfect mixing](followups/moving-numbers/READER_GAP.md), [changing laws](followups/moving-numbers/SINGLE_CHANGE.md) and [loss](followups/moving-numbers/GROWTH_NOISE.md).
 
+## 1 January 2027 · How much does grouping alone remember?
+
+With identical inputs, [parentheses](followups/moving-numbers/GROUPING_MEMORY.md) select one of 56 states at length twelve. Another grouping can [erase the split](followups/moving-numbers/MODEL_FORGETTING.md). We checked [which constants the rule forces](followups/moving-numbers/CONSTANT_FAMILY.md) and reproduced the distinction with [whole numbers](followups/moving-numbers/INTEGER_MEMORY.md).
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

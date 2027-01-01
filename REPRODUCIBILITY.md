@@ -793,6 +793,27 @@ python3 -B followups/moving-numbers/literal_memory.py
 
 The table census runs twice using different methods. Expect 18 and 439 successful tables at the respective caps. The writer visits 2,599 targets and the independent emission replay counts 145 distinct states at length twelve.
 
+## Grouping and hidden counts
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/grouping_memory.py
+python3 -B followups/moving-numbers/parse_grouping.py
+python3 -B followups/moving-numbers/model_forgetting.py
+python3 -B followups/moving-numbers/erase_controls.py
+python3 -B followups/moving-numbers/fibonacci_noise.py
+python3 -B followups/moving-numbers/exact_sampling.py
+python3 -B followups/moving-numbers/reading_order.py
+python3 -B followups/moving-numbers/same_view.py
+python3 -B followups/moving-numbers/integer_memory.py
+python3 -B followups/moving-numbers/integer_emission.py
+python3 -B followups/moving-numbers/constant_family.py
+python3 -B followups/moving-numbers/fixed_trees.py
+```
+
+Check 56 all-A states and 1,366 integer-rule packets at length twelve. The independent sensor test certifies 34,054 looks to separate two central counts at 90% mean accuracy.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).
