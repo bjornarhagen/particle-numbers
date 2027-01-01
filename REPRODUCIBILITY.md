@@ -493,6 +493,23 @@ python3 -B followups/moving-numbers/orbit_force.py
 
 The tests compare signed crossings against their opposite orientation and direct integration against a separate force calculation. Finite contact range alone does not establish finite transmission speed.
 
+## Moving input stream
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/return_clock.py
+python3 -B followups/moving-numbers/clock_margin.py
+python3 -B followups/moving-numbers/return_stream.py
+python3 -B followups/moving-numbers/stream_bands.py
+python3 -B followups/moving-numbers/stream_mark.py
+python3 -B followups/moving-numbers/mark_controls.py
+python3 -B followups/moving-numbers/partial_mark.py
+python3 -B followups/moving-numbers/partial_controls.py
+```
+
+Expect 121 products from the same restored blank, 21 valid zeros in the timing sweep and 39 distinct marks from 720 orders. Deliberate faults include an old six with a valid mark and a reversal that hides an ordinary zero.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

@@ -94,6 +94,10 @@ The [clean copy](followups/moving-numbers/CLEAN_COPY.md) uses an extra initializ
 
 The [oscillator schedule](followups/moving-numbers/RETURN_ORBIT.md) and [finite-width estimate](followups/moving-numbers/RETURN_MARGIN.md) give a full return. Test [additional copies](followups/moving-numbers/COPY_VIEWS.md), the [Hamiltonian](followups/moving-numbers/RETURN_ENERGY.md) and [two independent solvers](followups/moving-numbers/RETURN_DYNAMICS.md). [Replay the checks](REPRODUCIBILITY.md#return-orbits).
 
+## Can one moving multiplier handle a stream of inputs?
+
+Try the [frequency control](followups/moving-numbers/RETURN_CLOCK.md), [repeated multiplier](followups/moving-numbers/RETURN_STREAM.md), [marked zeros](followups/moving-numbers/STREAM_MARK.md) and [partial actions](followups/moving-numbers/PARTIAL_MARK.md). [Replay the checks](REPRODUCIBILITY.md#moving-input-stream).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

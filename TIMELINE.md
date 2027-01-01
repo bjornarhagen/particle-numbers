@@ -270,6 +270,10 @@ The [return path](followups/moving-numbers/RETURN_ORBIT.md) makes the same packe
 
 The [overlapping contact test](followups/moving-numbers/RETURN_DYNAMICS.md) showed that a model can conserve energy and give a wrong answer. We also found a way to [keep both operands](followups/moving-numbers/COPY_VIEWS.md) after restoration. It costs additional measurements and timing.
 
+## 1 January 2027 · Can one moving multiplier handle a stream of inputs?
+
+One oscillator accepts different synchronized [incoming pairs](followups/moving-numbers/RETURN_STREAM.md) on successive passes and gives the inputs back intact. A small [frequency error](followups/moving-numbers/RETURN_CLOCK.md) can turn 2 × 3 into a false zero. A [second physical pair](followups/moving-numbers/STREAM_MARK.md) records whether both inputs arrived, with a [sharp error bound](followups/moving-numbers/PARTIAL_MARK.md) for partial forward passes. Stale outputs and reversals defeat that interpretation.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
