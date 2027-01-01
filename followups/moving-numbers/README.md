@@ -36,6 +36,8 @@ Three enters as (2, 1). The two being added is (1, 1). The two in the final mult
 
 **Can we carry a result into more than one step?** [Coupled strings](TRAVELLING.md) have a [resolution cost](RESOLUTION.md). [Rotations](POLARIZATION.md) need [space for a zero](ZERO.md). [One fixed ratio](RATIO.md) gives mixed operations, with limits set by [scaling](UNITS.md) and [errors at each step](NOISE.md).
 
+**Can two waves suffice?** [Exchange the inputs](SWAP.md) and change only how fast the receiver travels. At rest the whole record agrees. In motion a continuous reading that always agrees is restricted to signed area.
+
 **When should we read?** A [first movement test](ARRIVAL.md) handles delayed launches in the multiplier. In the grid comparison, [four alternating readings](PHASE.md) use a prepared offset to recover the phase.
 
 **Earlier experiments · 1 January 2027.** [Two measurements that cancel a shared input](TWINS.md) give a reader without a fitted table. [A moving point on a grid](CIRCLES.md) separates predicting a sequence from recovering a sum.

@@ -6,6 +6,8 @@ Experimental mathematical result · [Passing waves](OVERLAP.md) · [Exact box te
 
 The reading need not be a weighted sum, a point measurement or even a number in the first claim. The law for combining profiles is an assumption. The proof does not show that the world uses this law. It also does not assume a machine that can relaunch a recorded wave.
 
+A separate [two-input test](SWAP.md) uses exchange symmetry when the waves have unequal weights.
+
 ## A concrete experiment
 
 Use rightward and leftward waves with equal speeds. The record places contributions at the midpoint of the original positions. Take three uniform intervals of width 3/4, centered at 0, 2 and 4, with respective areas 2, 3 and 1.
