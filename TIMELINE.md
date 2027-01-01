@@ -314,6 +314,10 @@ A [finite moment test](followups/moving-numbers/MOMENT_MATRIX.md) gives a [propo
 
 For [any known compact horizontal stock](followups/moving-numbers/WIDTH_TEST.md), drift of smaller span leaves the multiplier identifiable. With arbitrary height bias the boundary is exact. For repeated steps the [sampling cost](followups/moving-numbers/CLOUD_RATES.md) changes in stages. In a tilted cloud even [adaptive frequency choices](followups/moving-numbers/ANY_PROBES.md) can lose to one calibrated shape.
 
+## 1 January 2027 · Can a fixed detector use a hidden number?
+
+One [calibrated shape](followups/moving-numbers/FIXED_DETECTOR.md) launches a [mechanical divider](followups/moving-numbers/LOCAL_DIVIDER.md) across many disturbances. [Misalignment](followups/moving-numbers/PROBE_RECOIL.md) leaves a trace. A [clocked correction](followups/moving-numbers/RATIONAL_SCALE.md) removes the golden boundary at a [quantifiable cost](followups/moving-numbers/MINIMAL_RECOIL.md).
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

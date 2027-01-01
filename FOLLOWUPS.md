@@ -138,6 +138,10 @@ A [bounded conditional law](followups/moving-numbers/MOMENT_MATRIX.md) makes man
 
 Start with the [width test](followups/moving-numbers/WIDTH_TEST.md) and compare [tilted frequencies](followups/moving-numbers/TILTED_PROBES.md), [skipped indices](followups/moving-numbers/ANY_PROBES.md) and a [direct weight](followups/moving-numbers/TILTED_WINDOW.md). The [sampling upper proof](followups/moving-numbers/CLOUD_RATES.md) has [matching positive examples](followups/moving-numbers/MATCHING_PAIRS.md). [Replay the checks](REPRODUCIBILITY.md#compact-stock-width-and-sampling).
 
+## Can a fixed detector use a hidden number?
+
+Try a [fixed detector](followups/moving-numbers/FIXED_DETECTOR.md) on different clouds, [turn its reading into a motion](followups/moving-numbers/LOCAL_DIVIDER.md) and [move its starting point](followups/moving-numbers/PROBE_RECOIL.md). Compare the [clocked reset](followups/moving-numbers/RATIONAL_SCALE.md) with the [best sensitivity](followups/moving-numbers/MINIMAL_RECOIL.md). The [mixed stock](followups/moving-numbers/MIXED_STOCK.md) separates the cost of sampling from exact detection. [Replay the checks](REPRODUCIBILITY.md#physical-detector-and-sensitivity).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

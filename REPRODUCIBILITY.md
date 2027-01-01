@@ -696,6 +696,27 @@ python3 -B followups/moving-numbers/probe_signs.py
 
 Check exact joint laws, complex calibrations, moment cancellations and trigonometric sign tests. The matrix programs use rational arithmetic for the repeated-stock identities.
 
+## Physical detector and sensitivity
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/local_divider.py
+python3 -B followups/moving-numbers/divider_return.py
+python3 -B followups/moving-numbers/probe_recoil.py
+python3 -B followups/moving-numbers/recoil_trajectories.py
+python3 -B followups/moving-numbers/rational_scale.py
+python3 -B followups/moving-numbers/scale_clock.py
+python3 -B followups/moving-numbers/minimal_recoil.py
+python3 -B followups/moving-numbers/gain_corners.py
+python3 -B followups/moving-numbers/mixed_stock.py
+python3 -B followups/moving-numbers/mixed_pairs.py
+python3 -B followups/moving-numbers/fixed_detector.py
+python3 -B followups/moving-numbers/detector_range.py
+```
+
+Check two coupled oscillators, a finite observation aperture, the full orbit and a clocked rational flow. Two further programs test Gaussian blur on a uniform interval. These are controlled models.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).
