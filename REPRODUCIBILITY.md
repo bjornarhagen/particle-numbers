@@ -814,6 +814,27 @@ python3 -B followups/moving-numbers/fixed_trees.py
 
 Check 56 all-A states and 1,366 integer-rule packets at length twelve. The independent sensor test certifies 34,054 looks to separate two central counts at 90% mean accuracy.
 
+## Calibration and retained order
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/finding_weights.py
+python3 -B followups/moving-numbers/bath_twins.py
+python3 -B followups/moving-numbers/shape_control.py
+python3 -B followups/moving-numbers/ratio_reuse.py
+python3 -B followups/moving-numbers/square_test.py
+python3 -B followups/moving-numbers/square_compare.py
+python3 -B followups/moving-numbers/order_obstruction.py
+python3 -B followups/moving-numbers/four_species.py
+python3 -B followups/moving-numbers/fresh_test.py
+python3 -B followups/moving-numbers/mask_controls.py
+python3 -B followups/moving-numbers/capped_growth.py
+python3 -B followups/moving-numbers/thinning_paths.py
+```
+
+The identical bath experiment leaves ten ambiguous records. The square calculation checks exact agreement of the labeled successes, and the four-species census includes six noncommutative examples among 118 associative tables.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

@@ -162,6 +162,10 @@ Start with [a three-particle example](followups/moving-numbers/HIDDEN_ORDER.md) 
 
 A single number can hide many histories. Try [writing a packet with parentheses](followups/moving-numbers/GROUPING_MEMORY.md), [measuring the sampling cost](followups/moving-numbers/FIBONACCI_NOISE.md) and [using a reversible species exchange](followups/moving-numbers/READING_ORDER.md) to see what ordinary programs cannot distinguish. [Replay the checks](REPRODUCIBILITY.md#grouping-and-hidden-counts).
 
+## How can we tell if the observer is right?
+
+Check [a deceptive pair](followups/moving-numbers/FINDING_WEIGHTS.md), [the square equations](followups/moving-numbers/SQUARE_TEST.md) and [an order-sensitive associative law](followups/moving-numbers/ORDER_OBSTRUCTION.md). Practical controls price [a built-in reference](followups/moving-numbers/SHAPE_CONTROL.md) and [bounded sampling](followups/moving-numbers/CAPPED_GROWTH.md). [Replay the checks](REPRODUCIBILITY.md#calibration-and-retained-order).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

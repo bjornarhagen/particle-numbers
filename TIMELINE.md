@@ -338,6 +338,10 @@ When we [remove associativity](followups/moving-numbers/DROP_ASSOCIATIVITY.md), 
 
 With identical inputs, [parentheses](followups/moving-numbers/GROUPING_MEMORY.md) select one of 56 states at length twelve. Another grouping can [erase the split](followups/moving-numbers/MODEL_FORGETTING.md). We checked [which constants the rule forces](followups/moving-numbers/CONSTANT_FAMILY.md) and reproduced the distinction with [whole numbers](followups/moving-numbers/INTEGER_MEMORY.md).
 
+## 1 January 2027 · How can we tell if the observer is right?
+
+[Two different tables](followups/moving-numbers/FINDING_WEIGHTS.md) defeat an entire family of calibration trials. A [square-only fit](followups/moving-numbers/SQUARE_TEST.md) reproduces the census and leaves mixed products for [fresh tests](followups/moving-numbers/FRESH_TEST.md). A [four-species example](followups/moving-numbers/ORDER_OBSTRUCTION.md) remembers order while restoring associativity.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
