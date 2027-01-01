@@ -304,6 +304,29 @@ python3 -B followups/moving-numbers/four_check.py
 
 The position and width checks include intentional wrong readings. The exact arithmetic covers prescribed spatial averages. The full evolution check is numerical.
 
+## Motion and relative measurements
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/deformation.py
+python3 -B followups/moving-numbers/deformation_check.py
+python3 -B followups/moving-numbers/restoration.py
+python3 -B followups/moving-numbers/restoration_check.py
+python3 -B followups/moving-numbers/comparison.py
+python3 -B followups/moving-numbers/comparison_check.py
+python3 -B followups/moving-numbers/alignment.py
+python3 -B followups/moving-numbers/cubic_shift.py
+python3 -B followups/moving-numbers/origin.py
+python3 -B followups/moving-numbers/origin_check.py
+python3 -B followups/moving-numbers/nested_windows.py
+python3 -B followups/moving-numbers/window_polynomials.py
+python3 -B followups/moving-numbers/sender_gap.py
+python3 -B followups/moving-numbers/gap_check.py
+```
+
+The characteristic envelope uses integer upper bounds. The rotation and interpolation tests include floating point checks. The proofs of the error estimates are in the accompanying notes.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

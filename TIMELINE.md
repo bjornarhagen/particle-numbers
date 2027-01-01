@@ -220,6 +220,12 @@ A question about constants returned. [Adding one](followups/moving-numbers/SHEAR
 
 There is only one [ordinary real reading](followups/moving-numbers/FORGET.md) on these three labels. A later observer may need all three. Simply [copying the measured wave](followups/moving-numbers/COPY.md) fails to prepare another such input.
 
+## 1 January 2027 · Agreement with silence has limits
+
+A [pulse invisible to all three arithmetic readings](followups/moving-numbers/DEFORMATION.md) leaves a small, provably nonzero signal. A [common origin](followups/moving-numbers/ORIGIN.md) explains why three bilinear moment readings fit together. [Changing the distance](followups/moving-numbers/SENDER_GAP.md) between the launch pulses can change a hidden answer. So can [moving the sensors](followups/moving-numbers/ALIGNMENT.md), by a different rule.
+
+The [cost of reading a hidden product](followups/moving-numbers/COMPARISON.md) is high. In a second model a [probe restores both senders](followups/moving-numbers/RESTORATION.md) after measuring a product. [Nested windows](followups/moving-numbers/NESTED.md) let the same probe serve larger inputs. The price includes turning both input numbers into angles.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

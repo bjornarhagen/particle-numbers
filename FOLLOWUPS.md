@@ -58,6 +58,10 @@ Start with [two zeros in a spring model](followups/moving-numbers/BALANCED.md). 
 
 [Four pulses](followups/moving-numbers/FOUR.md) attain a [point sensor bound](followups/moving-numbers/SENSOR_RANK.md) for one calibration. Compare [placement errors](followups/moving-numbers/POSITION.md), [window errors](followups/moving-numbers/APERTURE_BIAS.md) and [safe deletion](followups/moving-numbers/FORGET.md). See [replay commands](REPRODUCIBILITY.md#fewer-sensors-and-uncertain-positions).
 
+## What survives an interaction?
+
+Compare [a pulse that the arithmetic forgets](followups/moving-numbers/DEFORMATION.md), [two senders restored after multiplication](followups/moving-numbers/RESTORATION.md) and [the precision cost](followups/moving-numbers/COMPARISON.md). [Replay the tests](REPRODUCIBILITY.md#motion-and-relative-measurements).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

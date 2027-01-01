@@ -23,7 +23,7 @@ def caps(n):
     return np.array([envelope(j) for j in range(n)],dtype=object).T
 
 
-def certify(n=12,k=2,r=16,*,unit_carrier=False):
+def certify(n=12,k=2,r=16,*,unit_carrier=False,initial_strain=False):
     # Store |a_0|,...,|a_{k-1}|, sum_{j>=k} |a_j|/r^{j-k}.
     shape = (k+1,n,4*n)
     zero = np.zeros(shape,dtype=object)
@@ -80,8 +80,8 @@ def certify(n=12,k=2,r=16,*,unit_carrier=False):
         raise AssertionError("no certificate")
     assert all(np.all(x>=y) for x,y in zip(a,step(a)))
     i = np.arange(n)
-    diag = a[5][k,i,4*n-1-i]
-    return Q(int(diag.max()),SCALE*16**(k+1)),it
+    diag = a[0 if initial_strain else 5][k,i,4*n-1-i]
+    return Q(int(diag.max()),SCALE*16**(k if initial_strain else k+1)),it
 
 
 if __name__ == "__main__":
