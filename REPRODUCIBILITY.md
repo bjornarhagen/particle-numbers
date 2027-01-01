@@ -413,6 +413,39 @@ python3 -B followups/moving-numbers/slope_check.py
 
 These tests compare packet transport with multiplication matrices, polynomial coefficients and nearby evaluations on the same arithmetic program.
 
+## Wavefront checks
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/point_pair.py
+python3 -B followups/moving-numbers/point_pair_check.py
+python3 -B followups/moving-numbers/moving_zero.py
+python3 -B followups/moving-numbers/history_check.py
+python3 -B followups/moving-numbers/edge_pair.py
+python3 -B followups/moving-numbers/edge_field.py
+python3 -B followups/moving-numbers/edge_minimum.py
+python3 -B followups/moving-numbers/edge_rotations.py
+python3 -B followups/moving-numbers/edge_gain.py
+python3 -B followups/moving-numbers/edge_metric.py
+python3 -B followups/moving-numbers/front_tuning.py
+python3 -B followups/moving-numbers/tuning_grid.py
+python3 -B followups/moving-numbers/full_front.py
+python3 -B followups/moving-numbers/hidden_axis.py
+python3 -B followups/moving-numbers/front_strip.py
+python3 -B followups/moving-numbers/strip_checks.py
+python3 -B followups/moving-numbers/strip_field.py
+python3 -B followups/moving-numbers/strip_clock.py
+python3 -B followups/moving-numbers/front_order.py
+python3 -B followups/moving-numbers/order_field.py
+python3 -B followups/moving-numbers/quarter_gain.py
+python3 -B followups/moving-numbers/quarter_gradient.py
+python3 -B followups/moving-numbers/best_sensor.py
+python3 -B followups/moving-numbers/setting_interval.py
+```
+
+These checks cover the ideal one-sided trace, continuous measurements and the full nonlinear equations. The two independent field schemes use different coupling regimes. A first arrival is an idealized measurement.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

@@ -248,6 +248,12 @@ A [median of three observations](followups/moving-numbers/MEDIAN.md) handles a c
 
 A [second vertical coordinate](followups/moving-numbers/TWIN_VIEWS.md) can influence later encounters. Depending on the chosen shear, the same operations can have no ordinary real reading, one or two. With the rule that preserves independent changes of scale in the second coordinate, a [zero can carry a slope of ten](followups/moving-numbers/TWIN_SLOPE.md) through a calculation. This implements the familiar dual-number rule for forward automatic differentiation. The rule and the initial change were supplied.
 
+## 1 January 2027 · When does an extra sensor change the answer?
+
+One [smooth wave sample](followups/moving-numbers/POINT_PAIR.md) can hide two different positive products. An ideal [arriving wavefront](followups/moving-numbers/EDGE_PAIR.md) carries two independent readings that determine the exact product. A longer chain needs [as many linear measurements as inputs](followups/moving-numbers/EDGE_MINIMUM.md). At a quarter turn one extra measurement makes the result stable, with [a sharp gain](followups/moving-numbers/QUARTER_GAIN.md) that grows like the square root of the number of inputs.
+
+Real measurements have width. A [common finite window](followups/moving-numbers/FRONT_STRIP.md) works for bounded integer products in the complete equations. [Different windows](followups/moving-numbers/STRIP_FIELD.md) can turn one into zero. The noise tolerance for smooth signals is very demanding.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

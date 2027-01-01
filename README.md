@@ -60,6 +60,8 @@ There's also a difference between walking around the ring and standing still whi
 
 ## Where the project stands
 
+**What does one extra sensor buy?** For eight inputs in a [string model](followups/moving-numbers/EDGE_PAIR.md), keeping [all nine signals](followups/moving-numbers/FULL_FRONT.md) at the first wavefront lets one fixed setting handle measurement errors. [Finite averages](followups/moving-numbers/FRONT_STRIP.md) expose the cost in timing and precision.
+
 **What can a zero keep?** In an experimental [moving cloud](followups/moving-numbers/PACKET_SHEAR.md), 0 × 7 has average height zero and [tilt seven](followups/moving-numbers/PACKET_VIEWS.md). The cloud itself can [drive the next calculation](followups/moving-numbers/PACKET_CHAIN.md). The connection rules supply the operations. The model has no demonstrated physical implementation.
 
 **What else is in a wave that reads zero?** Two [balanced pulses](followups/moving-numbers/MOMENTS.md) can multiply their first moments. In the same model, [five readings of one outgoing wave](followups/moving-numbers/TRIPLES.md) recover three coefficients of a polynomial product. The [precision requirement](followups/moving-numbers/SIXTH.md) grows rapidly.

@@ -78,6 +78,10 @@ The [packet model](followups/moving-numbers/PACKET_SHEAR.md) gives a [reusable a
 
 A [second moving coordinate](followups/moving-numbers/TWIN_VIEWS.md) can give a second ordinary view. At the point where two views merge the extra coordinate can instead give [the rate of change](followups/moving-numbers/TWIN_SLOPE.md). [Replay the checks](REPRODUCIBILITY.md#two-channel-checks).
 
+## When does an extra sensor change the answer?
+
+Compare [two positive products](followups/moving-numbers/POINT_PAIR.md) and [an unknown carrier history](followups/moving-numbers/MOVING_ZERO.md) with the [first arriving wave](followups/moving-numbers/EDGE_PAIR.md). Test the [minimum number of readings](followups/moving-numbers/EDGE_MINIMUM.md), [gain](followups/moving-numbers/EDGE_GAIN.md), [best sensor](followups/moving-numbers/BEST_SENSOR.md) and [coupling](followups/moving-numbers/FRONT_TUNING.md). A [full set of channels](followups/moving-numbers/FULL_FRONT.md) permits a [sharp estimate](followups/moving-numbers/QUARTER_GAIN.md). Compare a [finite common window](followups/moving-numbers/FRONT_STRIP.md) with [misalignment](followups/moving-numbers/STRIP_FIELD.md) and [overlap](followups/moving-numbers/FRONT_ORDER.md). [Replay the checks](REPRODUCIBILITY.md#wavefront-checks).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental
