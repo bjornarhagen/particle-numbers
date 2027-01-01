@@ -274,6 +274,10 @@ The [overlapping contact test](followups/moving-numbers/RETURN_DYNAMICS.md) show
 
 One oscillator accepts different synchronized [incoming pairs](followups/moving-numbers/RETURN_STREAM.md) on successive passes and gives the inputs back intact. A small [frequency error](followups/moving-numbers/RETURN_CLOCK.md) can turn 2 × 3 into a false zero. A [second physical pair](followups/moving-numbers/STREAM_MARK.md) records whether both inputs arrived, with a [sharp error bound](followups/moving-numbers/PARTIAL_MARK.md) for partial forward passes. Stale outputs and reversals defeat that interpretation.
 
+## 1 January 2027 · Can a zero product pass seven to a later operation?
+
+Recovering the two ordered inputs continuously near zero needs [three scalar outputs](followups/moving-numbers/ROLE_LIMIT.md) if one must equal their product. For one direct average of the second input there is an [exact frequency criterion](followups/moving-numbers/SHEAR_READERS.md). Unequal weights incur a [sharp response cost](followups/moving-numbers/LOBE_IMBALANCE.md). A [reciprocal copy](followups/moving-numbers/TILT_DRIVER.md) passes the hidden seven from 0 × 7 into a later shear. This is an engineered interaction.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

@@ -510,6 +510,23 @@ python3 -B followups/moving-numbers/partial_controls.py
 
 Expect 121 products from the same restored blank, 21 valid zeros in the timing sweep and 39 distinct marks from 720 orders. Deliberate faults include an old six with a valid mark and a reversal that hides an ordinary zero.
 
+## Direct input readings
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/role_limit.py
+python3 -B followups/moving-numbers/mixed_copy.py
+python3 -B followups/moving-numbers/shear_readers.py
+python3 -B followups/moving-numbers/shear_errors.py
+python3 -B followups/moving-numbers/lobe_imbalance.py
+python3 -B followups/moving-numbers/imbalance_check.py
+python3 -B followups/moving-numbers/tilt_driver.py
+python3 -B followups/moving-numbers/tilt_controls.py
+```
+
+Check 625 complete returns and 300 exact feasibility calculations. In the last contact the ordinary product is zero, the additional output seven and the later result fourteen. Doubling the frequency incorrectly gives fourteen at the additional output itself.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

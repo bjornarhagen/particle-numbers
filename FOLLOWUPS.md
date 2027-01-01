@@ -98,6 +98,10 @@ The [oscillator schedule](followups/moving-numbers/RETURN_ORBIT.md) and [finite-
 
 Try the [frequency control](followups/moving-numbers/RETURN_CLOCK.md), [repeated multiplier](followups/moving-numbers/RETURN_STREAM.md), [marked zeros](followups/moving-numbers/STREAM_MARK.md) and [partial actions](followups/moving-numbers/PARTIAL_MARK.md). [Replay the checks](REPRODUCIBILITY.md#moving-input-stream).
 
+## Can a zero product pass seven to a later operation?
+
+Read the [minimum count](followups/moving-numbers/ROLE_LIMIT.md), [Fourier condition](followups/moving-numbers/SHEAR_READERS.md), [finite range calculation](followups/moving-numbers/LOBE_IMBALANCE.md) and [contact model](followups/moving-numbers/TILT_DRIVER.md). [Replay the checks](REPRODUCIBILITY.md#direct-input-readings).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

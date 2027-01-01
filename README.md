@@ -60,6 +60,8 @@ There's also a difference between walking around the ring and standing still whi
 
 ## Where the project stands
 
+**Can zero send seven onward?** In the experimental moving model, one reading of 0 × 7 gives zero. A [separate calibrated contact](followups/moving-numbers/TILT_DRIVER.md) can pass seven to a later operation. [Why the shape matters](followups/moving-numbers/SHEAR_READERS.md) and [what a 51/49 split changes](followups/moving-numbers/LOBE_IMBALANCE.md) explain which part depends on preparation.
+
 **How much arithmetic did we put in?** If we [leave both motions unspecified](followups/moving-numbers/MOTION_LAWS.md), exchanging the inputs and regrouping a repeated input allow just two forms of arithmetic under strong assumptions. The [starting shape test](followups/moving-numbers/BLANK_TEST.md) shows why it matters which shapes we try.
 
 **What does one extra sensor buy?** For eight inputs in a [string model](followups/moving-numbers/EDGE_PAIR.md), keeping [all nine signals](followups/moving-numbers/FULL_FRONT.md) at the first wavefront lets one fixed setting handle measurement errors. [Finite averages](followups/moving-numbers/FRONT_STRIP.md) expose the cost in timing and precision.
