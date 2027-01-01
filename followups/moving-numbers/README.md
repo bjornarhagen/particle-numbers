@@ -48,6 +48,8 @@ Three enters as (2, 1). The two being added is (1, 1). The two in the final mult
 
 **Can one point show ordinary multiplication?** The [whole list of moments](RELATIVE_SERIES.md) gives [several scalar readings](FULL_READING.md). Compare [an unstable measurement](ORDINARY_GAIN.md) with [a different carrier](SIMPLE_ZERO.md) and [five finite coefficients](FIVE_WORDS.md).
 
+**Can stability pick the reading?** A [gain test](STABLE_CHOICE.md) selects ordinary multiplication on the ideal response. Compare [small hidden differences](QUIET_VIEWS.md), [finite interpolation](VIEW_SAMPLES.md), [uncertain carriers](MEDIAN.md) and [a false zero](APERTURE_COLLISION.md).
+
 **When should we read?** A [first movement test](ARRIVAL.md) handles delayed launches in the multiplier. In the grid comparison, [four alternating readings](PHASE.md) use a prepared offset to recover the phase.
 
 **Earlier experiments · 1 January 2027.** [Two measurements that cancel a shared input](TWINS.md) give a reader without a fitted table. [A moving point on a grid](CIRCLES.md) separates predicting a sequence from recovering a sum.

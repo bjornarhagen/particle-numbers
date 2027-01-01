@@ -66,6 +66,10 @@ Compare [a pulse that the arithmetic forgets](followups/moving-numbers/DEFORMATI
 
 Compare [one measurement for ordinary multiplication](followups/moving-numbers/SIMPLE_ZERO.md) with [the full set of readings](followups/moving-numbers/FULL_READING.md) and [the cost of five coefficients](followups/moving-numbers/FIVE_WORDS.md). [Replay the tests](REPRODUCIBILITY.md#mixed-response-and-ordinary-gain).
 
+## Which answer can a noisy instrument trust?
+
+Start with [how a carrier can change](followups/moving-numbers/CARRIER_ERROR.md), [a selection rule for ordinary arithmetic](followups/moving-numbers/STABLE_CHOICE.md) and [the limits of averaging](followups/moving-numbers/APERTURE_LIMIT.md). [Replay the checks](REPRODUCIBILITY.md#ordinary-gain-and-alternate-views).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

@@ -348,6 +348,35 @@ python3 -B followups/moving-numbers/simple_zero_check.py
 
 The algebra checks include a direct iteration through coupling power fourteen. The infinite-series identities and gain obstruction are proved in the notes. Numerical examples alone would not establish them.
 
+## Ordinary gain and alternate views
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/carrier_error.py
+python3 -B followups/moving-numbers/carrier_error_check.py
+python3 -B followups/moving-numbers/carrier_pairs.py
+python3 -B followups/moving-numbers/level_selector.py
+python3 -B followups/moving-numbers/median_view.py
+python3 -B followups/moving-numbers/median_cells.py
+python3 -B followups/moving-numbers/median_window.py
+python3 -B followups/moving-numbers/median_field.py
+python3 -B followups/moving-numbers/aperture_limit.py
+python3 -B followups/moving-numbers/aperture_moments.py
+python3 -B followups/moving-numbers/stable_choice.py
+python3 -B followups/moving-numbers/choice_check.py
+python3 -B followups/moving-numbers/quiet_views.py
+python3 -B followups/moving-numbers/quiet_views_check.py
+python3 -B followups/moving-numbers/view_rate.py
+python3 -B followups/moving-numbers/view_rate_check.py
+python3 -B followups/moving-numbers/view_samples.py
+python3 -B followups/moving-numbers/view_noise.py
+python3 -B followups/moving-numbers/aperture_null.py
+python3 -B followups/moving-numbers/null_bracket.py
+```
+
+The proofs use the normalized mixed velocity unless the note states that it treats the full system. The field programs include deliberate failures. The power-series programs bound measured errors and test finite coefficient identities.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

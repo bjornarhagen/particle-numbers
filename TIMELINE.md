@@ -232,6 +232,12 @@ The [response linear in each sender](followups/moving-numbers/RELATIVE_SERIES.md
 
 **A single point can isolate ordinary multiplication** when the [accumulated carrier crosses zero with nonzero slope](followups/moving-numbers/SIMPLE_ZERO.md). If every zero has zero slope, even the full mixed profile has [no exact reader of uniformly bounded gain](followups/moving-numbers/ORDINARY_GAIN.md) over all smooth signed pulses. Keeping all moments also changes [what selects the ordinary scalar reading](followups/moving-numbers/FULL_READING.md).
 
+## 1 January 2027 · Which answer can a noisy instrument trust?
+
+In one two-stage wave model, [requiring bounded measurement gain](followups/moving-numbers/STABLE_CHOICE.md) selects total signed area among real arithmetic readings visible to smooth pulses. This statement uses the part proportional to both input strengths. [Another view](followups/moving-numbers/QUIET_VIEWS.md) remains possible but loses precision.
+
+A [median of three observations](followups/moving-numbers/MEDIAN.md) handles a carrier family that defeats any common linear reading in the ideal setting. It also gives a [finite integer guarantee](followups/moving-numbers/MEDIAN_WINDOW.md). For arbitrary real inputs a finite set of spatial averages can give [exactly the same measurements as silence](followups/moving-numbers/APERTURE_COLLISION.md) even without noise. The receiver assumptions decide which claims survive.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
