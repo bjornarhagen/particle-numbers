@@ -370,6 +370,10 @@ A [known size](followups/moving-numbers/COUNTED_COMPARE.md) lets a receiver wait
 
 A [fixed preparation](followups/moving-numbers/BLIND_COMPARISON.md) compares arbitrary lengths at a shared unknown integer setting. [Choosing and consuming the contacts](followups/moving-numbers/CONTACT_REDUCTION.md) turns the difference into a visible packet. A small rate of [reverse encounters](followups/moving-numbers/CONTACT_ERRORS.md) can spoil it.
 
+## 2 January 2027 · What is lost without a stop signal or contact orientation?
+
+A [full numerical history](followups/moving-numbers/OBSERVATION_STOP.md) can be misleading. [Two reversed preparations](followups/moving-numbers/TWO_DIRECTIONS.md) fix that problem. The [unordered contacts](followups/moving-numbers/NO_ORIENTATION.md) explain the cost. Separately, [message spacing](followups/moving-numbers/NOISY_RECEIPT.md) distinguishes loss, damage and correction.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

@@ -194,6 +194,10 @@ Compare [an unordered stream](followups/moving-numbers/COUNTED_COMPARE.md) with 
 
 Start with a [fixed two-port preparation](followups/moving-numbers/BLIND_COMPARISON.md) and its [stock bound](followups/moving-numbers/STOCK_MINIMUM.md). Then try the [consumptive receiver](followups/moving-numbers/CONTACT_REDUCTION.md) and [allow the reverse orientation](followups/moving-numbers/CONTACT_ERRORS.md). [Replay the checks](REPRODUCIBILITY.md#selective-contacts).
 
+## What is lost without a stop signal or contact orientation?
+
+Explore [the indistinguishable traces](followups/moving-numbers/OBSERVATION_STOP.md), the [two-chamber fix](followups/moving-numbers/TWO_DIRECTIONS.md) and [every unordered contact selection](followups/moving-numbers/NO_ORIENTATION.md). For the six-weight writer see [substitution limits](followups/moving-numbers/NOISY_RECEIPT.md) and the [price of widening the gaps](followups/moving-numbers/SPACED_WRITER.md). [Replay the checks](REPRODUCIBILITY.md#observation-and-spacing-controls).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

@@ -968,6 +968,25 @@ python3 -B followups/moving-numbers/stock_collisions.py
 
 Replay the direct comparisons, all reduction orders from small seeds, exact orientation races and restricted single-use calibration bound.
 
+## Observation and spacing controls
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/observation_stop.py
+python3 -B followups/moving-numbers/observation_prefixes.py
+python3 -B followups/moving-numbers/two_directions.py
+python3 -B followups/moving-numbers/direction_traces.py
+python3 -B followups/moving-numbers/no_orientation.py
+python3 -B followups/moving-numbers/mask_checks.py
+python3 -B followups/moving-numbers/noisy_receipt.py
+python3 -B followups/moving-numbers/clipped_splits.py
+python3 -B followups/moving-numbers/spaced_writer.py
+python3 -B followups/moving-numbers/spaced_letters.py
+```
+
+The controls test whole event histories, asynchronous chambers, every unordered contact selection, clipped error intervals and two ways to widen the transmission gaps.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).
