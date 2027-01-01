@@ -180,6 +180,10 @@ Three pairs representing one passed through a multiplication, an addition and an
 
 A passive [record of the encounter](followups/moving-numbers/PROBES.md) works on a finite schedule with an explicit precision cost. A [motion balance](followups/moving-numbers/MOTION.md) recovers a product even in a linear control. The location of the signal distinguishes the two paths.
 
+## 1 January 2027 · A moving answer and a mechanical limit
+
+[Linear paths](followups/moving-numbers/STRING.md) carry a record into a [second operation](followups/moving-numbers/HANDOFF.md) without an external restart. A [time refinement test](followups/moving-numbers/MECHANICS.md) shows why the tick size matters. The same experiment can give 15 for a product at one step and about 3.90 on refinement.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

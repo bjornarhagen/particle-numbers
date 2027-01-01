@@ -60,6 +60,8 @@ There's also a difference between walking around the ring and standing still whi
 
 ## Where the project stands
 
+**Can the record move into another calculation?** A [fixed network](followups/moving-numbers/HANDOFF.md) carries a product to a third input. [Two views of zero](followups/moving-numbers/BANDS.md) survive this test. The same force samples can give very different behavior [in continuous time](followups/moving-numbers/MECHANICS.md).
+
 **Can an answer be stored inside the model?** Extra masses [keep the product in their velocities](followups/moving-numbers/PROBES.md) for a chosen time. They also push back. A [comparison with linear waves](followups/moving-numbers/MOTION.md) shows why one total from a collision can be misleading.
 
 **How much does the reader need to see?** In the [packed example](followups/moving-numbers/APERTURE.md), three adjacent sites suffice for every input count. Any two fixed sites eventually fail with a linear reader.

@@ -30,6 +30,10 @@ Start with [one collision](followups/moving-numbers/METER.md). [Multiple links](
 
 [Extra masses](followups/moving-numbers/PROBES.md) keep a measurable difference after the trains leave. [Motion and forces](followups/moving-numbers/MOTION.md) identify a weaker test that can pass for purely kinematic reasons.
 
+## What can the next input use?
+
+[Transport](followups/moving-numbers/STRING.md) · [Three-input run](followups/moving-numbers/HANDOFF.md) · [Marker bands](followups/moving-numbers/BANDS.md) · [Smooth mechanics and a bound](followups/moving-numbers/MECHANICS.md)
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

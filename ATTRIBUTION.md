@@ -42,6 +42,8 @@ The [two-site study](followups/moving-numbers/APERTURE.md) includes AI-assisted 
 
 The [reciprocal probe](followups/moving-numbers/PROBES.md) and [motion](followups/moving-numbers/MOTION.md) arguments, code, checks and prose were developed with AI assistance. Their independent implementations are internal checks. They have no external validation.
 
+The [connected calculation](followups/moving-numbers/HANDOFF.md), marker tests and [continuous mechanics comparison](followups/moving-numbers/MECHANICS.md) are AI-assisted internal research, including the proofs and their code checks. Separate solvers reduce implementation risk. They do not supply peer review.
+
 The [arrival](followups/moving-numbers/ARRIVAL.md) and [phase](followups/moving-numbers/PHASE.md) experiments use project-generated inputs, AI-assisted derivations and internal checks. See [timing references](SOURCES.md#timing-references).
 
 The [paired observations](followups/moving-numbers/TWINS.md) and [color study](followups/moving-numbers/CIRCLES.md) use synthetic data and AI-assisted code and analysis. See [the original color rule and background](SOURCES.md#modular-circles). No external images or code are bundled with these two studies.

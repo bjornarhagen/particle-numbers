@@ -197,6 +197,10 @@ The clipped recurrence in [the train proof](followups/moving-numbers/TRAINS.md) 
 
 [Marsden and West, Discrete mechanics and variational integrators](https://authors.library.caltech.edu/records/1h96d-ymc40) review discrete variational principles and momentum. The [motion balance](followups/moving-numbers/MOTION.md) here is a direct sum for a specified discrete update. The paper does not establish this model as a physical law.
 
+## Wave transport and mechanical time
+
+[Smith](https://arxiv.org/abs/physics/0407032) compares digital waveguides and finite differences on the ideal string. [Hairer, Lubich and Wanner](https://www.math.mcgill.ca/gantumur/docs/down/gniverlet.pdf) cover the Störmer–Verlet method. [UConn numerical analysis notes](https://www.phys.uconn.edu/~rozman/Courses/m3510_19f/downloads/runge-kutta.pdf) give the Runge–Kutta comparison method. The discrete calibration and the launch-specific bounds are internal experiments.
+
 ## Timing references
 
 The [arrival reader](followups/moving-numbers/ARRIVAL.md) uses the signed taps of the [clocked network](followups/moving-numbers/MATH.md). Its graph proof propagates signs along edges. The [phase test](followups/moving-numbers/PHASE.md) subtracts squared distances to obtain linear readings, as in the [circle experiment](#modular-circles). The two ordinary coordinates are the sum and difference channels of the two-point discrete Fourier transform. We designed the reference and test cases within the project. No priority claim.

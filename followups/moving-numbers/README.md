@@ -28,6 +28,8 @@ Three enters as (2, 1). The two being added is (1, 1). The two in the final mult
 
 **Where does the result stay?** [Probes](PROBES.md) keep it in their velocity differences. A [global motion balance](MOTION.md) explains how a linear control can still give a product.
 
+**Can the recorded value interact?** A [moving sum](STRING.md) feeds a [third input](HANDOFF.md). [Markers](BANDS.md) allow two readings. [Time refinement](MECHANICS.md) tests the physical interpretation.
+
 **When should we read?** A [first movement test](ARRIVAL.md) handles delayed launches in the multiplier. In the grid comparison, [four alternating readings](PHASE.md) use a prepared offset to recover the phase.
 
 **Earlier experiments · 1 January 2027.** [Two measurements that cancel a shared input](TWINS.md) give a reader without a fitted table. [A moving point on a grid](CIRCLES.md) separates predicting a sequence from recovering a sum.

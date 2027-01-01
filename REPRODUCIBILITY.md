@@ -163,6 +163,22 @@ python3 -B followups/moving-numbers/areas.py
 
 The checks cover finite recording times, a late failure, exact reversal, both wave laws, and two interpolated potentials.
 
+## A second interaction and a physics control
+
+From the root, use Python 3 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/string_memory.py
+python3 -B followups/moving-numbers/modes.py
+python3 -B followups/moving-numbers/handoff.py
+python3 -B followups/moving-numbers/flat_graph.py
+python3 -B followups/moving-numbers/bands.py
+python3 -B followups/moving-numbers/spacing.py
+python3 -B followups/moving-numbers/mechanics.py
+```
+
+The mechanics run has a [recorded example](followups/moving-numbers/mechanics.txt). Low-order floating-point digits may depend on the platform. The other checks include exact integer evolution and a separate cosine-mode comparison.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).
