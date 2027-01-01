@@ -60,6 +60,8 @@ There's also a difference between walking around the ring and standing still whi
 
 ## Where the project stands
 
+**What if we stop driving the chain?** [Two launched pulses](followups/moving-numbers/COLLISION.md) can give a sum or a product at the very same point and tick. A [second description](followups/moving-numbers/TRAINS.md) predicts the motion from freely moving coordinates.
+
 **Can a passive site multiply?** A [driven network](followups/moving-numbers/PRODUCT.md) shows the product of two bits three ticks after each submission. A [control](followups/moving-numbers/ROUTING.md) shows how readily the wiring can supply a whole answer table.
 
 **Can a moving system add again without stopping?** In a [small driven network](followups/moving-numbers/STREAM.md), one position gives a fresh sum every tick. Other positions distinguish silence from zero. A resting site connected to the outputs feels nothing. In the [earlier multiplier](followups/moving-numbers/REPEAT.md), a second launch can stay hidden for many ticks.

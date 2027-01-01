@@ -20,6 +20,8 @@ Three enters as (2, 1). The two being added is (1, 1). The two in the final mult
 
 **Can an answer travel?** An [extra reader](TAP.md) preserves the old readings. A [bit product](PRODUCT.md) and a [path with driven endpoints](ROUTING.md) show the work needed to transmit a stream.
 
+**What can move freely?** A [pulse collision](COLLISION.md) gives arithmetic on bits. A [change of coordinates](TRAINS.md) predicts an entire train. [Gap measurements](GAPS.md) allow denser collisions.
+
 **When should we read?** A [first movement test](ARRIVAL.md) handles delayed launches in the multiplier. In the grid comparison, [four alternating readings](PHASE.md) use a prepared offset to recover the phase.
 
 **Earlier experiments · 1 January 2027.** [Two measurements that cancel a shared input](TWINS.md) give a reader without a fitted table. [A moving point on a grid](CIRCLES.md) separates predicting a sequence from recovering a sum.

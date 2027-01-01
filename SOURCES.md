@@ -185,6 +185,10 @@ The [repeat experiment](followups/moving-numbers/REPEAT.md) uses the earlier mul
 
 [Smith, 2004](https://arxiv.org/abs/physics/0407032) treats the equivalence of digital waveguide and finite difference descriptions. Our [path](followups/moving-numbers/ROUTING.md) recovers the elementary traveling wave equation on the gaps it visits. The [2026 nanomechanical logic preprint](https://arxiv.org/abs/2605.26319) highlights regeneration of signal levels and controlled coupling as engineering requirements. Our exact integer examples do not demonstrate those physical tolerances.
 
+## Pulses and the ultradiscrete Toda equation
+
+The clipped recurrence in [the train proof](followups/moving-numbers/TRAINS.md) transforms into the equation of [Matsukidaira and colleagues, equation 12](https://hakotama.jp/laboratory/works/public/97msttt.pdf#page=3) and [Nagai, equation 7](https://arxiv.org/pdf/0804.2324#page=2) at parameter one. This is an identification of an equation under specific conditions. It gives no priority claim for our representation or physical evidence for the model.
+
 ## Timing references
 
 The [arrival reader](followups/moving-numbers/ARRIVAL.md) uses the signed taps of the [clocked network](followups/moving-numbers/MATH.md). Its graph proof propagates signs along edges. The [phase test](followups/moving-numbers/PHASE.md) subtracts squared distances to obtain linear readings, as in the [circle experiment](#modular-circles). The two ordinary coordinates are the sum and difference channels of the two-point discrete Fourier transform. We designed the reference and test cases within the project. No priority claim.

@@ -14,6 +14,10 @@ Can a second zero become visible without clearing the first motion? Can the rece
 
 An [extra reader](followups/moving-numbers/TAP.md) keeps the original sum intact. A [bit product](followups/moving-numbers/PRODUCT.md) takes three ticks. A [table control and a path](followups/moving-numbers/ROUTING.md) show the roles of wiring and timing.
 
+## What can a collision compute?
+
+[Bit arithmetic](followups/moving-numbers/COLLISION.md) needs no further pushes. [Pulse trains](followups/moving-numbers/TRAINS.md) admit a change of coordinates, with a sharp limit. [Gap measurements](followups/moving-numbers/GAPS.md) reveal where saturation matters.
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

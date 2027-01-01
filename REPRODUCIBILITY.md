@@ -97,6 +97,21 @@ python3 -B path_product.py
 
 The first compares the effects of adding a reader. The second includes a complete local transition test for the bit gate. The third tests arbitrary routing. The fourth checks a passive interior and two driven ends. These follow-ups use synthetic data and the standard library.
 
+## Free pulse checks
+
+Run these from `followups/moving-numbers` using Python 3 with assertions enabled.
+
+```sh
+python3 -B collision.py
+python3 -B one_site.py
+python3 -B cascade.py
+python3 -B ranks.py
+python3 -B trains.py
+python3 -B gaps.py
+```
+
+The first three compare direct pulses with the logic reading. The next two test the independent-coordinate solution. The last uses increments of distance. These programs use only the standard library.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

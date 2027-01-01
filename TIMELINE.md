@@ -158,6 +158,12 @@ Three pairs representing one passed through a multiplication, an addition and an
 
 **A separate [bit product](followups/moving-numbers/PRODUCT.md) appears on one undriven site.** Its companion carries the part of the first bit that the second blocked. This pair keeps the reactions predictable for each sender. A [table and transport test](followups/moving-numbers/ROUTING.md) separates the cost of specifying answers from the cost of moving them.
 
+## 1 January 2027 · Which pulses have to wait?
+
+**Two [freely moving pulses](followups/moving-numbers/COLLISION.md) can do a bit calculation.** A meeting on a site delays both pulses. A crossing between sites leaves both on schedule. The same reading point gives addition or multiplication when we change the launch.
+
+**There is another way to follow [a whole train](followups/moving-numbers/TRAINS.md).** Shift the starting points, move them freely, sort and undo the shifts by rank. A close pair can break the rule. Measuring [gaps between neighbors](followups/moving-numbers/GAPS.md) instead of displacements makes the description work for denser inputs under specified settings.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
