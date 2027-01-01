@@ -134,6 +134,10 @@ Compare [exact identification](followups/moving-numbers/GAUSSIAN_STOCK.md) with 
 
 A [bounded conditional law](followups/moving-numbers/MOMENT_MATRIX.md) makes many moments agree across opposite slopes. A [Fourier comparison](followups/moving-numbers/GAUSSIAN_CONSTANT.md) proposes the leading constant RM for fixed positive limits and unit Gaussian stock. This concerns a model with an unknown disturbance law and independent samples. [Replay the checks](REPRODUCIBILITY.md#proposed-gaussian-constant).
 
+## How far can a hidden number drift?
+
+Start with the [width test](followups/moving-numbers/WIDTH_TEST.md) and compare [tilted frequencies](followups/moving-numbers/TILTED_PROBES.md), [skipped indices](followups/moving-numbers/ANY_PROBES.md) and a [direct weight](followups/moving-numbers/TILTED_WINDOW.md). The [sampling upper proof](followups/moving-numbers/CLOUD_RATES.md) has [matching positive examples](followups/moving-numbers/MATCHING_PAIRS.md). [Replay the checks](REPRODUCIBILITY.md#compact-stock-width-and-sampling).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental
