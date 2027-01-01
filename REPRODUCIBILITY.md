@@ -594,6 +594,23 @@ python3 -B followups/moving-numbers/sample_fit.py
 
 Look for 240 exact coefficient signs, 3,156 linear systems, 350 bin tests and a cubic signal gap. The last two checks compare an analytic separation bound with a small random sampling illustration. The illustration alone does not establish a rate.
 
+## Smooth clouds and a shared scale
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/smooth_phase.py
+python3 -B followups/moving-numbers/phase_uniform.py
+python3 -B followups/moving-numbers/pair_contact.py
+python3 -B followups/moving-numbers/phase_nesting.py
+python3 -B followups/moving-numbers/fixed_width.py
+python3 -B followups/moving-numbers/width_samples.py
+python3 -B followups/moving-numbers/scale_pair.py
+python3 -B followups/moving-numbers/scale_coefficients.py
+```
+
+The smooth-stock test checks 20 correlated cases. Look for 75 verified comparisons, a wrong nested reading and a unit value whose two components fall to 2 to the power −64 after six squares.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

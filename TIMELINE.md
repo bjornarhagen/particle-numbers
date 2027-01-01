@@ -290,6 +290,10 @@ A [nearest-neighbor line](followups/moving-numbers/LOCAL_SIGNAL.md) gives a shar
 
 For [grid stocks](followups/moving-numbers/GRID_RANGE.md) the direct range depends on distinct roots. [Repeating a cancellation](followups/moving-numbers/BINOMIAL_RANGE.md) can increase the gap between a single average and the full cloud. A [finite array of measurements](followups/moving-numbers/BIN_READER.md) recovers the second input below half the stock width. For two fair steps, [noise](followups/moving-numbers/BIN_NOISE.md) changes the [sample rate](followups/moving-numbers/CLOUD_SAMPLES.md) before information disappears.
 
+## 1 January 2027 · Can a smooth cloud pass a hidden number to another gate?
+
+A [single calibrated cancellation](followups/moving-numbers/SMOOTH_PHASE.md) works on a continuous stock with arbitrary correlated offsets inside a known shift margin. [Two contacts](followups/moving-numbers/PAIR_CONTACT.md) can use it directly for comparison. [Equal width tests](followups/moving-numbers/FIXED_WIDTH.md) expose the noise cost. [Homogeneous arithmetic](followups/moving-numbers/SCALE_PAIR.md) then reveals a scale that can collapse despite perfect answers.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
