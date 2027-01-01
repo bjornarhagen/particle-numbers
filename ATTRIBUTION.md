@@ -44,6 +44,8 @@ The [reciprocal probe](followups/moving-numbers/PROBES.md) and [motion](followup
 
 The [connected calculation](followups/moving-numbers/HANDOFF.md), marker tests and [continuous mechanics comparison](followups/moving-numbers/MECHANICS.md) are AI-assisted internal research, including the proofs and their code checks. Separate solvers reduce implementation risk. They do not supply peer review.
 
+The [record interaction](followups/moving-numbers/RECORDS.md), repetition and force classification are AI-assisted construction and internal checks. Their finite calculations and arguments address a specified discrete apparatus. No experimental physics or priority claim follows.
+
 The [arrival](followups/moving-numbers/ARRIVAL.md) and [phase](followups/moving-numbers/PHASE.md) experiments use project-generated inputs, AI-assisted derivations and internal checks. See [timing references](SOURCES.md#timing-references).
 
 The [paired observations](followups/moving-numbers/TWINS.md) and [color study](followups/moving-numbers/CIRCLES.md) use synthetic data and AI-assisted code and analysis. See [the original color rule and background](SOURCES.md#modular-circles). No external images or code are bundled with these two studies.

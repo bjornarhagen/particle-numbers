@@ -34,6 +34,10 @@ Start with [one collision](followups/moving-numbers/METER.md). [Multiple links](
 
 [Transport](followups/moving-numbers/STRING.md) · [Three-input run](followups/moving-numbers/HANDOFF.md) · [Marker bands](followups/moving-numbers/BANDS.md) · [Smooth mechanics and a bound](followups/moving-numbers/MECHANICS.md)
 
+## A common format for passing answers
+
+[Two earlier results](followups/moving-numbers/RECORDS.md) · [Several interactions](followups/moving-numbers/REUSE.md) · [Which spring choices matter?](followups/moving-numbers/FORCE.md)
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

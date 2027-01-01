@@ -60,6 +60,8 @@ There's also a difference between walking around the ring and standing still whi
 
 ## Where the project stands
 
+**Can two answers interact in the same format?** [Two position records](followups/moving-numbers/RECORDS.md) can meet through fixed oriented links. [Repeated use](followups/moving-numbers/REUSE.md) preserves two readings of the result with a steep precision cost. [The force check](followups/moving-numbers/FORCE.md) separates required and arbitrary parameters.
+
 **Can the record move into another calculation?** A [fixed network](followups/moving-numbers/HANDOFF.md) carries a product to a third input. [Two views of zero](followups/moving-numbers/BANDS.md) survive this test. The same force samples can give very different behavior [in continuous time](followups/moving-numbers/MECHANICS.md).
 
 **Can an answer be stored inside the model?** Extra masses [keep the product in their velocities](followups/moving-numbers/PROBES.md) for a chosen time. They also push back. A [comparison with linear waves](followups/moving-numbers/MOTION.md) shows why one total from a collision can be misleading.

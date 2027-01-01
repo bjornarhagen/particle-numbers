@@ -179,6 +179,21 @@ python3 -B followups/moving-numbers/mechanics.py
 
 The mechanics run has a [recorded example](followups/moving-numbers/mechanics.txt). Low-order floating-point digits may depend on the platform. The other checks include exact integer evolution and a separate cosine-mode comparison.
 
+## Repeated use of position records
+
+From the root with Python 3 and assertions enabled, run
+
+```sh
+python3 -B followups/moving-numbers/records.py
+python3 -B followups/moving-numbers/contrast.py
+python3 -B followups/moving-numbers/reuse.py
+python3 -B followups/moving-numbers/tails.py
+python3 -B followups/moving-numbers/force_choice.py
+python3 -B followups/moving-numbers/force_rank.py
+```
+
+These scripts check coefficient transfer, alternate spellings, integer scale bounds in the tested cases, superposition of earlier impulses and freedom in the spring law.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

@@ -184,6 +184,10 @@ A passive [record of the encounter](followups/moving-numbers/PROBES.md) works on
 
 [Linear paths](followups/moving-numbers/STRING.md) carry a record into a [second operation](followups/moving-numbers/HANDOFF.md) without an external restart. A [time refinement test](followups/moving-numbers/MECHANICS.md) shows why the tick size matters. The same experiment can give 15 for a product at one step and about 3.90 on refinement.
 
+## 1 January 2027 · Using one record format
+
+[Two independent results](followups/moving-numbers/RECORDS.md) can serve as operands. A [six-factor run](followups/moving-numbers/REUSE.md) checks two evaluations after repeated use. The network is designed for a bounded computation. The coefficient positions used in the demonstration have a 225-bit grid denominator.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
