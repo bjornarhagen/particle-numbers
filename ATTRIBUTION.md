@@ -32,6 +32,8 @@ Python, NumPy, C/C++ compilers, Lean and optionally Matplotlib are external tool
 
 The [second launch](followups/moving-numbers/REPEAT.md) and [driven adder](followups/moving-numbers/STREAM.md) use generated inputs and AI-assisted design, proofs and internal checks. See [input shaping references](SOURCES.md#driving-a-stream).
 
+The [listener](followups/moving-numbers/TAP.md), [bit product](followups/moving-numbers/PRODUCT.md) and [transport controls](followups/moving-numbers/ROUTING.md) use generated inputs and AI-assisted constructions, checks and mathematical arguments. See [gates and transmission](SOURCES.md#gates-and-transmission).
+
 The [arrival](followups/moving-numbers/ARRIVAL.md) and [phase](followups/moving-numbers/PHASE.md) experiments use project-generated inputs, AI-assisted derivations and internal checks. See [timing references](SOURCES.md#timing-references).
 
 The [paired observations](followups/moving-numbers/TWINS.md) and [color study](followups/moving-numbers/CIRCLES.md) use synthetic data and AI-assisted code and analysis. See [the original color rule and background](SOURCES.md#modular-circles). No external images or code are bundled with these two studies.

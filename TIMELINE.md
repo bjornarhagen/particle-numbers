@@ -152,6 +152,12 @@ Three pairs representing one passed through a multiplication, an addition and an
 
 **A different [15-site adder](followups/moving-numbers/STREAM.md) gives a sum every tick.** Each sender shapes its own signal over five ticks. The passive positions stay so close to zero that even connecting them all to another resting site has no effect. Offsetting a probe lets it notice an arrival but changes later answers. A rounded linear force reproduces the adder's behavior.
 
+## 1 January 2027 · Where did the product come from?
+
+**One [new listener](followups/moving-numbers/TAP.md) learns which input came first by connecting to the senders.** The original eleven passive readings survive. The senders take the reaction.
+
+**A separate [bit product](followups/moving-numbers/PRODUCT.md) appears on one undriven site.** Its companion carries the part of the first bit that the second blocked. This pair keeps the reactions predictable for each sender. A [table and transport test](followups/moving-numbers/ROUTING.md) separates the cost of specifying answers from the cost of moving them.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

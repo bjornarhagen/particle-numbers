@@ -60,6 +60,8 @@ There's also a difference between walking around the ring and standing still whi
 
 ## Where the project stands
 
+**Can a passive site multiply?** A [driven network](followups/moving-numbers/PRODUCT.md) shows the product of two bits three ticks after each submission. A [control](followups/moving-numbers/ROUTING.md) shows how readily the wiring can supply a whole answer table.
+
 **Can a moving system add again without stopping?** In a [small driven network](followups/moving-numbers/STREAM.md), one position gives a fresh sum every tick. Other positions distinguish silence from zero. A resting site connected to the outputs feels nothing. In the [earlier multiplier](followups/moving-numbers/REPEAT.md), a second launch can stay hidden for many ticks.
 
 **How does an observer know when to read?** Four [initially resting sites](followups/moving-numbers/ARRIVAL.md) distinguish a genuine zero from silence on the original input range. On a grid, a [shifted copy](followups/moving-numbers/PHASE.md) lets four color readings recover the launch phase. Both experiments use a prepared reference.

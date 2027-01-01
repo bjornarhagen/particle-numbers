@@ -84,6 +84,19 @@ The [three additional Lean files](followups/six-views/MATH.md#replay-the-proof) 
 
 From `followups/moving-numbers`, run `python3 -B stream.py` and `python3 -B probe.py`. Check the 4,096 blocks, 20,000 seeded frames and the deliberate probe failure at tick nine. With NumPy 2.3.5, run `python3 -B repeat.py` for the longer sweep of 187,500 cases and the seven-position check. See [the continuous adder](followups/moving-numbers/STREAM.md) and [the second launch](followups/moving-numbers/REPEAT.md). Use Python 3.12 with assertions enabled.
 
+## Driven gates and transmission
+
+From `followups/moving-numbers`, use Python 3 with assertions enabled.
+
+```sh
+python3 -B tap.py
+python3 -B bit_product.py
+python3 -B table.py
+python3 -B path_product.py
+```
+
+The first compares the effects of adding a reader. The second includes a complete local transition test for the bit gate. The third tests arbitrary routing. The fourth checks a passive interior and two driven ends. These follow-ups use synthetic data and the standard library.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

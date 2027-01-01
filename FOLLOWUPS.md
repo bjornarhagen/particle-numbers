@@ -10,6 +10,10 @@ These follow-ups sit outside the numbered experiments. Particle Numbers used sub
 
 Can a second zero become visible without clearing the first motion? Can the receiver use a result to drive another site? Try `python3 -B stream.py` and `python3 -B probe.py` in the moving-numbers folder, then the longer `python3 -B repeat.py` test.
 
+## Can a moving product do more work?
+
+An [extra reader](followups/moving-numbers/TAP.md) keeps the original sum intact. A [bit product](followups/moving-numbers/PRODUCT.md) takes three ticks. A [table control and a path](followups/moving-numbers/ROUTING.md) show the roles of wiring and timing.
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental
