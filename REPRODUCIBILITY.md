@@ -628,6 +628,23 @@ python3 -B followups/moving-numbers/gain_bins.py
 
 Check exact interval moments, smooth convolution, reference variances, independent sampling and a centered change of density. The optimality statements apply to the stated observer classes.
 
+## Correcting a shared scale
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/scale_gold.py
+python3 -B followups/moving-numbers/scale_alternatives.py
+python3 -B followups/moving-numbers/best_correction.py
+python3 -B followups/moving-numbers/correction_bounds.py
+python3 -B followups/moving-numbers/noisy_scale.py
+python3 -B followups/moving-numbers/scale_faults.py
+python3 -B followups/moving-numbers/reversible_scale.py
+python3 -B followups/moving-numbers/scale_symmetry.py
+```
+
+Check the exact recurrences, polynomial certificates, error margins and full canonical Jacobian. A stable scale does not guarantee a stable value.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

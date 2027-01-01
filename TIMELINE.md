@@ -298,6 +298,10 @@ A [single calibrated cancellation](followups/moving-numbers/SMOOTH_PHASE.md) wor
 
 A [shared interval](followups/moving-numbers/UNIFORM_WINDOW.md) gives an exact single reading for every shift smaller than the half-width. A [smooth version](followups/moving-numbers/FLAT_STOCK.md) also works. Halving the available interval multiplies the best reference [sampling variance](followups/moving-numbers/WINDOW_NOISE.md) by eight. A centered [preparation error](followups/moving-numbers/GAIN_ERRORS.md) can survive averaging.
 
+## 1 January 2027 · Why does a golden ratio appear?
+
+A [two-input update](followups/moving-numbers/SCALE_GOLD.md) has a sharp golden threshold. A [different update](followups/moving-numbers/BEST_CORRECTION.md) lowers it. [Finite errors](followups/moving-numbers/NOISY_SCALE.md) distinguish the scale from the value. Requiring [reversible reset](followups/moving-numbers/REVERSIBLE_SCALE.md) restores a strict threshold for quadratics.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

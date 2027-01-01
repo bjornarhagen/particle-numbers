@@ -122,6 +122,10 @@ Check a [smooth cloud](followups/moving-numbers/SMOOTH_PHASE.md) and the [equal 
 
 For [uniform](followups/moving-numbers/UNIFORM_WINDOW.md) and [smooth](followups/moving-numbers/FLAT_STOCK.md) stocks with an interior of constant density, a fixed response can isolate the hidden number without division. Compare [sampling error](followups/moving-numbers/WINDOW_NOISE.md) with a [systematic error](followups/moving-numbers/GAIN_ERRORS.md) at the same hidden zero. [Replay the checks](REPRODUCIBILITY.md#one-local-reading).
 
+## Why does a golden ratio appear?
+
+One [extra multiplication layer](followups/moving-numbers/SCALE_GOLD.md) can preserve a common scale indefinitely. Compare the [best polynomial](followups/moving-numbers/BEST_CORRECTION.md) with a [noisy implementation](followups/moving-numbers/NOISY_SCALE.md) and a [canonical correction](followups/moving-numbers/REVERSIBLE_SCALE.md) that retains scale history. [Replay the checks](REPRODUCIBILITY.md#correcting-a-shared-scale).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental
