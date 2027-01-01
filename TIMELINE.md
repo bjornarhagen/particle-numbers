@@ -306,6 +306,10 @@ A [two-input update](followups/moving-numbers/SCALE_GOLD.md) has a sharp golden 
 
 A [Gaussian cloud](followups/moving-numbers/GAUSSIAN_STOCK.md) retains the hidden multiplier in its full distribution. The [hard pair](followups/moving-numbers/GAUSSIAN_COST.md) and [convex score](followups/moving-numbers/TAIL_READING.md) put its worst estimation error at logarithmic order under bounded disturbance. A [small Gaussian blur](followups/moving-numbers/BLUR_STOCK.md) can also eliminate a direct reader.
 
+## 1 January 2027 · Can the Gaussian factor of two be closed?
+
+A [finite moment test](followups/moving-numbers/MOMENT_MATRIX.md) gives a [proposed limiting constant](followups/moving-numbers/GAUSSIAN_CONSTANT.md) for the Gaussian experiment. The earlier order estimate stands independently. The proof remains open for outside review.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

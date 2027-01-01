@@ -130,6 +130,10 @@ One [extra multiplication layer](followups/moving-numbers/SCALE_GOLD.md) can pre
 
 Compare [exact identification](followups/moving-numbers/GAUSSIAN_STOCK.md) with a [million-sample limitation](followups/moving-numbers/GAUSSIAN_COST.md) and a [finite estimator](followups/moving-numbers/TAIL_READING.md). A [blurred interval](followups/moving-numbers/BLUR_STOCK.md) keeps paired readings even as a direct one becomes impossible. [Replay the checks](REPRODUCIBILITY.md#gaussian-input-and-bounded-drift).
 
+## Can the Gaussian factor of two be closed?
+
+A [bounded conditional law](followups/moving-numbers/MOMENT_MATRIX.md) makes many moments agree across opposite slopes. A [Fourier comparison](followups/moving-numbers/GAUSSIAN_CONSTANT.md) proposes the leading constant RM for fixed positive limits and unit Gaussian stock. This concerns a model with an unknown disturbance law and independent samples. [Replay the checks](REPRODUCIBILITY.md#proposed-gaussian-constant).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

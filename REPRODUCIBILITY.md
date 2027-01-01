@@ -662,6 +662,19 @@ python3 -B followups/moving-numbers/blur_integrals.py
 
 Check the two-hypothesis overlap, signs and conditional score bounds. The estimator uses rescaled numerical bisection. The worst-case bounds are analytic.
 
+## Proposed Gaussian constant
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/moment_matrix.py
+python3 -B followups/moving-numbers/spectral_check.py
+python3 -B followups/moving-numbers/gaussian_constant.py
+python3 -B followups/moving-numbers/cancel_check.py
+```
+
+Separate finite spectral and characteristic-function checks from the proof of the limit. The program uses small examples well outside the conservative asymptotic guarantee.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).
