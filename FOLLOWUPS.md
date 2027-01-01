@@ -118,6 +118,10 @@ Compare the [unrestricted speed cost](followups/moving-numbers/SPEED_COST.md) wi
 
 Check a [smooth cloud](followups/moving-numbers/SMOOTH_PHASE.md) and the [equal width comparison](followups/moving-numbers/FIXED_WIDTH.md), then try [acting on both readings](followups/moving-numbers/PAIR_CONTACT.md) and [passing them through a program](followups/moving-numbers/SCALE_PAIR.md). [Replay the checks](REPRODUCIBILITY.md#smooth-clouds-and-a-shared-scale).
 
+## How much does one local reading cost?
+
+For [uniform](followups/moving-numbers/UNIFORM_WINDOW.md) and [smooth](followups/moving-numbers/FLAT_STOCK.md) stocks with an interior of constant density, a fixed response can isolate the hidden number without division. Compare [sampling error](followups/moving-numbers/WINDOW_NOISE.md) with a [systematic error](followups/moving-numbers/GAIN_ERRORS.md) at the same hidden zero. [Replay the checks](REPRODUCIBILITY.md#one-local-reading).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

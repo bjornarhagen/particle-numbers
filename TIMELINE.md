@@ -294,6 +294,10 @@ For [grid stocks](followups/moving-numbers/GRID_RANGE.md) the direct range depen
 
 A [single calibrated cancellation](followups/moving-numbers/SMOOTH_PHASE.md) works on a continuous stock with arbitrary correlated offsets inside a known shift margin. [Two contacts](followups/moving-numbers/PAIR_CONTACT.md) can use it directly for comparison. [Equal width tests](followups/moving-numbers/FIXED_WIDTH.md) expose the noise cost. [Homogeneous arithmetic](followups/moving-numbers/SCALE_PAIR.md) then reveals a scale that can collapse despite perfect answers.
 
+## 1 January 2027 · How much does one local reading cost?
+
+A [shared interval](followups/moving-numbers/UNIFORM_WINDOW.md) gives an exact single reading for every shift smaller than the half-width. A [smooth version](followups/moving-numbers/FLAT_STOCK.md) also works. Halving the available interval multiplies the best reference [sampling variance](followups/moving-numbers/WINDOW_NOISE.md) by eight. A centered [preparation error](followups/moving-numbers/GAIN_ERRORS.md) can survive averaging.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

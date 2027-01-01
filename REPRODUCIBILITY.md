@@ -611,6 +611,23 @@ python3 -B followups/moving-numbers/scale_coefficients.py
 
 The smooth-stock test checks 20 correlated cases. Look for 75 verified comparisons, a wrong nested reading and a unit value whose two components fall to 2 to the power −64 after six squares.
 
+## One local reading
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/uniform_window.py
+python3 -B followups/moving-numbers/window_check.py
+python3 -B followups/moving-numbers/flat_stock.py
+python3 -B followups/moving-numbers/flat_grid.py
+python3 -B followups/moving-numbers/window_noise.py
+python3 -B followups/moving-numbers/window_samples.py
+python3 -B followups/moving-numbers/gain_errors.py
+python3 -B followups/moving-numbers/gain_bins.py
+```
+
+Check exact interval moments, smooth convolution, reference variances, independent sampling and a centered change of density. The optimality statements apply to the stated observer classes.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).
