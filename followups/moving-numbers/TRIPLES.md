@@ -10,6 +10,8 @@ For example (2,−1,0) and (3,4,0) give (6,5,−4). The outside entries are two 
 
 This is ordinary multiplication modulo t³. Attach the labels to 1,t,t² and discard all higher powers. This is how [truncated Taylor arithmetic](https://docs.jax.dev/en/latest/jax.experimental.jet.html) works with power coefficients. We built this choice of coordinates into the senders and receivers after finding [three separation moments](MOMENTS.md) in the wave solution. We supply a nonlinear interaction. The system has no demonstrated advantage over ordinary multiplication. The three readings have very different sensitivity to noise.
 
+A [change of carrier](FOUR.md) reduces the number of points to four. For reuse, distinguish the [arithmetic of the labels](FORGET.md) from the [shape of the output](COPY.md).
+
 ## Encoding without a joint input
 
 Use capacity N≥1 for each signed integer. On the first multiplier slot z∈[0,1] set u=1/2−z. On the second y∈[2,3] set u=y−5/2. Both senders use their own local coordinate pointing away from the common midpoint. For word (a,b,c) send

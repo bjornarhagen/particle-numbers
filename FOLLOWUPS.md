@@ -54,6 +54,10 @@ Start with [two zeros in a spring model](followups/moving-numbers/BALANCED.md). 
 
 [First moments](followups/moving-numbers/MOMENTS.md) lead to a [three-coefficient operation](followups/moving-numbers/TRIPLES.md). The [full simulation](followups/moving-numbers/INTEGRAL.md) and the [error guarantee](followups/moving-numbers/SIXTH.md) use different checks. See the [commands](REPRODUCIBILITY.md#reading-three-coefficients).
 
+## How many places must we watch?
+
+[Four pulses](followups/moving-numbers/FOUR.md) attain a [point sensor bound](followups/moving-numbers/SENSOR_RANK.md) for one calibration. Compare [placement errors](followups/moving-numbers/POSITION.md), [window errors](followups/moving-numbers/APERTURE_BIAS.md) and [safe deletion](followups/moving-numbers/FORGET.md). See [replay commands](REPRODUCIBILITY.md#fewer-sensors-and-uncertain-positions).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

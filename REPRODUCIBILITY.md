@@ -279,6 +279,31 @@ python3 -B followups/moving-numbers/sixth_check.py
 
 The [derivation](followups/moving-numbers/MOMENTS.md) and [receiver](followups/moving-numbers/TRIPLES.md) include rational checks. The [tail estimate](followups/moving-numbers/MARGIN.md) uses integer bounds. The [sharper estimate](followups/moving-numbers/SIXTH.md) keeps the sixth power exactly. In the [floating-point sweep](followups/moving-numbers/INTEGRAL.md), large inverse couplings deliberately stress precision. Their values can vary with platform.
 
+## Fewer sensors and uncertain positions
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/position_error.py
+python3 -B followups/moving-numbers/position_check.py
+python3 -B followups/moving-numbers/handoff_shape.py
+python3 -B followups/moving-numbers/copy_check.py
+python3 -B followups/moving-numbers/sensor_rank.py
+python3 -B followups/moving-numbers/rank_check.py
+python3 -B followups/moving-numbers/forget_triples.py
+python3 -B followups/moving-numbers/observer_triples.py
+python3 -B followups/moving-numbers/plateau.py
+python3 -B followups/moving-numbers/plateau_check.py
+python3 -B followups/moving-numbers/flat_error.py
+python3 -B followups/moving-numbers/plateau_tail.py
+python3 -B followups/moving-numbers/aperture_bias.py
+python3 -B followups/moving-numbers/panel_grid.py
+python3 -B followups/moving-numbers/four.py
+python3 -B followups/moving-numbers/four_check.py
+```
+
+The position and width checks include intentional wrong readings. The exact arithmetic covers prescribed spatial averages. The full evolution check is numerical.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

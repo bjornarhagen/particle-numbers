@@ -212,6 +212,14 @@ A question about constants returned. [Adding one](followups/moving-numbers/SHEAR
 
 **The shape suggested a [three-coefficient experiment](followups/moving-numbers/TRIPLES.md).** Both senders represent three integers independently. We recover the low three coefficients of their polynomial product by weighting five samples and rounding. We [proved a sufficient error margin](followups/moving-numbers/SIXTH.md) under the specified preparation. Making the interaction extremely weak [broke the floating-point reading](followups/moving-numbers/INTEGRAL.md). The next question is how much work it takes to use these answers again.
 
+## 1 January 2027 · How small can the receiver be?
+
+[One misplaced sensor](followups/moving-numbers/POSITION.md) gave a wrong coefficient even without velocity noise. Making the carrier level near the sensors [protects one part of the answer](followups/moving-numbers/PLATEAU.md). Widening every sensor [introduced a different error](followups/moving-numbers/APERTURE_BIAS.md).
+
+**Four equal pulses with uneven spacing let us use four sensors.** The [successive gaps](followups/moving-numbers/FOUR.md) have ratios 1, 1/2 and 1/3. They make the second integral of the carrier advance equally from center to center. A [rank calculation](followups/moving-numbers/SENSOR_RANK.md) explains why three points fail under this calibration rule.
+
+There is only one [ordinary real reading](followups/moving-numbers/FORGET.md) on these three labels. A later observer may need all three. Simply [copying the measured wave](followups/moving-numbers/COPY.md) fails to prepare another such input.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

@@ -23,13 +23,13 @@ def caps(n):
     return np.array([envelope(j) for j in range(n)],dtype=object).T
 
 
-def certify(n=12,k=2,r=16):
+def certify(n=12,k=2,r=16,*,unit_carrier=False):
     # Store |a_0|,...,|a_{k-1}|, sum_{j>=k} |a_j|/r^{j-k}.
     shape = (k+1,n,4*n)
     zero = np.zeros(shape,dtype=object)
     free = [zero.copy() for _ in range(5)]
     carrier,amp,slope = caps(n)
-    free[0][0] = carrier[:,None]
+    free[0][0] = SCALE if unit_carrier else carrier[:,None]
     for start,i in ((0,1),(2*n,3)):
         free[i][0,:,start:start+n] = amp
         free[i+1][0,:,start:start+n] = slope
