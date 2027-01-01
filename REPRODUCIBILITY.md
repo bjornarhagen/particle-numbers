@@ -881,6 +881,23 @@ python3 -B followups/moving-numbers/signed_controls.py
 
 Expect minimum letter weight six, 310,970,271 final particles for twelve single-species letters and a change that passes all three arithmetic readings but fails thirteen grouping tests. The computations support model-specific results.
 
+## Prepared letters and delivery
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/composite_inputs.py
+python3 -B followups/moving-numbers/packet_letters.py
+python3 -B followups/moving-numbers/order_test.py
+python3 -B followups/moving-numbers/primitive_words.py
+python3 -B followups/moving-numbers/one_shot_motion.py
+python3 -B followups/moving-numbers/pulse_words.py
+python3 -B followups/moving-numbers/budgeted_words.py
+python3 -B followups/moving-numbers/budget_controls.py
+```
+
+The twelve-letter prepared packet contains 11,184,811 particles. Directly reversing the two operands tests all 15,876 ordered pairs per writer through length six. At sixteen sites the moving pulse example records 480 empty runs among the 512 trials.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

@@ -350,6 +350,10 @@ An [associative product](followups/moving-numbers/WHOLE_WORD.md) retains an enti
 
 With four species and single-particle letters, [six is the least possible weight](followups/moving-numbers/WEIGHT_COST.md) under the stated assumptions. An [exact count](followups/moving-numbers/EXACT_COST.md) prices the population for each word length from three. [An extra pairing reaction](followups/moving-numbers/MATCHED_PAIRS.md) tests equality. [Signed pairs](followups/moving-numbers/SUBTRACTION_VIEW.md) carry rational operations. Both additions cost resources.
 
+## 1 January 2027 · How much did the preparation contribute?
+
+[Adding two identity particles](followups/moving-numbers/COMPOSITE_INPUTS.md) turns a one-bit memory into a complete history under the same binary rule. [Reversing the order](followups/moving-numbers/ORDER_TEST.md) tests a familiar relation between words. The [cost comparison](followups/moving-numbers/BUDGETED_WORDS.md) prices both preparations. [A single run](followups/moving-numbers/ONE_SHOT_MOTION.md) of the moving model can miss the whole payload even when the average is correct.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

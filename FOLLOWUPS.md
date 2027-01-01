@@ -174,6 +174,10 @@ Compare [the ordinary values and the order record](followups/moving-numbers/WHOL
 
 Check [the minimum population](followups/moving-numbers/EXACT_COST.md), [random sampling](followups/moving-numbers/READOUT_COST.md) and [what preprocessing can do](followups/moving-numbers/OBSERVER_LIMIT.md). Compare [writing by grouping](followups/moving-numbers/INTEGER_TREES.md) and try [a change invisible in every ordinary value](followups/moving-numbers/RESEARCH_CHECKS.md). [Replay the checks](REPRODUCIBILITY.md#population-minima-and-observation).
 
+## How much did the preparation contribute?
+
+Change the [input letters](followups/moving-numbers/COMPOSITE_INPUTS.md), test [commuting histories](followups/moving-numbers/ORDER_TEST.md) and compare [population limits](followups/moving-numbers/BUDGETED_WORDS.md). Then try the [missed delivery control](followups/moving-numbers/ONE_SHOT_MOTION.md). [Replay the checks](REPRODUCIBILITY.md#prepared-letters-and-delivery).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental
