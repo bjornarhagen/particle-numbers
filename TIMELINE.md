@@ -302,6 +302,10 @@ A [shared interval](followups/moving-numbers/UNIFORM_WINDOW.md) gives an exact s
 
 A [two-input update](followups/moving-numbers/SCALE_GOLD.md) has a sharp golden threshold. A [different update](followups/moving-numbers/BEST_CORRECTION.md) lowers it. [Finite errors](followups/moving-numbers/NOISY_SCALE.md) distinguish the scale from the value. Requiring [reversible reset](followups/moving-numbers/REVERSIBLE_SCALE.md) restores a strict threshold for quadratics.
 
+## 1 January 2027 · How slowly can more data help?
+
+A [Gaussian cloud](followups/moving-numbers/GAUSSIAN_STOCK.md) retains the hidden multiplier in its full distribution. The [hard pair](followups/moving-numbers/GAUSSIAN_COST.md) and [convex score](followups/moving-numbers/TAIL_READING.md) put its worst estimation error at logarithmic order under bounded disturbance. A [small Gaussian blur](followups/moving-numbers/BLUR_STOCK.md) can also eliminate a direct reader.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

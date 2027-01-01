@@ -645,6 +645,23 @@ python3 -B followups/moving-numbers/scale_symmetry.py
 
 Check the exact recurrences, polynomial certificates, error margins and full canonical Jacobian. A stable scale does not guarantee a stable value.
 
+## Gaussian input and bounded drift
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/gaussian_stock.py
+python3 -B followups/moving-numbers/gaussian_integrals.py
+python3 -B followups/moving-numbers/gaussian_cost.py
+python3 -B followups/moving-numbers/gaussian_overlap.py
+python3 -B followups/moving-numbers/tail_reading.py
+python3 -B followups/moving-numbers/gaussian_score.py
+python3 -B followups/moving-numbers/blur_stock.py
+python3 -B followups/moving-numbers/blur_integrals.py
+```
+
+Check the two-hypothesis overlap, signs and conditional score bounds. The estimator uses rescaled numerical bisection. The worst-case bounds are analytic.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).
