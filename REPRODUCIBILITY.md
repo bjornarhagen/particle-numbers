@@ -911,6 +911,27 @@ python3 -B followups/moving-numbers/letter_gaps.py
 
 Expect 92 length-six successes in the 224 eligible pairs. For zero and one added identities there are two length-ten packets. For each of two through five added identities, all 1,024 packets are distinct.
 
+## Unordered packet completion
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/completion_order.py
+python3 -B followups/moving-numbers/prefix_sequences.py
+python3 -B followups/moving-numbers/length_overlap.py
+python3 -B followups/moving-numbers/prefix_chains.py
+python3 -B followups/moving-numbers/order_capacity.py
+python3 -B followups/moving-numbers/capacity_brute.py
+python3 -B followups/moving-numbers/prepare_length.py
+python3 -B followups/moving-numbers/relabel_control.py
+python3 -B followups/moving-numbers/product_conflict.py
+python3 -B followups/moving-numbers/monotone_control.py
+python3 -B followups/moving-numbers/receipt_price.py
+python3 -B followups/moving-numbers/tag_lists.py
+```
+
+Check 511 small code families and 480 messages at lengths five through eight. No deletion creates another valid packet in the prepared set. A single B-to-A substitution produces a valid alias in 476 cases.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

@@ -358,6 +358,10 @@ With four species and single-particle letters, [six is the least possible weight
 
 The [two signed readings](followups/moving-numbers/WORD_CRITERION.md) predict whether a full record is possible for any two packet letters with equal arithmetic readings in this four-species setting. [Varying the preparation](followups/moving-numbers/IDENTITY_SWEEP.md) selects the first letter, the last letter or every letter without changing the collision rule.
 
+## 2 January 2027 · Can the packet tell us when it is complete?
+
+An [old criterion for unordered arrival](followups/moving-numbers/COMPLETION_ORDER.md) reveals a failure in the [six-weight writer](followups/moving-numbers/LENGTH_OVERLAP.md). Reassigning only the [hidden count](followups/moving-numbers/ORDER_CAPACITY.md) can protect a bounded range without changing any of the three arithmetic readings. We [price the relabeling](followups/moving-numbers/PREPARE_LENGTH.md) and [compare a separate tag](followups/moving-numbers/RECEIPT_PRICE.md).
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

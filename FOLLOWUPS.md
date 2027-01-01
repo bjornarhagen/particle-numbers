@@ -182,6 +182,10 @@ Change the [input letters](followups/moving-numbers/COMPOSITE_INPUTS.md), test [
 
 Use the [exact criterion](followups/moving-numbers/WORD_CRITERION.md) to predict what happens before [adding identities](followups/moving-numbers/IDENTITY_SWEEP.md). Full retention need not give a larger gap between nearby records. [Replay the checks](REPRODUCIBILITY.md#criteria-for-complete-words).
 
+## Can the packet tell us when it is complete?
+
+Try a [complete shorter message inside a longer one](followups/moving-numbers/LENGTH_OVERLAP.md). The [delivery code](followups/moving-numbers/ORDER_CAPACITY.md) fixes this ambiguity on a bounded interval. An [uncorrected multiplication](followups/moving-numbers/PRODUCT_CONFLICT.md) can undo that guarantee. [Replay the checks](REPRODUCIBILITY.md#unordered-packet-completion).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental
