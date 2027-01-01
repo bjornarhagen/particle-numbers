@@ -213,6 +213,10 @@ The clipped recurrence in [the train proof](followups/moving-numbers/TRAINS.md) 
 
 [Rajeev and Ranken](https://arxiv.org/pdf/1603.08256#page=2) and [Curtright and Zachos](https://arxiv.org/abs/hep-th/9401006) give the field theory behind the [current test](followups/moving-numbers/CURRENTS.md). On unit steps the [discrete rule](followups/moving-numbers/SPINS.md) is [Krajnik and Prosen's two-spin propagator](https://arxiv.org/pdf/1909.03799#page=3) after a sign, parameter and ordering change. [Hambly and Lyons](https://annals.math.princeton.edu/2010/171-1/p02) give a broader account of path signatures. Our finite observation does not classify all paths.
 
+## Three coefficients
+
+Truncated polynomial multiplication is a standard tool in differentiation. Compare the [JAX Taylor-mode description](https://docs.jax.dev/en/latest/jax.experimental.jet.html) and its coefficient convention. The [reciprocal wave calculation](followups/moving-numbers/MOMENTS.md) uses power coefficients and a specifically designed reading. Its tests use Python and NumPy. They do not depend on JAX.
+
 ## Timing references
 
 The [arrival reader](followups/moving-numbers/ARRIVAL.md) uses the signed taps of the [clocked network](followups/moving-numbers/MATH.md). Its graph proof propagates signs along edges. The [phase test](followups/moving-numbers/PHASE.md) subtracts squared distances to obtain linear readings, as in the [circle experiment](#modular-circles). The two ordinary coordinates are the sum and difference channels of the two-point discrete Fourier transform. We designed the reference and test cases within the project. No priority claim.

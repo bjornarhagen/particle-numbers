@@ -260,6 +260,25 @@ python3 -B followups/moving-numbers/loop_grid.py
 
 The exact tests include 961 pairs of words and 300 comparisons with the published two-spin map. Grid tests use numerical tolerances.
 
+## Reading three coefficients
+
+Use Python 3.12 and NumPy 2 with assertions enabled. From the root run
+
+```sh
+python3 -B followups/moving-numbers/moments.py
+python3 -B followups/moving-numbers/field_series.py
+python3 -B followups/moving-numbers/triples.py
+python3 -B followups/moving-numbers/triple_check.py
+python3 -B followups/moving-numbers/tail.py
+python3 -B followups/moving-numbers/weight_budget.py
+python3 -B followups/moving-numbers/integral.py
+python3 -B followups/moving-numbers/sweep.py
+python3 -B followups/moving-numbers/sixth.py
+python3 -B followups/moving-numbers/sixth_check.py
+```
+
+The [derivation](followups/moving-numbers/MOMENTS.md) and [receiver](followups/moving-numbers/TRIPLES.md) include rational checks. The [tail estimate](followups/moving-numbers/MARGIN.md) uses integer bounds. The [sharper estimate](followups/moving-numbers/SIXTH.md) keeps the sixth power exactly. In the [floating-point sweep](followups/moving-numbers/INTEGRAL.md), large inverse couplings deliberately stress precision. Their values can vary with platform.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

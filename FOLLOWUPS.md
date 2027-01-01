@@ -50,6 +50,10 @@ Start with [one collision](followups/moving-numbers/METER.md). [Multiple links](
 
 Start with [two zeros in a spring model](followups/moving-numbers/BALANCED.md). Compare a [reciprocal current](followups/moving-numbers/CURRENTS.md) that cancels exactly, a [signed count calculation](followups/moving-numbers/SPINS.md) and [three loops with equal energy](followups/moving-numbers/LOOPS.md). The [replay list](REPRODUCIBILITY.md#balanced-inputs-and-spin-interactions) includes independent checks.
 
+## Can a small correction carry arithmetic?
+
+[First moments](followups/moving-numbers/MOMENTS.md) lead to a [three-coefficient operation](followups/moving-numbers/TRIPLES.md). The [full simulation](followups/moving-numbers/INTEGRAL.md) and the [error guarantee](followups/moving-numbers/SIXTH.md) use different checks. See the [commands](REPRODUCIBILITY.md#reading-three-coefficients).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

@@ -206,6 +206,12 @@ A question about constants returned. [Adding one](followups/moving-numbers/SHEAR
 
 **A [change of equation](followups/moving-numbers/CURRENTS.md) made cancellation exact.** In a known three-component field model, a pulse that travels along one internal axis and returns can leave an arbitrary opposing stream unchanged. The [discrete version](followups/moving-numbers/SPINS.md) matches an established spin interaction on unit inputs. We checked 961 pairs of signed sequences. Returning along a [different path](followups/moving-numbers/LOOPS.md) can turn the next wave.
 
+## 1 January 2027 · Looking inside a small error
+
+**A second product appeared in a correction to the first.** In a model of reciprocal strings, two pulses with zero signed area can leave a [signal proportional to the product of their first moments](followups/moving-numbers/MOMENTS.md) at leading nonzero order. The second interaction uses the moving result directly.
+
+**The shape suggested a [three-coefficient experiment](followups/moving-numbers/TRIPLES.md).** Both senders represent three integers independently. We recover the low three coefficients of their polynomial product by weighting five samples and rounding. We [proved a sufficient error margin](followups/moving-numbers/SIXTH.md) under the specified preparation. Making the interaction extremely weak [broke the floating-point reading](followups/moving-numbers/INTEGRAL.md). The next question is how much work it takes to use these answers again.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
