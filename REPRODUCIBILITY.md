@@ -327,6 +327,25 @@ python3 -B followups/moving-numbers/gap_check.py
 
 The characteristic envelope uses integer upper bounds. The rotation and interpolation tests include floating point checks. The proofs of the error estimates are in the accompanying notes.
 
+## Mixed response and ordinary gain
+
+Run these checks with Python 3.12 and NumPy 2. Keep assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/relative_series.py
+python3 -B followups/moving-numbers/series_check.py
+python3 -B followups/moving-numbers/five_words.py
+python3 -B followups/moving-numbers/five_check.py
+python3 -B followups/moving-numbers/ordinary_gain.py
+python3 -B followups/moving-numbers/edge_bound.py
+python3 -B followups/moving-numbers/full_reading.py
+python3 -B followups/moving-numbers/reflection_check.py
+python3 -B followups/moving-numbers/simple_zero.py
+python3 -B followups/moving-numbers/simple_zero_check.py
+```
+
+The algebra checks include a direct iteration through coupling power fourteen. The infinite-series identities and gain obstruction are proved in the notes. Numerical examples alone would not establish them.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

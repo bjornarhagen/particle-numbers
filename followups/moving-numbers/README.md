@@ -46,6 +46,8 @@ Three enters as (2, 1). The two being added is (1, 1). The two in the final mult
 
 **What information survives?** Compare [a common origin](ORIGIN.md), [a lost shape](DEFORMATION.md) and [the measurement cost](COMPARISON.md). Changing [input spacing](SENDER_GAP.md) and [sensor positions](ALIGNMENT.md) gives different errors. Another model has [a restoring probe](RESTORATION.md) with [nested measurements](NESTED.md).
 
+**Can one point show ordinary multiplication?** The [whole list of moments](RELATIVE_SERIES.md) gives [several scalar readings](FULL_READING.md). Compare [an unstable measurement](ORDINARY_GAIN.md) with [a different carrier](SIMPLE_ZERO.md) and [five finite coefficients](FIVE_WORDS.md).
+
 **When should we read?** A [first movement test](ARRIVAL.md) handles delayed launches in the multiplier. In the grid comparison, [four alternating readings](PHASE.md) use a prepared offset to recover the phase.
 
 **Earlier experiments · 1 January 2027.** [Two measurements that cancel a shared input](TWINS.md) give a reader without a fitted table. [A moving point on a grid](CIRCLES.md) separates predicting a sequence from recovering a sum.

@@ -226,6 +226,12 @@ A [pulse invisible to all three arithmetic readings](followups/moving-numbers/DE
 
 The [cost of reading a hidden product](followups/moving-numbers/COMPARISON.md) is high. In a second model a [probe restores both senders](followups/moving-numbers/RESTORATION.md) after measuring a product. [Nested windows](followups/moving-numbers/NESTED.md) let the same probe serve larger inputs. The price includes turning both input numbers into angles.
 
+## 1 January 2027 · Can the same wave show one answer and keep the others?
+
+The [response linear in each sender](followups/moving-numbers/RELATIVE_SERIES.md) contains the entire distribution of relative positions. A [finite design](followups/moving-numbers/FIVE_WORDS.md) can extract five product coefficients with an impractically strict measurement budget.
+
+**A single point can isolate ordinary multiplication** when the [accumulated carrier crosses zero with nonzero slope](followups/moving-numbers/SIMPLE_ZERO.md). If every zero has zero slope, even the full mixed profile has [no exact reader of uniformly bounded gain](followups/moving-numbers/ORDINARY_GAIN.md) over all smooth signed pulses. Keeping all moments also changes [what selects the ordinary scalar reading](followups/moving-numbers/FULL_READING.md).
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

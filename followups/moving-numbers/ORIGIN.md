@@ -23,3 +23,5 @@ Make a list of divided moments for the first pulse in the reflected coordinate â
 Thus symmetry explains the space of possible relative readings. The factorial convention gives ordinary coefficient convolution. The [integer calibration](TRIPLES.md) also removes the slot distance and the variance of the launch envelope. On the resulting truncated polynomial algebra the [unique ordinary scalar reading](FORGET.md) sees the constant coefficient. That algebra is an extra choice. Symmetry alone does not force a particular basis or an operation for joining two experiments.
 
 A fourth coordinate could fit the same reasoning with d=3. It still requires a detector that isolates a third separation moment. The result for d=2 supplies no evidence for that physical step.
+
+The [mixed-response calculation](RELATIVE_SERIES.md) tests the next coordinates separately. See also the [finite example](FIVE_WORDS.md).

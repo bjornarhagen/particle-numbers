@@ -62,6 +62,10 @@ Start with [two zeros in a spring model](followups/moving-numbers/BALANCED.md). 
 
 Compare [a pulse that the arithmetic forgets](followups/moving-numbers/DEFORMATION.md), [two senders restored after multiplication](followups/moving-numbers/RESTORATION.md) and [the precision cost](followups/moving-numbers/COMPARISON.md). [Replay the tests](REPRODUCIBILITY.md#motion-and-relative-measurements).
 
+## Why does the ordinary answer stand out?
+
+Compare [one measurement for ordinary multiplication](followups/moving-numbers/SIMPLE_ZERO.md) with [the full set of readings](followups/moving-numbers/FULL_READING.md) and [the cost of five coefficients](followups/moving-numbers/FIVE_WORDS.md). [Replay the tests](REPRODUCIBILITY.md#mixed-response-and-ordinary-gain).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental
