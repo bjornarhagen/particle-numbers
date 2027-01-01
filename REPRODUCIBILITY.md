@@ -463,6 +463,17 @@ python3 -B followups/moving-numbers/blank_grid.py
 
 The proofs cover the stated classes of smooth motion. The tests include a nonlinear change of number coordinates, a bounded rotation, hidden recoil, reversible updates, unseen blank shapes and a finite grid certificate.
 
+## Clean copy checks
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/clean_copy.py
+python3 -B followups/moving-numbers/copy_controls.py
+```
+
+These programs test the internal maps and inverse order. They do not simulate physical return tracks.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

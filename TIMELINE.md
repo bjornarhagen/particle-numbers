@@ -260,6 +260,10 @@ Real measurements have width. A [common finite window](followups/moving-numbers/
 
 A [reciprocal internal interaction](followups/moving-numbers/DRIVER_RECOIL.md) preserves the arithmetic even while a zero pushes back. The [fresh receiver](followups/moving-numbers/REUSE_LIMIT.md) does real work. A smooth reversible device cannot overwrite an unrestricted linear register with a product near two simultaneous zeros.
 
+## 1 January 2027 · Can we keep the answer and restore the working clouds?
+
+The [internal contact maps](followups/moving-numbers/CLEAN_COPY.md) can copy a result onto a centered packet, then restore every other packet by reversing the contacts. This uses Bennett's established reversible computation method. A physical return route and sign controller are still missing.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

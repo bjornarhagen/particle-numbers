@@ -86,6 +86,10 @@ Compare [two positive products](followups/moving-numbers/POINT_PAIR.md) and [an 
 
 Compare the [classification of two motions](followups/moving-numbers/MOTION_LAWS.md) with [calibration on unseen shapes](followups/moving-numbers/BLANK_TEST.md). The [internal reaction](followups/moving-numbers/DRIVER_RECOIL.md) leaves later arithmetic intact under the stated wiring. The [register check](followups/moving-numbers/REUSE_LIMIT.md) isolates the role of fresh blanks. [Replay the checks](REPRODUCIBILITY.md#testing-the-motion-laws).
 
+## Can we keep the answer and restore the working clouds?
+
+The [clean copy](followups/moving-numbers/CLEAN_COPY.md) uses an extra initialized receiver and an externally ordered inverse sequence. Test separate errors in copying and restoration. [Replay the checks](REPRODUCIBILITY.md#clean-copy-checks).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental
