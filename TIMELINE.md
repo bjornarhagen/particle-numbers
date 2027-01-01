@@ -244,6 +244,10 @@ A [median of three observations](followups/moving-numbers/MEDIAN.md) handles a c
 
 **What did we supply?** The shear already contains a product. Each result needs a fresh cloud and fixed connections to the right senders. [Eight tracks](followups/moving-numbers/PACKET_CHAIN.md) carry a calculation without stopping to measure the intermediate values. On the [last cloud](followups/moving-numbers/PACKET_VIEWS.md) you can still tell 0 × 7 from 7 × 0. Their effects on the next blank are identical.
 
+## 1 January 2027 · What does the second reading do next?
+
+A [second vertical coordinate](followups/moving-numbers/TWIN_VIEWS.md) can influence later encounters. Depending on the chosen shear, the same operations can have no ordinary real reading, one or two. With the rule that preserves independent changes of scale in the second coordinate, a [zero can carry a slope of ten](followups/moving-numbers/TWIN_SLOPE.md) through a calculation. This implements the familiar dual-number rule for forward automatic differentiation. The rule and the initial change were supplied.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

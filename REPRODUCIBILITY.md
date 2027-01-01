@@ -400,6 +400,19 @@ python3 -B followups/moving-numbers/tile_period.py
 
 These programs check moment identities, crossing order, hidden tilt, propagation through generated programs, finite-resolution failures and exact finite-board permutations. A fixed interval bound applies only to the stated rotation model.
 
+## Two channel checks
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/twin_views.py
+python3 -B followups/moving-numbers/twin_matrix.py
+python3 -B followups/moving-numbers/twin_slope.py
+python3 -B followups/moving-numbers/slope_check.py
+```
+
+These tests compare packet transport with multiplication matrices, polynomial coefficients and nearby evaluations on the same arithmetic program.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

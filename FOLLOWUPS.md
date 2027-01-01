@@ -74,6 +74,10 @@ Start with [how a carrier can change](followups/moving-numbers/CARRIER_ERROR.md)
 
 The [packet model](followups/moving-numbers/PACKET_SHEAR.md) gives a [reusable answer](followups/moving-numbers/PACKET_CHAIN.md) with [more than one property](followups/moving-numbers/PACKET_VIEWS.md). Test the [cost of a program](followups/moving-numbers/PACKET_CAPACITY.md), the [bound on rotations](followups/moving-numbers/GENERATOR.md), the [periodic grid](followups/moving-numbers/GRID_PACKET.md) and a [finite board](followups/moving-numbers/PACKET_TILES.md) that computes with wraparound. [Replay the checks](REPRODUCIBILITY.md#moving-packet-checks).
 
+## What does the second reading do next?
+
+A [second moving coordinate](followups/moving-numbers/TWIN_VIEWS.md) can give a second ordinary view. At the point where two views merge the extra coordinate can instead give [the rate of change](followups/moving-numbers/TWIN_SLOPE.md). [Replay the checks](REPRODUCIBILITY.md#two-channel-checks).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental
