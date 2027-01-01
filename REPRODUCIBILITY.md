@@ -835,6 +835,27 @@ python3 -B followups/moving-numbers/thinning_paths.py
 
 The identical bath experiment leaves ten ambiguous records. The square calculation checks exact agreement of the labeled successes, and the four-species census includes six noncommutative examples among 118 associative tables.
 
+## Complete words and contact motion
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/three_readings.py
+python3 -B followups/moving-numbers/trace_readings.py
+python3 -B followups/moving-numbers/whole_word.py
+python3 -B followups/moving-numbers/literal_words.py
+python3 -B followups/moving-numbers/pair_coverage.py
+python3 -B followups/moving-numbers/pulse_views.py
+python3 -B followups/moving-numbers/reused_phase.py
+python3 -B followups/moving-numbers/phase_packets.py
+python3 -B followups/moving-numbers/contact_cure.py
+python3 -B followups/moving-numbers/pulse_control.py
+python3 -B followups/moving-numbers/ring_cost.py
+python3 -B followups/moving-numbers/three_launches.py
+```
+
+Expect 4,096 distinct length-twelve packets, 174 schedule profiles in the repeated launch experiment and 65,536 offset tuples for the four-gate controller. These are exact finite tests of the respective formulas.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

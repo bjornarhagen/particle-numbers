@@ -166,6 +166,10 @@ A single number can hide many histories. Try [writing a packet with parentheses]
 
 Check [a deceptive pair](followups/moving-numbers/FINDING_WEIGHTS.md), [the square equations](followups/moving-numbers/SQUARE_TEST.md) and [an order-sensitive associative law](followups/moving-numbers/ORDER_OBSTRUCTION.md). Practical controls price [a built-in reference](followups/moving-numbers/SHAPE_CONTROL.md) and [bounded sampling](followups/moving-numbers/CAPPED_GROWTH.md). [Replay the checks](REPRODUCIBILITY.md#calibration-and-retained-order).
 
+## Can the packet remember every letter?
+
+Compare [the ordinary values and the order record](followups/moving-numbers/WHOLE_WORD.md) with a triangular matrix. For motion, try [a failed second multiplication](followups/moving-numbers/REUSED_PHASE.md), [the two-gate repair](followups/moving-numbers/CONTACT_CURE.md) and the [cost in random bits](followups/moving-numbers/RING_COST.md). [Replay the checks](REPRODUCIBILITY.md#complete-words-and-contact-motion).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

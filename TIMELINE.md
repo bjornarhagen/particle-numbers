@@ -342,6 +342,10 @@ With identical inputs, [parentheses](followups/moving-numbers/GROUPING_MEMORY.md
 
 [Two different tables](followups/moving-numbers/FINDING_WEIGHTS.md) defeat an entire family of calibration trials. A [square-only fit](followups/moving-numbers/SQUARE_TEST.md) reproduces the census and leaves mixed products for [fresh tests](followups/moving-numbers/FRESH_TEST.md). A [four-species example](followups/moving-numbers/ORDER_OBSTRUCTION.md) remembers order while restoring associativity.
 
+## 1 January 2027 · Can the packet remember every letter?
+
+An [associative product](followups/moving-numbers/WHOLE_WORD.md) retains an entire binary word even though its [three real arithmetic readings](followups/moving-numbers/THREE_READINGS.md) all forget the order. In a separate [moving model](followups/moving-numbers/PAIR_COVERAGE.md) we checked whether a single correct gate keeps working when reused. [Correlated launches](followups/moving-numbers/REUSED_PHASE.md) can give the wrong answer on every run.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
