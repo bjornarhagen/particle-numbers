@@ -282,6 +282,10 @@ Recovering the two ordered inputs continuously near zero needs [three scalar out
 
 One [three-position stock](followups/moving-numbers/ONE_STOCK.md) tests the [ordinary motion law](followups/moving-numbers/BOUNDED_MOTION.md) with a [finite noise budget](followups/moving-numbers/FINITE_STOCK.md). A hidden speed change leaves every product right but defeats a direct reading. In a larger family of disturbances, [two averages work beyond the reach of one](followups/moving-numbers/CENTERED_RANGE.md) until even the entire final cloud can coincide for two different inputs.
 
+## 1 January 2027 · What has to travel between two operations?
+
+A [nearest-neighbor line](followups/moving-numbers/LOCAL_SIGNAL.md) gives a sharp timing baseline. A [finite vibrating string](followups/moving-numbers/STRING_RETURN.md) can mediate reciprocal contacts and [carry two readings](followups/moving-numbers/LOCAL_READING.md) in separate uses. In a different model, [straight moving links](followups/moving-numbers/LINKED_STREAM.md) carry a [difference of oscillator energies](followups/moving-numbers/ENERGY_SIGNAL.md). A [writer test](followups/moving-numbers/PHASE_WRITER.md) separates phase-independent transmission from preparation. These are ideal classical models.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

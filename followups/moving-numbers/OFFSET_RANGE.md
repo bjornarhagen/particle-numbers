@@ -6,7 +6,7 @@ Experimental · [Near-zero reader](SPEED_READER.md) · [Construction](offset_ran
 
 ## What can move
 
-Start with the independent [horizontal stock](ONE_STOCK.md) X and allow an arbitrary pair (S,Y), with |S|≤R. Read u=X+S and v=Y+bu. Here even the mean of Y may be unknown. Ask for b for every such pair. No knowledge of the overall horizontal mean is supplied.
+Start with the independent [horizontal stock](ONE_STOCK.md) X and allow an arbitrary pair (S,Y), with |S|≤R and finite mean absolute Y. Read u=X+S and v=Y+bu. Here even the mean of Y may be unknown. Ask for b for every such pair. No knowledge of the overall horizontal mean is supplied.
 
 At R=3/4 let X′ be an independent copy of X. Compare two preparations.
 

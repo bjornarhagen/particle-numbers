@@ -106,6 +106,10 @@ Read the [minimum count](followups/moving-numbers/ROLE_LIMIT.md), [Fourier condi
 
 Read the [one-stock experiment](followups/moving-numbers/ONE_STOCK.md), [local motion conditions](followups/moving-numbers/BOUNDED_MOTION.md) and [finite grid error](followups/moving-numbers/FINITE_STOCK.md). Compare the [speed obstruction](followups/moving-numbers/SPEED_LIMIT.md), [finite weighted test](followups/moving-numbers/FINITE_SPEED_TEST.md) and [stable combination](followups/moving-numbers/SPEED_READER.md). The exact shift threshold differs for [unknown bias](followups/moving-numbers/OFFSET_RANGE.md) and [centered heights](followups/moving-numbers/CENTERED_RANGE.md). [Replay the checks](REPRODUCIBILITY.md#motion-and-hidden-shifts).
 
+## What has to travel between two operations?
+
+Compare the [discrete line](followups/moving-numbers/LOCAL_SIGNAL.md) with the [string](followups/moving-numbers/STRING_RETURN.md) and its [later shear](followups/moving-numbers/LOCAL_READING.md). The separate [straight link](followups/moving-numbers/LINKED_STREAM.md) has a [positive internal energy version](followups/moving-numbers/ENERGY_SIGNAL.md) with a [phase control](followups/moving-numbers/PHASE_WRITER.md). [Replay the checks](REPRODUCIBILITY.md#local-transmission-and-phase).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

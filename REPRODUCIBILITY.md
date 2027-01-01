@@ -552,6 +552,27 @@ python3 -B followups/moving-numbers/speed_rank.py
 
 Check that all 1,089 ordinary products agree while 1,056 hidden readings change. Look for 6,120 error corners, a pair of identical clouds with different factors and a weighted contradiction using 54 requests.
 
+## Local transmission and phase
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/local_signal.py
+python3 -B followups/moving-numbers/line_depth.py
+python3 -B followups/moving-numbers/string_return.py
+python3 -B followups/moving-numbers/string_modes.py
+python3 -B followups/moving-numbers/local_reading.py
+python3 -B followups/moving-numbers/local_faults.py
+python3 -B followups/moving-numbers/linked_stream.py
+python3 -B followups/moving-numbers/link_bands.py
+python3 -B followups/moving-numbers/energy_signal.py
+python3 -B followups/moving-numbers/energy_angles.py
+python3 -B followups/moving-numbers/phase_writer.py
+python3 -B followups/moving-numbers/phase_bias.py
+```
+
+Check 98 initially vibrating string contacts, the residual from a late echo and the restored string carrying zero then seven. On the separate moving device look for 343 two-stage tests, 1,000 rotations and the failed quarter-turned blank.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).
