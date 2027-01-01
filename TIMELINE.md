@@ -134,6 +134,12 @@ Three pairs representing one passed through a multiplication, an addition and an
 
 **Ongoing experiment.** The AI found [three sites in the second layer](followups/moving-numbers/OBSERVERS.md) that recover the first input for all 15,625 combinations in the chosen box. A new table works at several times and force limits, then rejects most readings at other limits. The same study tests drawing a unit pulse from an ordered input and clearing the work sites for a second job. Each requires additional structure.
 
+## 1 January 2027 · What can a perfect prediction miss?
+
+**The first multiplication has pairs of sites with the same inputs and different numbers of outgoing links.** Subtracting their positions removes the common input. The difference retains a pulse from an earlier time. [Paired measurements](followups/moving-numbers/TWINS.md) recover both factors on the test box even when the observer has to infer the force limit from 16 possibilities. This takes 32 sites and two exact observation times.
+
+**A separate [modular circle experiment](followups/moving-numbers/CIRCLES.md) starts with an image and adds a motion.** At width 2026 two possible starts always have the same sum. At 2028 identical readings can hide different sums forever. At either width we can predict all future readings from three colors. The choice of motion determines which combination of coordinates the observer sees.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

@@ -177,6 +177,10 @@ The [experimental calculation](followups/moving-numbers/) uses two-cell cyclic c
 
 These comparisons put the design in context. The signed launch pattern, fixed clock, bounds and controls here are project calculations. The network is an abstract discrete system. We have no hardware results or priority claim.
 
+## Modular circles
+
+The starting rule for the [color experiment](followups/moving-numbers/CIRCLES.md) came from [@Hermit_Thrush’s image](https://x.com/Hermit_Thrush/status/2138627970595946992) of x²+y² modulo 2027 and a question about 2026. For established finite-field counts see [The circle equation over finite fields](https://backend.orbit.dtu.dk/ws/portalfiles/portal/142081202/SubmissionQM_CircleEquationFields.pdf). Recovering linear measurements by subtracting squared distances is standard. The project added the affine updates, tested composite widths and compared the resulting information with two-cell convolution. No priority claim.
+
 ## Wave clock
 
 [One wave at different times](followups/wave-clock/) uses the periodic free Schrödinger equation. The finite sum of translated waves at rational fractions of a revival is established. See Lyonell Boulton, George Farmakis and Beatrice Pelloni, [Beyond periodic revivals for linear dispersive PDEs](https://arxiv.org/pdf/2103.01663v2#page=7), Definition 2.2 and Lemmas 2.3–2.4. We use position in turns and frequency multiplier exp(−2πitk²).

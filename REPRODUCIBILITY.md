@@ -80,6 +80,10 @@ The program keeps 266 records across 16 label pairs. The sum is −1 from 29 of 
 
 The [three additional Lean files](followups/six-views/MATH.md#replay-the-proof) use the same Lean and Mathlib versions as 677. With their imports available, run `python3 -B followups/six-views/verify.py --negative-control`. Expect 77 declaration checks and rejection of the wrong product. The 18 optional Lean files in this edition include these three, the nine for the two wave proofs and the six standard-library files below.
 
+## Paired measurements and modular circles
+
+Run `python3 -B followups/moving-numbers/twins.py` and `python3 -B followups/moving-numbers/circles.py` with NumPy 2.3.5. Expect 15,625 correct two-tick recoveries per known limit from 17 to 40 and 54,756 affine predictions. The deliberate failures are described in [the paired sensor study](followups/moving-numbers/TWINS.md) and [the circle experiment](followups/moving-numbers/CIRCLES.md). These checks run separately.
+
 ## Observing the first multiplication
 
 See the [four experimental commands](followups/moving-numbers/OBSERVERS.md#replay) for the observation, transfer, unit and reuse studies. The observer should print 3,240 excluded pairs of columns and a maximum independent integer error of 281. The transfer test reports both recognized and rejected observations. The unit and reuse scripts deliberately include failures. These are separate from the numbered checks.

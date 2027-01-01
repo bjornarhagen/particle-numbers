@@ -60,6 +60,8 @@ There's also a difference between walking around the ring and standing still whi
 
 ## Where the project stands
 
+**Two new experiments.** [Paired sensors](followups/moving-numbers/TWINS.md) recover both inputs without a fitted table. A [moving dot on a grid](followups/moving-numbers/CIRCLES.md) shows how a perfect forecast can still leave the ordinary sum unknown.
+
 **Ongoing experiment · Where does the input go when we multiply by zero?** Three [positions inside the first multiplication](followups/moving-numbers/OBSERVERS.md) reveal which pair entered first in 15,625 test launches. Watching every later layer cannot settle that question. Swapping the factors leaves those layers unchanged.
 
 **Ongoing experiment · Can one result drive the next?** In [Moving numbers](followups/moving-numbers/), three versions of one travel through (1 × 3 + 2) × 2. Add the two final cells and each gives ten. Subtract them and the answers differ. The first design also sent a distant site past 10¹³³ units. Try the bounded version and see what changing the force limit breaks.

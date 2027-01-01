@@ -4,6 +4,12 @@
 
 These follow-ups sit outside the numbered experiments. Particle Numbers used substantial AI assistance. Lean checks the shared-measurement existence theorem and selected results for [six views](#one-lap-and-six-readings). The quantitative wave estimates and logic gates rely on written arguments, integer checks and simulations. Use Python 3.12 with assertions enabled. Some studies also need NumPy 2.3.5. Run each command inside its linked folder. The project uses separate calculations as internal checks.
 
+## Can the observer work without a fitted table?
+
+[Paired sites](followups/moving-numbers/TWINS.md) · [Modular circles](followups/moving-numbers/CIRCLES.md) · Experimental
+
+Subtracting two positions reveals an earlier pulse inside the multiplier. In a separate grid model, a sequence of colors can predict its own future and still hide the sum of the coordinates. Try `python3 -B twins.py` and `python3 -B circles.py` from the moving-numbers folder.
+
 ## What survives multiplication by zero?
 
 [Three sites and a lost distinction](followups/moving-numbers/OBSERVERS.md) · Experimental
