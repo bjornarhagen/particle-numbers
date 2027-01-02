@@ -218,6 +218,10 @@ Compare [the input contract](followups/moving-numbers/FINISH_CONTRACT.md) and [t
 
 Compare [planned and arbitrary merges](followups/moving-numbers/UNSCHEDULED_SUMS.md), the [all-size proof](followups/moving-numbers/EVEN_TARGETS.md), the [preparation cost](followups/moving-numbers/HEAVY_LIGHT.md) and the [complete readout](followups/moving-numbers/STOP_INSIDE.md). [Replay the checks](REPRODUCIBILITY.md#arbitrary-merge-order-and-an-internal-finish-signal).
 
+## How much of a reader can the collision table supply?
+
+Compare an [eventual decision](followups/moving-numbers/STEADY_DECISION.md) to a [first appearance](followups/moving-numbers/SAME_WEIGHT_FLAG.md). A [potential bound](followups/moving-numbers/SOURCE_GENERATION.md) prices the identity supply in the [two-copy reader](followups/moving-numbers/TWO_COPIES.md). [Replay the checks](REPRODUCIBILITY.md#eventual-decisions-and-the-two-copy-reader).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

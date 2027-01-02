@@ -1084,6 +1084,23 @@ python3 -B followups/moving-numbers/literal_stations.py
 
 Compare the exact type lower bound with small exhaustive searches and test two implementations of the identity collector.
 
+## Eventual decisions and the two-copy reader
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/steady_decision.py
+python3 -B followups/moving-numbers/early_race.py
+python3 -B followups/moving-numbers/same_weight_flag.py
+python3 -B followups/moving-numbers/forward_thresholds.py
+python3 -B followups/moving-numbers/source_generation.py
+python3 -B followups/moving-numbers/source_potential.py
+python3 -B followups/moving-numbers/two_copies.py
+python3 -B followups/moving-numbers/two_rooms.py
+```
+
+Check competing exponential races, backwards and forwards reachability, the potential and the spatial two-copy construction.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

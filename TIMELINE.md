@@ -394,6 +394,10 @@ A review exposed an important assumption. [Counting preparation contacts](follow
 
 The [exact type count](followups/moving-numbers/EVEN_TARGETS.md) for two-to-one mergers depends on the binary digits of the target. A [spatial reader](followups/moving-numbers/STOP_INSIDE.md) uses the original collision table to announce completion and leave four measurable weights.
 
+## 2 January 2027 · How much of a reader can the collision table supply?
+
+A [two-copy design](followups/moving-numbers/TWO_COPIES.md) leaves four ordinary weights and a finish signal. It needs prepared samples and distinct outlets. A [single well-mixed vessel](followups/moving-numbers/SAME_WEIGHT_FLAG.md) loses the ability to delay a first flag until three identical deliveries.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
