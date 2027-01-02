@@ -1211,6 +1211,25 @@ python3 -B followups/moving-numbers/paired_responses.py
 
 Check the aggregate waiting law against literal contacts, scan derivative collisions and compare fixed, shared and independent probes.
 
+## The clock and the mechanism
+
+Use Python 3.12 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/rooms_and_speeds.py
+python3 -B followups/moving-numbers/rate_identities.py
+python3 -B followups/moving-numbers/mixing_birth.py
+python3 -B followups/moving-numbers/two_state_race.py
+python3 -B followups/moving-numbers/clock_mimic.py
+python3 -B followups/moving-numbers/clock_covariance.py
+python3 -B followups/moving-numbers/second_setting.py
+python3 -B followups/moving-numbers/conditional_tail.py
+python3 -B followups/moving-numbers/reference_switch.py
+python3 -B followups/moving-numbers/switch_states.py
+```
+
+Replay the feasibility checks, finite refresh model, observational equivalence tests and randomized comparisons.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

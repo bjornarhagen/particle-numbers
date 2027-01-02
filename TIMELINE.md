@@ -422,6 +422,10 @@ The [held-out test](followups/moving-numbers/FRESH_SPLITS.md) contradicts one pr
 
 A [distinct-product rule](followups/moving-numbers/OUTCOME_CLOCK.md) makes the first weight loss informative. Two early derivatives [fail at weight 50](followups/moving-numbers/COARSE_READER.md) with both heavy types present. [Three derivatives suffice](followups/moving-numbers/THIRD_READING.md), and a [random shared probe](followups/moving-numbers/SHARED_RANDOMNESS.md) preserves arithmetic relations.
 
+## 2 January 2027 · Can we tell the particles from the clock?
+
+[Location and motion](followups/moving-numbers/ROOMS_AND_SPEEDS.md) can give opposite rate differences. A [variable clock](followups/moving-numbers/CLOCK_MIMIC.md) can imitate a different reaction law. A [random switch](followups/moving-numbers/REFERENCE_SWITCH.md) protects a narrower comparison.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
