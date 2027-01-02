@@ -258,6 +258,10 @@ Test [equal rates](followups/moving-numbers/RING_WALK.md), [path counts](followu
 
 Start with the [whole-packet contrasts](followups/moving-numbers/RING_PACKET.md). Check [what can be calibrated](followups/moving-numbers/RING_CALIBRATE.md), how to [recover a common orientation](followups/moving-numbers/RING_PREPARE.md), and [when extra stock is unnecessary](followups/moving-numbers/RING_SIX.md).
 
+## One clock setting or a self-calibrating preparation?
+
+Check [finite costs](followups/moving-numbers/RING_STOP.md), [three frequencies](followups/moving-numbers/RING_THIN.md), [the fourth-power sampling bound](followups/moving-numbers/RING_PRICE.md) and [one common orientation](followups/moving-numbers/RING_FIXED.md). Compare [conditioning on an early loss](followups/moving-numbers/RING_RELAUNCH.md), [calibrating direction bias](followups/moving-numbers/RING_BIAS_SCALE.md) and [one input copy per trial](followups/moving-numbers/RING_STOCK.md).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

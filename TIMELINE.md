@@ -434,6 +434,10 @@ With [one reaction rate on a ring](followups/moving-numbers/RING_WALK.md), oppos
 
 [Two fifth derivatives](followups/moving-numbers/RING_PACKET.md) separate the hidden counts away from two cancellations. [One common heavy](followups/moving-numbers/RING_PREPARE.md) after doubling permits common arithmetic. A [sixth-order calculation](followups/moving-numbers/RING_SIX.md) resolves the cancellations without doubling.
 
+## 2 January 2027 · One clock setting or a self-calibrating preparation?
+
+A [finite clock setting](followups/moving-numbers/RING_FIXED.md) works with random sampling, with [substantial costs](followups/moving-numbers/RING_STOP.md). A [different preparation](followups/moving-numbers/RING_BIAS_SCALE.md) uses time-dependent data to infer both motion and counts.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

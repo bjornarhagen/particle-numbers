@@ -1268,6 +1268,29 @@ python3 -B followups/moving-numbers/ring_six_literal.py
 
 Reproduce spatial derivatives, clock calibration, the preparation checks and two polynomial identities. The sixth-order calculation uses an independent representation of relative positions.
 
+## Experimental observation protocols
+
+Use Python 3.12 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/ring_stop.py
+python3 -B followups/moving-numbers/ring_stop_check.py
+python3 -B followups/moving-numbers/ring_thin.py
+python3 -B followups/moving-numbers/ring_masks.py
+python3 -B followups/moving-numbers/ring_price.py
+python3 -B followups/moving-numbers/ring_spacing.py
+python3 -B followups/moving-numbers/ring_fixed.py
+python3 -B followups/moving-numbers/ring_fixed_check.py
+python3 -B followups/moving-numbers/ring_relaunch.py
+python3 -B followups/moving-numbers/ring_relaunch_check.py
+python3 -B followups/moving-numbers/ring_bias_scale.py
+python3 -B followups/moving-numbers/ring_scale_check.py
+python3 -B followups/moving-numbers/ring_stock.py
+python3 -B followups/moving-numbers/ring_reflection.py
+```
+
+Check exact finite probabilities, retention masks, sample bounds, calibration and common-reference arithmetic.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).
