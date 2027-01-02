@@ -129,6 +129,10 @@ In shell three the guarantee takes five circles. Each meets the other four in fo
 
 For one circle in shell three, seven equally spaced samples suffice with this procedure. Even if two zeros isolate an arrow from its neighbors, the known limit of two cycles in each direction can force its angle. Allowing interference with neighbors up to two steps away reduces the guarantee to five samples. These counts concern the trace on a single circle. Several circles can share information.
 
+## Predicting a second series from the first
+
+There is a way to test the idea of a second view with real stellar observations. Three visible dips in the light from each of two stars predict [two infrared dips](followups/spectra/OPTICAL_INFRARED.md). A deliberately different rule can [match the visible series exactly](followups/spectra/OPTICAL_CLOSURE.md) and fail in the infrared. Another rule can keep its extra structure completely hidden. These are new comparisons with [Hubble observations](followups/spectra/OPTICAL_PREDICTION.md), separate from the earlier omitted atomic tables.
+
 ## A test with light
 
 Consider electric dipole emission to the ground state 1s. Compare initial states 2s and 2p with m=0. On suitable circles both give zero turns. Knowing n and m still leaves two different answers. Use z for height on the unit sphere and light polarized along the axis.

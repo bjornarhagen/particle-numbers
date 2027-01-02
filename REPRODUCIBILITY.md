@@ -1589,6 +1589,31 @@ python3 -B followups/moving-numbers/ring_donation_cost_check.py
 
 Check the rational donor probabilities and enumerate all first and second choices of contact pairs.
 
+## Spectra in two bands
+
+Use Python 3.12 with assertions enabled.
+
+```sh
+python3 -B followups/spectra/optical_ratios.py
+python3 -B followups/spectra/optical_ratios_check.py
+python3 -B followups/spectra/optical_calibration.py
+python3 -B followups/spectra/optical_calibration_check.py
+python3 -B followups/spectra/optical_prediction.py
+python3 -B followups/spectra/optical_prediction_check.py
+python3 -B followups/spectra/optical_flanks.py
+python3 -B followups/spectra/optical_flanks_check.py
+python3 -B followups/spectra/optical_conditioning.py
+python3 -B followups/spectra/optical_conditioning_check.py
+python3 -B followups/spectra/optical_closure.py
+python3 -B followups/spectra/optical_closure_check.py
+python3 -B followups/spectra/optical_infrared.py
+python3 -B followups/spectra/optical_infrared_check.py
+python3 -B followups/spectra/optical_splits.py
+python3 -B followups/spectra/optical_splits_check.py
+```
+
+These commands use synthetic examples. To repeat the observations, obtain the exact CALSPEC inputs in [the visible study](followups/spectra/OPTICAL_PREDICTION.md). Supply one file at a time on standard input with `--fits` to optical_prediction, optical_flanks, optical_conditioning, optical_infrared and optical_splits. The prediction and infrared controls also accept the files. The programs make no network requests.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

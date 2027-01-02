@@ -62,6 +62,10 @@ The [observer, unit and reuse studies](followups/moving-numbers/OBSERVERS.md) us
 
 The [wave clock](followups/wave-clock/) includes AI-assisted arguments and Python programs written for this project. The [method references](SOURCES.md#wave-clock) explain the established mathematical tools.
 
+## Stellar spectra
+
+The [visible](followups/spectra/OPTICAL_PREDICTION.md) and [infrared](followups/spectra/OPTICAL_INFRARED.md) comparisons use [CALSPEC](https://www.stsci.edu/hst/instrumentation/reference-data-for-calibration-and-tools/astronomical-catalogs/calspec) observations from the NASA/ESA Hubble Space Telescope obtained from [MAST](https://archive.stsci.edu/publishing/data-use) at the Space Telescope Science Institute. The visible study gives the program IDs, publications, exact input versions and instructions. The repository contains derived comparisons and independent code. Readers obtain the FITS files separately. These data have a different source from the earlier studies below.
+
 ## Data omissions
 
 **Can I check these measurements myself?** NIST lists the Handbook and the Atomic Spectra Database (ASD) among its [free reference data products](https://www.nist.gov/srd/free-srd). Its [ASD instructions](https://physics.nist.gov/PhysRefData/ASD/Html/help.html) explain how to save a query result for local analysis. The [Handbook instructions](https://www.nist.gov/pml/handbook-basic-atomic-spectroscopic-data-download-electronic-book-files) describe downloading a copy for an eBook reader.

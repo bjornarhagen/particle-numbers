@@ -90,6 +90,10 @@ Take three copies of a single unknown light particle, either I or A. Start them 
 
 I supplied the table and the motion rules. How much could emerge without building in the arithmetic? And can a richer view actually save work? One [combined measurement](followups/moving-numbers/RING_POOLED.md) can cost exponentially many copies.
 
+### A second view in starlight
+
+Three visible features predicted two infrared features in each of two stars to within 0.11%. The prediction uses ordinary energy differences. A rival that agrees perfectly in visible light failed in the infrared. [See the test](followups/spectra/OPTICAL_INFRARED.md), [what stays hidden](followups/spectra/OPTICAL_SPLITS.md) and [how a different choice of features broke the prediction in visible light](followups/spectra/OPTICAL_FLANKS.md).
+
 ### Earlier questions and experiments
 
 [Explore earlier results by question](QUESTIONS.md) · [Follow-up experiments](FOLLOWUPS.md) · [Guided examples](EXAMPLES.md)
