@@ -2,7 +2,7 @@
 
 Experimental proof · [Five names and notation](RING_POSITIVE_FIVE.md) · [Ten-name example](RING_POSITIVE.md) · [Verifier](ring_positive_six.py) · [Control](ring_positive_six_check.py)
 
-Assume the same known identity, controlled initial names and sites, commutative associative product, positive common retention p, and exact weight laws as in the five-name proof. Every pair of nonunits can output every name with positive probability. **With six names, equality of all laws through seven particles forces equality of tables.** Together with the ten-name construction, this puts the minimum for an all-size ambiguity between seven and ten inclusive. Seven here is a sufficient launch size for identification, without a claim of minimality or finite precision.
+Assume the same known identity, controlled initial names and sites, commutative associative product, positive common retention p, and exact weight laws as in the five-name proof. Every pair of nonunits can output every name with positive probability. **With six names, equality of all laws through seven particles forces equality of tables.** Together with the ten-name construction this originally placed the minimum between seven and ten. The [seven-name exclusion](RING_POSITIVE_SEVEN.md) and [eight-name construction](RING_POSITIVE_EIGHT.md) now give the exact threshold. Seven here is a sufficient launch size for identification, without a claim of minimality or finite precision.
 
 ## The information supplied by stacks
 

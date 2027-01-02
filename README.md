@@ -64,9 +64,9 @@ In [this model of moving particles](followups/moving-numbers/RING_HIDDEN_FAMILY.
 
 ### Which view gives ordinary numbers?
 
-Suppose every pair of nonunit inputs can produce every kind. Under our assumptions, weight tests distinguish the rules with [five](followups/moving-numbers/RING_POSITIVE_FIVE.md) or [six](followups/moving-numbers/RING_POSITIVE_SIX.md) kinds. With [ten](followups/moving-numbers/RING_POSITIVE.md), two rules can give identical weight histories at every size.
+Now require every pair of nonunit inputs to have a chance of producing every kind. **Eight kinds are enough to hide a change in the rule.** Under the specified motion and observation rules [seven or fewer cannot](followups/moving-numbers/RING_POSITIVE_SEVEN.md). In the [eight-kind example](followups/moving-numbers/RING_POSITIVE_EIGHT.md), one probability changes by 1 in 2,000. Even watching every weight change cannot reveal which rule was used.
 
-In that example, [eight weight tests](followups/moving-numbers/RING_EIGHT_READINGS.md) with exact probabilities recover every observable difference between mixtures. Together with count, those eight results support [one way of adding and multiplying](followups/moving-numbers/RING_FIXED_VIEW.md) that works for either rule.
+[Six settings](followups/moving-numbers/RING_SIX_READINGS.md) with exact probabilities recover everything the scale can learn about a mixture in this example. The same arithmetic works under both rules. One part behaves like a complex number. We built that part into the model and checked that the scale can see it.
 
 **Counting works by design. Is it the only choice?** In a finite associative model like this, count is the only nonnegative real reading preserving addition, multiplication and the unit exactly when [every kind can produce the unit with some partner](followups/moving-numbers/RING_UNIQUE_COUNT.md). Even a tiny chance suffices. [Measurement errors change the answer](followups/moving-numbers/RING_COUNT_STABILITY.md).
 

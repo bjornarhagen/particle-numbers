@@ -1714,6 +1714,25 @@ python3 -B followups/moving-numbers/ring_count_stability_check.py
 
 These programs check the two return floors, a small-residual counterexample and the number of independent trials for a 99% chance of seeing a specified rare return.
 
+## Eight names and the visible arithmetic
+
+Run these from the project root with Python 3.12 and assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/ring_invisible_powers.py
+python3 -B followups/moving-numbers/ring_invisible_powers_check.py
+python3 -B followups/moving-numbers/ring_positive_seven.py
+python3 -B followups/moving-numbers/ring_positive_seven_check.py
+python3 -B followups/moving-numbers/ring_positive_eight.py
+python3 -B followups/moving-numbers/ring_positive_eight_check.py
+python3 -B followups/moving-numbers/ring_positive_range.py
+python3 -B followups/moving-numbers/ring_positive_range_check.py
+python3 -B followups/moving-numbers/ring_six_readings.py
+python3 -B followups/moving-numbers/ring_six_readings_check.py
+python3 -B followups/moving-numbers/ring_paired_readings.py
+python3 -B followups/moving-numbers/ring_paired_readings_check.py
+```
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

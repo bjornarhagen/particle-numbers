@@ -340,7 +340,7 @@ Start with the [infrared predictions](followups/spectra/OPTICAL_INFRARED.md) and
 
 ## Can a hidden rule survive when every outcome is possible?
 
-[Ten names suffice](followups/moving-numbers/RING_POSITIVE.md) for two strictly positive stochastic tables with indistinguishable weight histories. They differ even after a linear change of coordinates. In contrast, the [five-name proof](followups/moving-numbers/RING_POSITIVE_FIVE.md) and [six-name proof](followups/moving-numbers/RING_POSITIVE_SIX.md) show how small supports force a detectable response. The minimum under this positivity condition remains open.
+[Ten names suffice](followups/moving-numbers/RING_POSITIVE.md) for two strictly positive stochastic tables with indistinguishable weight histories. They differ even after a linear change of coordinates. In contrast, the [five-name proof](followups/moving-numbers/RING_POSITIVE_FIVE.md) and [six-name proof](followups/moving-numbers/RING_POSITIVE_SIX.md) show how small supports force a detectable response. The later [eight-name construction](followups/moving-numbers/RING_POSITIVE_EIGHT.md) reaches the minimum.
 
 ## How much is a known reference worth?
 
@@ -361,6 +361,10 @@ The [two-table test](followups/moving-numbers/RING_TABLE_EQUIVALENCE.md) uses [j
 ## Does an approximate count have to be close to one?
 
 The [exact criterion](followups/moving-numbers/RING_UNIQUE_COUNT.md) needs only the possibility of a return. The [approximate criterion](followups/moving-numbers/RING_COUNT_STABILITY.md) depends on how likely it is and includes a two-name counterexample to a uniform claim.
+
+## How many kinds are needed to hide a rule?
+
+[Invisible differences have a vanishing power](followups/moving-numbers/RING_INVISIBLE_POWERS.md). Using that restriction, the [seven-name exclusion](followups/moving-numbers/RING_POSITIVE_SEVEN.md) and an [eight-name construction](followups/moving-numbers/RING_POSITIVE_EIGHT.md) give the minimum with strictly positive nonunit products. The [parameter check](followups/moving-numbers/RING_POSITIVE_RANGE.md) explains why the choice of 1,000 can change. [Six settings](followups/moving-numbers/RING_SIX_READINGS.md) recover the entire observable part of a source in this example. [Two extra settings](followups/moving-numbers/RING_PAIRED_READINGS.md) make two estimates less sensitive to errors.
 
 ## Can the observer find the right time?
 

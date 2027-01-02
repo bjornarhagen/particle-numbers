@@ -538,6 +538,12 @@ For the specified finite associative tables, [two finite checks](followups/movin
 
 A [return probability bound](followups/moving-numbers/RING_COUNT_STABILITY.md) makes the exact uniqueness result stable in two main examples. When return events are rare, a value can be wrong by one while its multiplication error is only one in a million.
 
+## 2 January · How small could the hidden rule be?
+
+I wanted to know which numbers in a model are forced and which come from our choices. The earlier bound allowed seven through ten names. The AI-assisted search found a nine-name example and then an [eight-name example](followups/moving-numbers/RING_POSITIVE_EIGHT.md). A [separate argument](followups/moving-numbers/RING_POSITIVE_SEVEN.md) excludes seven under the same strict positivity and exact observation assumptions. This gives a minimum for this model. The lower bound is a written proof, checked internally.
+
+A tuned parameter of 1,000 turned out to be [replaceable](followups/moving-numbers/RING_POSITIVE_RANGE.md). Reversing a sign in one multiplication rule kept every required probability positive but allowed a four-particle test to distinguish the two tables. In the original example the [arithmetic recovered from weight](followups/moving-numbers/RING_SIX_READINGS.md) contains a complex component. It was supplied in the construction. The question was whether the scale could detect it.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
