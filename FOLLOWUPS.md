@@ -234,6 +234,10 @@ Compare [pooled and spatial timing](followups/moving-numbers/COLLECTOR_TIME.md),
 
 Start with the [equal-rate control](followups/moving-numbers/UNFORCED_WEIGHT.md), then try [two weight drops](followups/moving-numbers/SECOND_DROP.md), the [universal preparation](followups/moving-numbers/WELL_MIXED_VIEW.md) and the [finite experiment](followups/moving-numbers/FINITELY_TIMED.md). For comparison, see how [timeouts](followups/moving-numbers/RARE_CONTROL.md) change the mean and [addressed twins](followups/moving-numbers/PARALLEL_REFERENCE.md) can help several references work together. [Replay the checks](REPRODUCIBILITY.md#a-single-ordinary-weight-over-time).
 
+## What if we only weigh a specimen once?
+
+Compare [mean trajectories](followups/moving-numbers/MEAN_WEIGHT.md), [one random exposure](followups/moving-numbers/ONE_EXPOSURE.md), [finite sample costs](followups/moving-numbers/EXPOSURE_RESOLUTION.md) and [changing the stock](followups/moving-numbers/CHANGE_STOCK.md). [Replay the checks](REPRODUCIBILITY.md#one-average-and-the-cost-of-resolution).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

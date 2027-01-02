@@ -1158,6 +1158,23 @@ python3 -B followups/moving-numbers/mobile_race.py
 
 Check all-contact generators, the exceptional drift, symmetric preparation costs, finite-sample errors, the timeout transform and mobile references.
 
+## One average and the cost of resolution
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/mean_weight.py
+python3 -B followups/moving-numbers/mean_forward.py
+python3 -B followups/moving-numbers/one_exposure.py
+python3 -B followups/moving-numbers/exposure_forward.py
+python3 -B followups/moving-numbers/exposure_resolution.py
+python3 -B followups/moving-numbers/affinity_bounds.py
+python3 -B followups/moving-numbers/change_stock.py
+python3 -B followups/moving-numbers/stock_replay.py
+```
+
+Replay the mean derivative checks, rational stopping law, exact catalogue gaps and interval bounds for the sample costs.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

@@ -410,6 +410,10 @@ A [tree arrangement theorem](followups/moving-numbers/ORDER_TIME.md) orders the 
 
 [One vessel](followups/moving-numbers/UNFORCED_WEIGHT.md), all contacts active and one ordinary weight suffice under calibrated, unequal rates. The [second drop](followups/moving-numbers/SECOND_DROP.md) separates the light particles, a [balanced pair](followups/moving-numbers/WELL_MIXED_VIEW.md) handles small inputs and a [finite trial](followups/moving-numbers/FINITELY_TIMED.md) tests a limited comparison.
 
+## 2 January 2027 · What if we only weigh a specimen once?
+
+The [mean over time](followups/moving-numbers/MEAN_WEIGHT.md) and even [one exact expectation](followups/moving-numbers/ONE_EXPOSURE.md) retain the information under calibrated dynamics. A [sample bound](followups/moving-numbers/EXPOSURE_RESOLUTION.md) and a [stock intervention](followups/moving-numbers/CHANGE_STOCK.md) show how different statistical recovery can be.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
