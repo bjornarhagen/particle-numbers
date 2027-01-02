@@ -534,6 +534,10 @@ In the ten-name family, [eight placements](followups/moving-numbers/RING_EIGHT_R
 
 For the specified finite associative tables, [two finite checks](followups/moving-numbers/RING_TABLE_EQUIVALENCE.md) decide equality of weight histories at all sizes. A [family with growing thresholds](followups/moving-numbers/RING_LATE_MOMENTS.md) shows why no fixed launch size works for every table. Separately, [a return to the identity](followups/moving-numbers/RING_UNIQUE_COUNT.md) characterizes when count is the only nonnegative real arithmetic reading.
 
+## 2 January 2027 · Does an approximate count have to be close to one?
+
+A [return probability bound](followups/moving-numbers/RING_COUNT_STABILITY.md) makes the exact uniqueness result stable in two main examples. When return events are rare, a value can be wrong by one while its multiplication error is only one in a million.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

@@ -358,6 +358,10 @@ A [known set of six positions](followups/spectra/OPTICAL_JOINT.md) lets us test 
 
 The [two-table test](followups/moving-numbers/RING_TABLE_EQUIVALENCE.md) uses [joint waiting times](followups/moving-numbers/RING_INTERVAL_WORDS.md) to identify the [space of invisible mixture differences](followups/moving-numbers/RING_OBSERVABLE_IDEAL.md). The [delayed distinction](followups/moving-numbers/RING_LATE_MOMENTS.md) and its [independent checks](followups/moving-numbers/RING_TIMING_CHECK.md) put a linear lower bound on the required launch size. A [separate example](followups/moving-numbers/RING_COMMON_GAP.md) shows the limits of identifying arithmetic with observation. The [unit criterion](followups/moving-numbers/RING_UNIQUE_COUNT.md) asks when the ordinary count is the sole nonnegative real reading.
 
+## Does an approximate count have to be close to one?
+
+The [exact criterion](followups/moving-numbers/RING_UNIQUE_COUNT.md) needs only the possibility of a return. The [approximate criterion](followups/moving-numbers/RING_COUNT_STABILITY.md) depends on how likely it is and includes a two-name counterexample to a uniform claim.
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

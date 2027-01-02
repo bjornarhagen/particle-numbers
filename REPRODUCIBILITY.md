@@ -1703,6 +1703,17 @@ python3 -B followups/moving-numbers/ring_timing_check_control.py
 
 These check the timing coefficients against explicit histories, close the observable space in two ways, compare finite tables and test the sizes at which a distinction first appears. The general claims rely on the accompanying proofs. All inputs are synthetic.
 
+## Approximate count
+
+Use Python 3.12 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/ring_count_stability.py
+python3 -B followups/moving-numbers/ring_count_stability_check.py
+```
+
+These programs check the two return floors, a small-residual counterexample and the number of independent trials for a 99% chance of seeing a specified rare return.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).
