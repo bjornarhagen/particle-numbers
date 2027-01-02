@@ -294,6 +294,10 @@ Check [two staggered light inputs](followups/moving-numbers/RING_DELAYED.md), [r
 
 Start with [no reference particles](followups/moving-numbers/RING_NO_STOCK.md). Compare [one shared heading](followups/moving-numbers/RING_SHARED_LIGHT.md) with [independent headings](followups/moving-numbers/RING_DELAY_GAP.md), then test the [sign of the difference](followups/moving-numbers/RING_SIGN_CHANGE.md) on [small rings](followups/moving-numbers/RING_SMALL_LIGHT.md). Merging [many inputs at once](followups/moving-numbers/RING_POOLED.md) costs exponentially many copies in the worst case.
 
+## Does the clock effect require fast reactions?
+
+[Unit contact rates and uncertain observation times](followups/moving-numbers/RING_WAITS.md) test the same three-light launch without fast reactions.
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

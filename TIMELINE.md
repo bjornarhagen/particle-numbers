@@ -470,6 +470,10 @@ A [delayed second input](followups/moving-numbers/RING_DELAYED.md) can still inf
 
 The [three-copy construction](followups/moving-numbers/RING_NO_STOCK.md) needs no reference stock for recovery up to exchange. For one unknown light on [32 sites](followups/moving-numbers/RING_SMALL_LIGHT.md) a weight of one favors I at time eight and A at time 32. The comparison survives finite contact rates. Keeping a matching heading is essential to this example.
 
+## 2 January 2027 · Does the clock effect require fast reactions?
+
+The [32-site comparison](followups/moving-numbers/RING_WAITS.md) still reverses at equal hop and contact rates. The sign survives a common observation-time error of one unit. The effect is smaller, and the fast-contact trial guarantee does not carry over.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
