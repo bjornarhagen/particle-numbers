@@ -366,6 +366,10 @@ The [exact criterion](followups/moving-numbers/RING_UNIQUE_COUNT.md) needs only 
 
 [Invisible differences have a vanishing power](followups/moving-numbers/RING_INVISIBLE_POWERS.md). Using that restriction, the [seven-name exclusion](followups/moving-numbers/RING_POSITIVE_SEVEN.md) and an [eight-name construction](followups/moving-numbers/RING_POSITIVE_EIGHT.md) give the minimum with strictly positive nonunit products. The [parameter check](followups/moving-numbers/RING_POSITIVE_RANGE.md) explains why the choice of 1,000 can change. [Six settings](followups/moving-numbers/RING_SIX_READINGS.md) recover the entire observable part of a source in this example. [Two extra settings](followups/moving-numbers/RING_PAIRED_READINGS.md) make two estimates less sensitive to errors.
 
+## Does it matter when the scale is read?
+
+[One late bit](followups/moving-numbers/RING_ONE_TIME.md) can reverse its meaning. The [crossing certificate](followups/moving-numbers/RING_BLIND_DEADLINE.md) finds a deadline when the bit alone gives no information. A promising [placement](followups/moving-numbers/RING_DEADLINE_DESIGN.md) loses its advantage on another ring. At the smallest informative packet size, [even a more informed observer](followups/moving-numbers/RING_DIRECTION_WORD.md) faces rapidly growing launch costs. [Separated loss windows](followups/moving-numbers/RING_TURN_WINDOWS.md) recover some of that information on a much larger ring.
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

@@ -544,6 +544,12 @@ I wanted to know which numbers in a model are forced and which come from our cho
 
 A tuned parameter of 1,000 turned out to be [replaceable](followups/moving-numbers/RING_POSITIVE_RANGE.md). Reversing a sign in one multiplication rule kept every required probability positive but allowed a four-particle test to distinguish the two tables. In the original example the [arithmetic recovered from weight](followups/moving-numbers/RING_SIX_READINGS.md) contains a complex component. It was supplied in the construction. The question was whether the scale could detect it.
 
+## 2 January · Can waiting longer erase an answer?
+
+The question moved from whether a distinction exists to what a scale would actually need to record. The AI-assisted calculation found a [deadline near 3.331545](followups/moving-numbers/RING_BLIND_DEADLINE.md) when two rules give exactly the same chance of one survivor on a five-site ring. Before and after that deadline, a single bit can favor opposite answers. [Changing the ring size](followups/moving-numbers/RING_DEADLINE_DESIGN.md) also reversed which placement had the better tested bound.
+
+The [launch-cost lower bound](followups/moving-numbers/RING_DIRECTION_WORD.md) gives the observer extra information. Even then the minimum packet can require many repetitions. A [timing design](followups/moving-numbers/RING_TURN_WINDOWS.md) with 140,000 sites trades space and long waits for fewer launches. The costs are bounds, not observed trial counts.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
