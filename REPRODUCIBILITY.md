@@ -1230,6 +1230,27 @@ python3 -B followups/moving-numbers/switch_states.py
 
 Replay the feasibility checks, finite refresh model, observational equivalence tests and randomized comparisons.
 
+## Motion on a ring
+
+Use Python 3.12 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/ring_walk.py
+python3 -B followups/moving-numbers/ring_linear.py
+python3 -B followups/moving-numbers/ring_deadline.py
+python3 -B followups/moving-numbers/ring_orders.py
+python3 -B followups/moving-numbers/ring_sample.py
+python3 -B followups/moving-numbers/ring_exclusion.py
+python3 -B followups/moving-numbers/ring_start.py
+python3 -B followups/moving-numbers/ring_return.py
+python3 -B followups/moving-numbers/ring_bias.py
+python3 -B followups/moving-numbers/ring_individual.py
+python3 -B followups/moving-numbers/ring_order.py
+python3 -B followups/moving-numbers/ring_transfer.py
+```
+
+Reproduce exact return, comparison and sampling calculations. Check how launch correlations change the sign.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

@@ -426,6 +426,10 @@ A [distinct-product rule](followups/moving-numbers/OUTCOME_CLOCK.md) makes the f
 
 [Location and motion](followups/moving-numbers/ROOMS_AND_SPEEDS.md) can give opposite rate differences. A [variable clock](followups/moving-numbers/CLOCK_MIMIC.md) can imitate a different reaction law. A [random switch](followups/moving-numbers/REFERENCE_SWITCH.md) protects a narrower comparison.
 
+## 2 January 2027 · Can motion make a hidden difference visible?
+
+With [one reaction rate on a ring](followups/moving-numbers/RING_WALK.md), opposite directions lead at [every deadline](followups/moving-numbers/RING_ORDER.md) for independent uniform starts. [Starting together](followups/moving-numbers/RING_START.md) reverses the early result.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

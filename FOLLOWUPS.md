@@ -250,6 +250,10 @@ Compare [counting outcomes](followups/moving-numbers/OUTCOME_CLOCK.md), [the fir
 
 See how [where particles meet](followups/moving-numbers/ROOMS_AND_SPEEDS.md) and [where their products start](followups/moving-numbers/MIXING_BIRTH.md) can affect a reading. Compare [one exposure setting](followups/moving-numbers/CLOCK_MIMIC.md) with [two](followups/moving-numbers/SECOND_SETTING.md) and a [randomized reference](followups/moving-numbers/REFERENCE_SWITCH.md).
 
+## Can motion make a hidden difference visible?
+
+Test [equal rates](followups/moving-numbers/RING_WALK.md), [path counts](followups/moving-numbers/RING_DEADLINE.md), [two sampled particles](followups/moving-numbers/RING_SAMPLE.md) and [correlated starts](followups/moving-numbers/RING_START.md). Then vary [direction bias](followups/moving-numbers/RING_BIAS.md) and check the [ordering proof](followups/moving-numbers/RING_ORDER.md).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental
