@@ -2,7 +2,7 @@
 
 Experimental obstruction · [Ordered transfer](SIX_RECEIVER.md) · [First table](ONE_VIEW.md) · [Verifier](unordered_six.py) · [Control](six_cycles.py)
 
-**The six-weight table cannot guarantee full recovery by any finite number of fixed unordered chambers under arbitrary fair scheduling.** This applies even when all three numerical readings and every contact time are reported. It concerns deterministic guarantees, not performance averaged over random schedules.
+**The six-weight table cannot guarantee full recovery by any finite number of fixed unordered chambers under arbitrary weakly fair scheduling. Here weak fairness means that every continuously enabled contact type eventually runs.** This applies even when all three numerical readings and every contact time are reported. It concerns deterministic guarantees, not performance averaged over random schedules.
 
 Choose two packets (4,5,4,4) and (4,4,5,4). They agree in all three readings since the readings see A+B. Any fixed preparations by pooling and ordinary products preserve this agreement. In each chamber the known readings therefore give the same I count, C count and A+B total on both runs.
 

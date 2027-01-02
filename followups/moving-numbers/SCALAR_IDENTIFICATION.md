@@ -4,6 +4,8 @@ Experimental synthesis · [Earlier classification](THREE_READINGS.md) · [Binary
 
 **On both tables, exactly one unital real arithmetic reading can recover every packet under our controlled observation rules. It is the strictly positive one.** This conclusion combines the earlier algebraic classification with the new experimental protocols. It assumes prepared copies, fixed ordinary polynomial preparations, selective consumptive contacts, arbitrary finite delays and no outside signal of completion. The six-weight protocol also requires ordered contacts.
 
+Observation starts after complete delivery of the prepared samples. Pulses, when allowed, report only the local consuming stage. There is no separate population count or record of the preparation products. [Counting those contacts](PREPARATION_PULSES.md) changes the conclusion.
+
 ## Recover the candidates directly
 
 Additivity fixes the reading from the values 1,x,y,z on I,A,B,C. Requiring multiplication on basis pairs suffices by distributivity. The earlier general classification has a short direct check here.

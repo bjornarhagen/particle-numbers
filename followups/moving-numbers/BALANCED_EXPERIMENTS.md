@@ -15,7 +15,7 @@ Indeed, at current counts y wait until py=W. Strict positivity forces y=MX, and 
 
 ## Why the two tests are necessary
 
-If any nonzero integer z has wz=0 and Mz≥0 coordinatewise, split it into positive and negative parts. The parts are two different inputs of the same weight. Every step in the smaller record can be matched in the larger. The observer cannot know when the larger one has stopped. The same obstruction over the reals implies an integer one. Impose the same zero coordinates of Mz and wz, approximate within this rational linear subspace by a rational vector retaining all strict signs and a nonzero coordinate, then clear denominators.
+If any nonzero integer z has wz=0 and Mz≥0 coordinatewise, split it into positive and negative parts. The parts are two different inputs of the same weight. Every step in the smaller record can be matched in the larger. The observer cannot tell whether the smaller record is complete or the larger record is delayed. The same obstruction over the reals implies an integer one. Impose the same zero coordinates of Mz and wz, approximate within this rational linear subspace by a rational vector retaining all strict signs and a nonzero coordinate, then clear denominators.
 
 Thus M is injective on the kernel of w. The subspace V=M(ker w) contains no nonzero vector with all entries nonnegative. By the alternative above it has a strictly positive orthogonal vector p. One can also see this by taking a closest point of the probability simplex to V and subtracting its orthogonal projection onto V. The residual is nonzero and its inner product with every simplex vertex is at least its own squared length, by first-order optimality. Hence every component is positive.
 

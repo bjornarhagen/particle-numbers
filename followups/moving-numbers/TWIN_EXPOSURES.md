@@ -26,4 +26,4 @@ Stop when the two lower bounds sum to S. Neither could then underestimate its ta
 
 Put 2X into each vessel and permit only BB in one and CC in the other. Count events from increments of three in v. There are b and c events respectively, so the first time their sum reaches S gives the full answer. No identity seed is needed.
 
-Selectivity matters. For X=B a mistaken BB in the second vessel before any event in the first produces exactly the three readings expected for a completed X=C experiment. The control includes this false answer. Neither version can verify that the right stock arrived in the first place.
+Selectivity matters. In this doubled version, for X=B a mistaken BB in the second vessel before any event in the first produces exactly the three readings expected for a completed X=C experiment. The control includes this false answer. Neither version can verify that the right stock arrived in the first place.

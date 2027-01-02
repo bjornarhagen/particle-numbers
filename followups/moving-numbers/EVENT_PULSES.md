@@ -12,6 +12,8 @@ Let s,r count unchanged events in the first and second chambers and l,m count un
 
 Stop once 3(s+r)+l+m=2W. Every event increases the left side, which cannot exceed this target. The four counts then give the input directly. The pulse is extra information. No pretense of a weight-only measurement is needed.
 
+Observation starts after complete delivery of the prepared samples. Pulses, when allowed, report only the local consuming stage. There is no separate population count or record of the preparation products. [Counting those contacts](PREPARATION_PULSES.md) changes the conclusion.
+
 ## Why one chamber still fails
 
 Choose two positive inputs with identical i,a,b+c and splits differing by a multiple of three. Any fixed positive polynomial preparation using pooling, ordinary products, copies and stocks produces two packets of equal support with equal i,a,b+c. Their B counts still differ by a multiple of three since the original inputs agree coordinatewise modulo three. Identical outputs already lose the distinction. Otherwise the B and C counts on both sides are positive.

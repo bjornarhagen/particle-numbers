@@ -1035,6 +1035,19 @@ python3 -B followups/moving-numbers/quadrant_bounds.py
 
 The controls include all unordered masks in each table, explicit failures of invertible experiments, word and setting recovery, arithmetic characters, direct encodings and two independent survival calculations.
 
+## Preparation visibility and cost
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/preparation_pulses.py
+python3 -B followups/moving-numbers/pulses_only.py
+python3 -B followups/moving-numbers/sample_cost.py
+python3 -B followups/moving-numbers/sample_states.py
+```
+
+The controls include pulse-only reconstruction and all intermediate weight combinations on small samples.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

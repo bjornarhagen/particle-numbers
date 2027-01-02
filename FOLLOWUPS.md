@@ -206,6 +206,10 @@ Start with [one weight across four samples](followups/moving-numbers/ONE_VIEW.md
 
 Compare [event reporting](followups/moving-numbers/EVENT_PULSES.md), [the second table](followups/moving-numbers/SIX_RECEIVER.md) and [unordered contacts](followups/moving-numbers/UNORDERED_SIX.md). The [linear stopping criterion](followups/moving-numbers/BALANCED_EXPERIMENTS.md) and [choice of scalar](followups/moving-numbers/SCALAR_IDENTIFICATION.md) clarify what was supplied. Try [word recovery](followups/moving-numbers/HISTORY_READBACK.md) and the [direct counting benchmark](followups/moving-numbers/OBSERVER_SCOPE.md). Compare [path counts](followups/moving-numbers/RANDOM_ORIENTATION.md) and [a harmonic series](followups/moving-numbers/QUADRANT_CHECK.md) for the random experiment. [Replay the checks](REPRODUCIBILITY.md#reading-and-direction-controls).
 
+## When does the observer start watching?
+
+Compare the [effect of recording the preparation](followups/moving-numbers/PREPARATION_PULSES.md) with a [smaller starting population by weight](followups/moving-numbers/SAMPLE_COST.md). [Replay the checks](REPRODUCIBILITY.md#preparation-visibility-and-cost).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

@@ -4,6 +4,8 @@ Experimental lower bounds · [Reader](ONE_VIEW.md) · [Unordered cells](NO_ORIEN
 
 **Four chambers are necessary at linear scale when only changes of weight are visible.** At least one chamber must allow more than one unordered pair. Both bounds are attained by the same reader. A sensor that reports contacts even when weight stays constant is a different interface.
 
+Observation starts after complete delivery of the prepared samples. Pulses, when allowed, report only the local consuming stage. There is no separate population count or record of the preparation products. [Counting those contacts](PREPARATION_PULSES.md) changes the conclusion.
+
 ## Why three changes of weight are insufficient
 
 Use a fixed number k of independent chambers, ordinary positive polynomial preparations on identical copies with fixed stocks, complete delivery, fixed contact selections, arbitrary delays and no final signal. A chamber starts with weight at most C(W+1) for a fixed C where W is the original weight. Grant W itself to the observer. Starting weights are functions of W alone.
