@@ -342,6 +342,10 @@ Start with the [infrared predictions](followups/spectra/OPTICAL_INFRARED.md) and
 
 [Ten names suffice](followups/moving-numbers/RING_POSITIVE.md) for two strictly positive stochastic tables with indistinguishable weight histories. They differ even after a linear change of coordinates. In contrast, the [five-name proof](followups/moving-numbers/RING_POSITIVE_FIVE.md) and [six-name proof](followups/moving-numbers/RING_POSITIVE_SIX.md) show how small supports force a detectable response. The minimum under this positivity condition remains open.
 
+## How much is a known reference worth?
+
+[All four-particle starts](followups/moving-numbers/RING_ALL_PREPARATIONS.md) obey an information bound when replacement is uniform. The [known-reference test](followups/moving-numbers/RING_NAMED_PROBE.md) uses a forced name and controlled headings. [Copying a parent by role](followups/moving-numbers/RING_ANONYMOUS_PROBE.md) can also expose agreement between unnamed products. The protocols include their preparation costs.
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

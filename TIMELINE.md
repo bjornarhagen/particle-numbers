@@ -518,6 +518,10 @@ Three visible positions predicted [two infrared positions](followups/spectra/OPT
 
 For [ten named types](followups/moving-numbers/RING_POSITIVE.md), every nonunit pair gives positive probability to every result, yet two genuinely different algebras can have identical weight histories. With the same controls, the [five-name](followups/moving-numbers/RING_POSITIVE_FIVE.md) and [six-name](followups/moving-numbers/RING_POSITIVE_SIX.md) proofs rule out that behavior.
 
+## 2 January 2027 · How much is a known reference worth?
+
+A [known output and two references](followups/moving-numbers/RING_NAMED_PROBE.md) let a weight test separate the two five-type rules in exactly 2,386 launches under a specified protocol. [Uniform replacement](followups/moving-numbers/RING_ALL_PREPARATIONS.md) has much higher necessary counts. These controls cost different resources.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
