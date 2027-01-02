@@ -354,6 +354,10 @@ A [known set of six positions](followups/spectra/OPTICAL_JOINT.md) lets us test 
 
 [One rule for the whole family](followups/moving-numbers/RING_FIXED_VIEW.md) matches [eight weight readings](followups/moving-numbers/RING_EIGHT_READINGS.md) plus count. A [quadratic reading](followups/moving-numbers/RING_QUADRATIC_VIEW.md) can carry a direction that ordinary finite Taylor expansions must lose. A proposed combined test failed, leading to [two finite comparisons](followups/moving-numbers/RING_FINITE_MIXTURES.md) with different controls.
 
+## Is there a finite way to check every observation?
+
+The [two-table test](followups/moving-numbers/RING_TABLE_EQUIVALENCE.md) uses [joint waiting times](followups/moving-numbers/RING_INTERVAL_WORDS.md) to identify the [space of invisible mixture differences](followups/moving-numbers/RING_OBSERVABLE_IDEAL.md). The [delayed distinction](followups/moving-numbers/RING_LATE_MOMENTS.md) and its [independent checks](followups/moving-numbers/RING_TIMING_CHECK.md) put a linear lower bound on the required launch size. A [separate example](followups/moving-numbers/RING_COMMON_GAP.md) shows the limits of identifying arithmetic with observation. The [unit criterion](followups/moving-numbers/RING_UNIQUE_COUNT.md) asks when the ordinary count is the sole nonnegative real reading.
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

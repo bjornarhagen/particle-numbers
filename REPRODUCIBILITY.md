@@ -1680,6 +1680,29 @@ python3 -B followups/moving-numbers/ring_finite_mixtures_check.py
 
 The checks include exact rank and reconstruction, shortest histories, arithmetic in the common quotient and finite decision bounds. These results apply to formal mixtures and the stated preparation rules.
 
+## Finite tests for all launch sizes
+
+Use Python 3.12 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/ring_interval_words.py
+python3 -B followups/moving-numbers/ring_interval_words_check.py
+python3 -B followups/moving-numbers/ring_observable_ideal.py
+python3 -B followups/moving-numbers/ring_observable_ideal_check.py
+python3 -B followups/moving-numbers/ring_table_equivalence.py
+python3 -B followups/moving-numbers/ring_table_equivalence_check.py
+python3 -B followups/moving-numbers/ring_common_gap.py
+python3 -B followups/moving-numbers/ring_common_gap_check.py
+python3 -B followups/moving-numbers/ring_unique_count.py
+python3 -B followups/moving-numbers/ring_unique_count_check.py
+python3 -B followups/moving-numbers/ring_late_moments.py
+python3 -B followups/moving-numbers/ring_late_moments_check.py
+python3 -B followups/moving-numbers/ring_timing_check.py
+python3 -B followups/moving-numbers/ring_timing_check_control.py
+```
+
+These check the timing coefficients against explicit histories, close the observable space in two ways, compare finite tables and test the sizes at which a distinction first appears. The general claims rely on the accompanying proofs. All inputs are synthetic.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

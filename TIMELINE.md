@@ -530,6 +530,10 @@ When each spectral test can choose a different calibration, a combined test matt
 
 In the ten-name family, [eight placements](followups/moving-numbers/RING_EIGHT_READINGS.md) plus ordinary count retain precisely the information available to [one fixed arithmetic](followups/moving-numbers/RING_FIXED_VIEW.md) shared across the different tables. Only count stays nonnegative on every name among real linear unital multiplicative readings.
 
+## 2 January 2027 · Is there a finite way to check every observation?
+
+For the specified finite associative tables, [two finite checks](followups/moving-numbers/RING_TABLE_EQUIVALENCE.md) decide equality of weight histories at all sizes. A [family with growing thresholds](followups/moving-numbers/RING_LATE_MOMENTS.md) shows why no fixed launch size works for every table. Separately, [a return to the identity](followups/moving-numbers/RING_UNIQUE_COUNT.md) characterizes when count is the only nonnegative real arithmetic reading.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
