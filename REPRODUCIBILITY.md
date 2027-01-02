@@ -1463,6 +1463,19 @@ python3 -B followups/moving-numbers/ring_stopping_control.py
 
 Check the two absolute probability laws, count thresholds, control scores and an exact matching mixture. Start from the repository root. The sample bounds are sufficient counts.
 
+## Hidden order and regrouping
+
+Use Python 3.12 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/ring_hidden_order.py
+python3 -B followups/moving-numbers/ring_hidden_order_check.py
+python3 -B followups/moving-numbers/ring_order_probe.py
+python3 -B followups/moving-numbers/ring_order_probe_check.py
+```
+
+Check all eight tables, then recover the three reversals independently from controlled contacts and check the two associative candidates on three rings.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).
