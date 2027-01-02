@@ -1561,6 +1561,23 @@ python3 -B followups/moving-numbers/ring_equality_check.py
 
 Vary the construction, check the multiplication in both coordinate systems, and verify the comparison and frequency bounds.
 
+## Finite observation grids and controlled products
+
+Use Python 3.12 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/ring_finite_grid.py
+python3 -B followups/moving-numbers/ring_finite_grid_check.py
+python3 -B followups/moving-numbers/ring_middle_stack.py
+python3 -B followups/moving-numbers/ring_middle_stack_check.py
+python3 -B followups/moving-numbers/ring_replacement.py
+python3 -B followups/moving-numbers/ring_replacement_check.py
+python3 -B followups/moving-numbers/ring_uniform_probe.py
+python3 -B followups/moving-numbers/ring_uniform_probe_check.py
+```
+
+Check the common recurrence and ordered stack counts. Compare fresh replacement against replacement before matching, then recover unknown tables in two settings.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

@@ -326,6 +326,10 @@ The [four-particle measurements](followups/moving-numbers/RING_FOUR_SIGNATURES.m
 
 The [family of tables](followups/moving-numbers/RING_SPLIT_PARAMETERS.md) has a free coefficient invisible to [every real linear arithmetic reading](followups/moving-numbers/RING_SCALAR_VIEWS.md). An [equality comparison](followups/moving-numbers/RING_EQUALITY.md) makes one of its effects measurable.
 
+## Can changing one step reveal a hidden rule?
+
+A [finite grid](followups/moving-numbers/RING_FINITE_GRID.md) can replace continuous observations under exact probabilities. [A middle stack](followups/moving-numbers/RING_MIDDLE_STACK.md) reveals tables with distinct donation patterns. If even these coincide, [uniform replacement](followups/moving-numbers/RING_REPLACEMENT.md) before checking for a match gives a [four-light recovery test](followups/moving-numbers/RING_UNIFORM_PROBE.md).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

@@ -62,6 +62,8 @@ Try one particular product many times. These are the expected counts per 240 dra
 
 **Can you tell when two outputs are the same kind?** With that extra ability you can sort them into piles without knowing their names. The middle pile changes size. [How to test it](followups/moving-numbers/RING_EQUALITY.md) · [Where the numbers come from](followups/moving-numbers/RING_SPLIT_PARAMETERS.md)
 
+What if we can only weigh them? [Occasionally substitute a random type](followups/moving-numbers/RING_REPLACEMENT.md) before checking which parent’s direction to keep. That change makes the split visible. [Four particles per launch](followups/moving-numbers/RING_UNIFORM_PROBE.md) suffice in this model given exact probabilities and control over the starting types and sites.
+
 ### When motion reveals the difference
 
 I’ve been trying to build a system where the same scale works for a whole calculation. In one [constructed table](followups/moving-numbers/THREE_READINGS.md), I and A weigh one each. B and C weigh two each. Adding packets adds their weights. Multiplying packets multiplies their weights. What can this scale tell me about the particles inside a packet?

@@ -502,6 +502,10 @@ Two chosen triples on six sites separate twelve rules at [one exact deadline](fo
 
 A [change of coordinates](followups/moving-numbers/RING_SPLIT_PARAMETERS.md) isolates two hidden directions. [All three real arithmetic readings](followups/moving-numbers/RING_SCALAR_VIEWS.md) lose them. [Comparing unnamed outputs](followups/moving-numbers/RING_EQUALITY.md) distinguishes a pair of tables even when the entire weight history cannot.
 
+## 2 January 2027 · Can changing one step reveal a hidden rule?
+
+A [controlled replacement](followups/moving-numbers/RING_REPLACEMENT.md) before choosing a heading turns a hidden split into a weight difference. [Four lights per launch](followups/moving-numbers/RING_UNIFORM_PROBE.md) and two settings identify any finite unordered single-light table given exact weight probabilities, chosen inputs, common positive retention and known rates. Always giving replacements fresh directions loses this effect.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
