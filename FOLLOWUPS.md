@@ -222,6 +222,10 @@ Compare [planned and arbitrary merges](followups/moving-numbers/UNSCHEDULED_SUMS
 
 Compare an [eventual decision](followups/moving-numbers/STEADY_DECISION.md) to a [first appearance](followups/moving-numbers/SAME_WEIGHT_FLAG.md). A [potential bound](followups/moving-numbers/SOURCE_GENERATION.md) prices the identity supply in the [two-copy reader](followups/moving-numbers/TWO_COPIES.md). [Replay the checks](REPRODUCIBILITY.md#eventual-decisions-and-the-two-copy-reader).
 
+## Can numbers share a reference without anybody naming the two hidden types?
+
+Try the [single-packet reference](followups/moving-numbers/SINGLE_OBSERVER.md), the [late delivery control](followups/moving-numbers/LATE_MATTER.md) and the [common reference](followups/moving-numbers/COMMON_REFERENCE.md). Which [predictions survive](followups/moving-numbers/RELATIVE_ARITHMETIC.md), how much does it cost to [restore lost signs](followups/moving-numbers/REFERENCE_COST.md), and what happens with [rare incorrect contacts](followups/moving-numbers/PIVOT_TIME.md)? [Replay the checks](REPRODUCIBILITY.md#a-sample-as-its-own-reference).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

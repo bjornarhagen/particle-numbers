@@ -1101,6 +1101,27 @@ python3 -B followups/moving-numbers/two_rooms.py
 
 Check competing exponential races, backwards and forwards reachability, the potential and the spatial two-copy construction.
 
+## A sample as its own reference
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/single_observer.py
+python3 -B followups/moving-numbers/blind_pivot.py
+python3 -B followups/moving-numbers/late_matter.py
+python3 -B followups/moving-numbers/missing_members.py
+python3 -B followups/moving-numbers/common_reference.py
+python3 -B followups/moving-numbers/common_schedule.py
+python3 -B followups/moving-numbers/relative_arithmetic.py
+python3 -B followups/moving-numbers/expression_signs.py
+python3 -B followups/moving-numbers/reference_cost.py
+python3 -B followups/moving-numbers/pool_orbits.py
+python3 -B followups/moving-numbers/pivot_time.py
+python3 -B followups/moving-numbers/rare_orders.py
+```
+
+Test reference choices and the protection against late arrivals. Compare shared and separate arithmetic predictions, recover signs and check rare delays by rational recursion.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

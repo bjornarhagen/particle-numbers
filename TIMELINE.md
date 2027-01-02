@@ -398,6 +398,10 @@ The [exact type count](followups/moving-numbers/EVEN_TARGETS.md) for two-to-one 
 
 A [two-copy design](followups/moving-numbers/TWO_COPIES.md) leaves four ordinary weights and a finish signal. It needs prepared samples and distinct outlets. A [single well-mixed vessel](followups/moving-numbers/SAME_WEIGHT_FLAG.md) loses the ability to delay a first flag until three identical deliveries.
 
+## 2 January 2027 · Can numbers share a reference without anybody naming the two hidden types?
+
+A [shared reference](followups/moving-numbers/COMMON_REFERENCE.md) leaves all inputs known up to one simultaneous exchange. [Relative arithmetic](followups/moving-numbers/RELATIVE_ARITHMETIC.md) explains why separate exchanges lose information. [Rare mistakes](followups/moving-numbers/PIVOT_TIME.md) can dominate mean completion times even as their probability goes to zero.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
