@@ -438,6 +438,10 @@ With [one reaction rate on a ring](followups/moving-numbers/RING_WALK.md), oppos
 
 A [finite clock setting](followups/moving-numbers/RING_FIXED.md) works with random sampling, with [substantial costs](followups/moving-numbers/RING_STOP.md). A [different preparation](followups/moving-numbers/RING_BIAS_SCALE.md) uses time-dependent data to infer both motion and counts.
 
+## 2 January 2027 · Can changing the launch reduce the number of trials?
+
+A [mirrored launch](followups/moving-numbers/RING_GAIN.md) gives a certified sample saving in one binary test without measuring either direction. A different [symmetric placement](followups/moving-numbers/RING_PLACE.md) can nearly erase the effect.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

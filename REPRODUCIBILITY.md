@@ -1291,6 +1291,19 @@ python3 -B followups/moving-numbers/ring_reflection.py
 
 Check exact finite probabilities, retention masks, sample bounds, calibration and common-reference arithmetic.
 
+## Costs of changing the launch
+
+Use Python 3.12 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/ring_place.py
+python3 -B followups/moving-numbers/ring_place_check.py
+python3 -B followups/moving-numbers/ring_gain.py
+python3 -B followups/moving-numbers/ring_gain_paths.py
+```
+
+Check placement comparisons, trial bounds and an independent sum over spatial paths.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

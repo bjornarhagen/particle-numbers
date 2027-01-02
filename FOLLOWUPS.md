@@ -262,6 +262,10 @@ Start with the [whole-packet contrasts](followups/moving-numbers/RING_PACKET.md)
 
 Check [finite costs](followups/moving-numbers/RING_STOP.md), [three frequencies](followups/moving-numbers/RING_THIN.md), [the fourth-power sampling bound](followups/moving-numbers/RING_PRICE.md) and [one common orientation](followups/moving-numbers/RING_FIXED.md). Compare [conditioning on an early loss](followups/moving-numbers/RING_RELAUNCH.md), [calibrating direction bias](followups/moving-numbers/RING_BIAS_SCALE.md) and [one input copy per trial](followups/moving-numbers/RING_STOCK.md).
 
+## Can changing the launch reduce the number of trials?
+
+Compare [all 25 placements](followups/moving-numbers/RING_PLACE.md) on five sites and [a guaranteed comparison](followups/moving-numbers/RING_GAIN.md) with uniform starts. The heavy direction need never be observed.
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental
