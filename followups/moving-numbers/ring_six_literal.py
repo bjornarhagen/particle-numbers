@@ -26,3 +26,9 @@ for n,v,k in [(5,1,1),(7,2,3)]:
     read.clear()
     block.clear()
 print("literal placement comparisons",checks)
+# The six-original example includes a disjoint three-plus-two term.
+block=expansion(13)
+z=diff(block("IAABBC",4),block("IIIBBC",4))
+assert z[3]==light(13,3,2)/13**3
+block.clear()
+print("six-particle light exception at 13 sites",z[3])

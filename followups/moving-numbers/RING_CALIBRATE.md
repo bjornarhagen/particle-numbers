@@ -25,7 +25,7 @@ The ratio R₃²/M₂³ increases strictly with n. Differentiating gives the sig
 
 Each visible pair contributes κ when together. A visible event removes one light and leaves the other totals unchanged. At its site the number of visible pairs falls by l+h−1. A hidden heavy event adds two lights and removes one heavy, raising that number by l+2h−1. Conditional on an initial pair meeting, every other particle independently joins with probability 1/n. Averaging the two increments gives M₂. An initial hop contributes zero by stationarity of the placement. After an initial visible event the new locations are independent uniform again, which gives R₂ by counting the remaining visible pairs.
 
-From only heavies, two losses in three events require a hidden contact followed by two visible ones. Conditional on the first reaction, let X be the number of the u other heavies at the site, binomial with probability 1/n. There are 3+2X visible pairs there, and 1+X after one visible contact. Taking the expectation of their product and multiplying by pBκ² gives R₃.
+From only heavies, two losses in three events require a hidden contact followed by two visible ones. For the leading coefficient, condition on a specified initial contact in an infinitesimal interval at launch. Let X be the number of the u other heavies at the site, binomial with probability 1/n. There are 3+2X visible pairs there, and 1+X after one visible contact. Taking the expectation of their product and multiplying by pBκ² gives R₃.
 
 ## Recover the motion
 
