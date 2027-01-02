@@ -346,6 +346,10 @@ Start with the [infrared predictions](followups/spectra/OPTICAL_INFRARED.md) and
 
 [All four-particle starts](followups/moving-numbers/RING_ALL_PREPARATIONS.md) obey an information bound when replacement is uniform. The [known-reference test](followups/moving-numbers/RING_NAMED_PROBE.md) uses a forced name and controlled headings. [Copying a parent by role](followups/moving-numbers/RING_ANONYMOUS_PROBE.md) can also expose agreement between unnamed products. The protocols include their preparation costs.
 
+## Do all the measurements use the same explanation?
+
+A [known set of six positions](followups/spectra/OPTICAL_JOINT.md) lets us test flexibility in the calibration. [One additional branch](followups/spectra/OPTICAL_RECTANGLE.md) illustrates a mistaken double count. The [cycle test](followups/spectra/OPTICAL_NETWORK.md) checks one joint assignment of differences. Separately, [identical spectra can have opposite responses](followups/spectra/OPTICAL_RESPONSE.md), even after [finitely many observations](followups/spectra/OPTICAL_LIMITS.md) in a sufficiently flexible model.
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

@@ -1644,6 +1644,25 @@ python3 -B followups/moving-numbers/ring_anonymous_probe_check.py
 
 These check the four-particle lower bounds, the two sides of the fixed launch count, the motion error bound and the anonymous comparison. All are model calculations.
 
+## Joint fits and response controls
+
+Use Python 3.12 with assertions enabled.
+
+```sh
+python3 -B followups/spectra/optical_response.py
+python3 -B followups/spectra/optical_response_check.py
+python3 -B followups/spectra/optical_limits.py
+python3 -B followups/spectra/optical_limits_check.py
+python3 -B followups/spectra/optical_joint.py
+python3 -B followups/spectra/optical_joint_check.py
+python3 -B followups/spectra/optical_rectangle.py
+python3 -B followups/spectra/optical_rectangle_check.py
+python3 -B followups/spectra/optical_network.py
+python3 -B followups/spectra/optical_network_check.py
+```
+
+The joint calibration pair also accepts the two [observational files](followups/spectra/OPTICAL_PREDICTION.md) separately with `--fits` on binary standard input. The response and network checks are artificial examples.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

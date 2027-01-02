@@ -522,6 +522,10 @@ For [ten named types](followups/moving-numbers/RING_POSITIVE.md), every nonunit 
 
 A [known output and two references](followups/moving-numbers/RING_NAMED_PROBE.md) let a weight test separate the two five-type rules in exactly 2,386 launches under a specified protocol. [Uniform replacement](followups/moving-numbers/RING_ALL_PREPARATIONS.md) has much higher necessary counts. These controls cost different resources.
 
+## 2 January 2027 · Do all the measurements use the same explanation?
+
+When each spectral test can choose a different calibration, a combined test matters. [One map for six features](followups/spectra/OPTICAL_JOINT.md) still admits the two comparison exponents. [Overlapping transitions](followups/spectra/OPTICAL_RECTANGLE.md) reveal a different failure if a shared reading gets adjusted twice.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
