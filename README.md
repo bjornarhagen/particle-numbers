@@ -49,6 +49,21 @@ The dots trace 100 arrow tips from [a single instant](experiments/93-shadows/REA
 
 **2 January 2027 · Ongoing experiments**
 
+### What if the two shadows never change?
+
+Imagine five kinds of particle that each weigh one. In [two different multiplication tables](followups/moving-numbers/RING_HIDDEN_FAMILY.md), even watching the weight throughout every collision gives exactly the same probabilities. This holds for any number of particles. Both tables obey regrouping in distribution. [Every real-valued linear reading that preserves the unit and multiplication](followups/moving-numbers/RING_SCALAR_VIEWS.md) misses the difference too.
+
+Try one particular product many times. These are the expected counts per 240 draws.
+
+| Rule | E | X₊ | X₋ | Y₊ | Y₋ |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| First | 34 | **42** | **42** | 61 | 61 |
+| Second | 34 | **30** | **54** | 61 | 61 |
+
+**Can you tell when two outputs are the same kind?** With that extra ability you can sort them into piles without knowing their names. The middle pile changes size. [How to test it](followups/moving-numbers/RING_EQUALITY.md) · [Where the numbers come from](followups/moving-numbers/RING_SPLIT_PARAMETERS.md)
+
+### When motion reveals the difference
+
 I’ve been trying to build a system where the same scale works for a whole calculation. In one [constructed table](followups/moving-numbers/THREE_READINGS.md), I and A weigh one each. B and C weigh two each. Adding packets adds their weights. Multiplying packets multiplies their weights. What can this scale tell me about the particles inside a packet?
 
 Take three copies of a single unknown light particle, either I or A. Start them at sites 0, 4 and 16 on a 32-site ring. Each picks its own direction by a fair coin toss and keeps moving. When two meet, II and AA both produce I. In the II case the survivor keeps one parent's direction. In the AA case it picks a fresh direction. A third particle can turn that hidden difference into another collision.

@@ -498,6 +498,10 @@ Two chosen triples on six sites separate twelve rules at [one exact deadline](fo
 
 [Five light types](followups/moving-numbers/RING_HIDDEN_FAMILY.md) suffice for distinct commutative associative stochastic tables with the same identity and identical weight histories at every packet size. Four types cannot do that under these controls. Conversely, [two unit spectators](followups/moving-numbers/RING_UNIT_RETURN.md) can reveal the table when its unit-return matrix is invertible.
 
+## 2 January 2027 · What if every real arithmetic view misses the same difference?
+
+A [change of coordinates](followups/moving-numbers/RING_SPLIT_PARAMETERS.md) isolates two hidden directions. [All three real arithmetic readings](followups/moving-numbers/RING_SCALAR_VIEWS.md) lose them. [Comparing unnamed outputs](followups/moving-numbers/RING_EQUALITY.md) distinguishes a pair of tables even when the entire weight history cannot.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

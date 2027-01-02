@@ -322,6 +322,10 @@ A [merger count](followups/moving-numbers/RING_MERGER_TREE.md) gives the first p
 
 The [four-particle measurements](followups/moving-numbers/RING_FOUR_SIGNATURES.md) give a sharp [five-type ambiguity](followups/moving-numbers/RING_HIDDEN_FAMILY.md). A [stack and two units](followups/moving-numbers/RING_UNIT_RETURN.md) recover a table with invertible unit-return matrix. [One clock versus two](followups/moving-numbers/RING_TWO_CLOCKS_TABLE.md) shows why five particles can be necessary. [Four sites](followups/moving-numbers/RING_ORDERED_STACK.md) let the test drop the associativity premise.
 
+## What if every real arithmetic view misses the same difference?
+
+The [family of tables](followups/moving-numbers/RING_SPLIT_PARAMETERS.md) has a free coefficient invisible to [every real linear arithmetic reading](followups/moving-numbers/RING_SCALAR_VIEWS.md). An [equality comparison](followups/moving-numbers/RING_EQUALITY.md) makes one of its effects measurable.
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental
