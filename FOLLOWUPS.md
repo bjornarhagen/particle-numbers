@@ -214,6 +214,10 @@ Compare the [effect of recording the preparation](followups/moving-numbers/PREPA
 
 Compare [the input contract](followups/moving-numbers/FINISH_CONTRACT.md) and [the reference condition](followups/moving-numbers/REFERENCE_ORDER.md). [Blank slots](followups/moving-numbers/BLANK_STOCK.md) let a bounded experiment use [a binary merge detector](followups/moving-numbers/MERGE_DETECTOR.md). The [threshold test](followups/moving-numbers/SIGNAL_COST.md) explains the species count under a narrower interface. [Replay the checks](REPRODUCIBILITY.md#completion-controls).
 
+## How much does freedom to choose the next collision cost?
+
+Compare [planned and arbitrary merges](followups/moving-numbers/UNSCHEDULED_SUMS.md), the [all-size proof](followups/moving-numbers/EVEN_TARGETS.md), the [preparation cost](followups/moving-numbers/HEAVY_LIGHT.md) and the [complete readout](followups/moving-numbers/STOP_INSIDE.md). [Replay the checks](REPRODUCIBILITY.md#arbitrary-merge-order-and-an-internal-finish-signal).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental
