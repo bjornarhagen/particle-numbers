@@ -64,7 +64,17 @@ The [wave clock](followups/wave-clock/) includes AI-assisted arguments and Pytho
 
 ## Data omissions
 
-NIST’s [Standard Reference Data policy](https://www.nist.gov/srd/public-law) reserves rights in SRD and requires permission for reproduction. This project has no such permission on record. See the [Handbook of Basic Atomic Spectroscopic Data, SRD 108](https://www.nist.gov/pml/handbook-basic-atomic-spectroscopic-data) by J. E. Sansonetti and W. C. Martin and the [Atomic Spectra Database, SRD 78](https://www.nist.gov/pml/atomic-spectra-database) by the NIST ASD team. Consult the source terms before obtaining or using data. A link here grants no rights in the linked material.
+**Can I check these measurements myself?** NIST lists the Handbook and the Atomic Spectra Database (ASD) among its [free reference data products](https://www.nist.gov/srd/free-srd). Its [ASD instructions](https://physics.nist.gov/PhysRefData/ASD/Html/help.html) explain how to save a query result for local analysis. The [Handbook instructions](https://www.nist.gov/pml/handbook-basic-atomic-spectroscopic-data-download-electronic-book-files) describe downloading a copy for an eBook reader.
+
+**Why are the tables missing here?** NIST’s [Standard Reference Data policy](https://www.nist.gov/srd/public-law) requires prior permission for reproduction, storage in a retrieval system and transmission. This project has no permission on record to republish the tables. Follow the terms for the specific product and use. The project license cannot grant rights to the source data.
+
+**What did the project choose to omit?** We also withheld code with embedded values, check fixtures, conversions and dependent numerical comparisons. Some would let readers reconstruct individual source entries. Others would leave results that readers could not check against the same inputs here. That is our publication choice. It does not imply that every independent calculation or conclusion requires permission.
+
+The original comparisons drew on three references.
+
+* J. E. Sansonetti and W. C. Martin, [Handbook of Basic Atomic Spectroscopic Data, SRD 108](https://www.nist.gov/pml/handbook-basic-atomic-spectroscopic-data).
+* A. Kramida, Yu. Ralchenko, J. Reader and the NIST ASD Team, [Atomic Spectra Database, SRD 78](https://www.nist.gov/pml/atomic-spectra-database). For a new comparison, record the version and access date as in the [ASD citation guidance](https://physics.nist.gov/PhysRefData/ASD/Html/verhist.shtml), plus the query, units and filters.
+* S. Kotochigova and colleagues, [Atomic Reference Data for Electronic Structure Calculations, SRD 141](https://www.nist.gov/pml/atomic-reference-data-electronic-structure-calculations). The electronic configurations used in study 141 come from this separate reference. The two numbering systems are independent.
 
 | Study | What this edition leaves out |
 | --- | --- |
@@ -73,6 +83,6 @@ NIST’s [Standard Reference Data policy](https://www.nist.gov/srd/public-law) r
 | [164](experiments/164-spin/) | Handbook level comparisons, including silicon and sulfur. The scalar, spinor and exchange calculations remain. |
 | [215](experiments/215-levels/), [219](experiments/219-lande/), [220](experiments/220-tellurium/), [223](experiments/223-joint/) | The Handbook fits and the dependent tellurium magnetic, sensitivity and joint comparisons, including ASD factors and compositions. |
 
-The omissions cover embedded values, check fixtures, tables and related numerical prose. Study notes point to the relevant source tables and query fields. Only the retained calculations are runnable. Other references to NIST explanations, such as selection rules, are citations to methods.
+**What can I run?** Studies 62, 64, 215, 219, 220 and 223 retain notes and references only. Studies 141 and 164 include runnable model calculations and their checks. Neither reproduces the original measurement comparison. The [replay guide](REPRODUCIBILITY.md#check-the-saved-results) explains the 671 studies with checks. Other references to NIST explanations, such as selection rules, are citations to methods.
 
 The original color comparison used CIE (2019), [*Colour-matching functions of CIE 1931 standard colorimetric observer*](https://doi.org/10.25039/CIE.DS.xvudnb9b), International Commission on Illumination, Vienna. Its [metadata](https://files.cie.co.at/Publications-datasets/CIE_xyz_1931_2deg.csv_metadata.json) specify [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The transcription consulted was [Colour’s color-matching functions](https://github.com/colour-science/colour/blob/develop/colour/colorimetry/datasets/cmfs.py), copyright 2013 Colour Developers, [BSD three-clause license](https://github.com/colour-science/colour/blob/develop/LICENSE). Neither source’s code, observer samples nor their mixture tables are distributed here.
