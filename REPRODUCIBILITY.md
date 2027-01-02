@@ -1122,6 +1122,21 @@ python3 -B followups/moving-numbers/rare_orders.py
 
 Test reference choices and the protection against late arrivals. Compare shared and separate arithmetic predictions, recover signs and check rare delays by rational recursion.
 
+## The effect of layout on completion
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/collector_time.py
+python3 -B followups/moving-numbers/gate_geometry.py
+python3 -B followups/moving-numbers/order_time.py
+python3 -B followups/moving-numbers/direct_tree.py
+python3 -B followups/moving-numbers/time_signature.py
+python3 -B followups/moving-numbers/series_control.py
+```
+
+Compare the pooled model to square trees, test the distribution recurrence against gate races, and verify the small-time coefficients with rational arithmetic.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

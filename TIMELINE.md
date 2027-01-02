@@ -402,6 +402,10 @@ A [two-copy design](followups/moving-numbers/TWO_COPIES.md) leaves four ordinary
 
 A [shared reference](followups/moving-numbers/COMMON_REFERENCE.md) leaves all inputs known up to one simultaneous exchange. [Relative arithmetic](followups/moving-numbers/RELATIVE_ARITHMETIC.md) explains why separate exchanges lose information. [Rare mistakes](followups/moving-numbers/PIVOT_TIME.md) can dominate mean completion times even as their probability goes to zero.
 
+## 2 January 2027 · Can equal answers take measurably different times?
+
+A [tree arrangement theorem](followups/moving-numbers/ORDER_TIME.md) orders the finish-time distributions for the same collection of particles. Exact [series coefficients](followups/moving-numbers/TIME_SIGNATURE.md) distinguish layouts up to sibling exchanges through 32 slots.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
