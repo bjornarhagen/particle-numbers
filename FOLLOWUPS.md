@@ -210,6 +210,10 @@ Compare [event reporting](followups/moving-numbers/EVENT_PULSES.md), [the second
 
 Compare the [effect of recording the preparation](followups/moving-numbers/PREPARATION_PULSES.md) with a [smaller starting population by weight](followups/moving-numbers/SAMPLE_COST.md). [Replay the checks](REPRODUCIBILITY.md#preparation-visibility-and-cost).
 
+## Can a particle announce that the reading is complete?
+
+Compare [the input contract](followups/moving-numbers/FINISH_CONTRACT.md) and [the reference condition](followups/moving-numbers/REFERENCE_ORDER.md). [Blank slots](followups/moving-numbers/BLANK_STOCK.md) let a bounded experiment use [a binary merge detector](followups/moving-numbers/MERGE_DETECTOR.md). The [threshold test](followups/moving-numbers/SIGNAL_COST.md) explains the species count under a narrower interface. [Replay the checks](REPRODUCIBILITY.md#completion-controls).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

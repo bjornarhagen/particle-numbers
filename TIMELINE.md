@@ -386,6 +386,10 @@ The [positive reading](followups/moving-numbers/SCALAR_IDENTIFICATION.md) is the
 
 A review exposed an important assumption. [Counting preparation contacts](followups/moving-numbers/PREPARATION_PULSES.md) supplies population information before the observation even starts. A [lower-weight design](followups/moving-numbers/SAMPLE_COST.md) keeps the positive sensor and changes two chamber rules.
 
+## 2 January 2027 · Can a particle announce that the reading is complete?
+
+[Two inputs](followups/moving-numbers/FINISH_CONTRACT.md) already show why a maximum size is insufficient. [Saving empty slots](followups/moving-numbers/BLANK_STOCK.md) gives a replacement for the launch measurement. [Pairwise merges](followups/moving-numbers/MERGE_DETECTOR.md) convert credits into a positive flag.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

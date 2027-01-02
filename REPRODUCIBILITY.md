@@ -1048,6 +1048,25 @@ python3 -B followups/moving-numbers/sample_states.py
 
 The controls include pulse-only reconstruction and all intermediate weight combinations on small samples.
 
+## Completion controls
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/finish_contract.py
+python3 -B followups/moving-numbers/finish_prefix.py
+python3 -B followups/moving-numbers/reference_order.py
+python3 -B followups/moving-numbers/reference_oracle.py
+python3 -B followups/moving-numbers/blank_stock.py
+python3 -B followups/moving-numbers/blank_prefixes.py
+python3 -B followups/moving-numbers/merge_detector.py
+python3 -B followups/moving-numbers/merge_schedules.py
+python3 -B followups/moving-numbers/signal_cost.py
+python3 -B followups/moving-numbers/signal_orders.py
+```
+
+The programs check prefix inclusion, references, two choices of slot credits, carry orders, missing inputs and a unary threshold construction.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).
