@@ -458,6 +458,10 @@ A [parity bit](followups/moving-numbers/RING_XOR.md) weighs one either way. It c
 
 Fair persistent motion still carries information if a matching product retains a heading. BB and BC have the same weight law. IBB and IBC differ at [order five](followups/moving-numbers/RING_MEMORY.md). Using [two copies and a light](followups/moving-numbers/RING_LIGHT_ONLY.md), joint comparisons recover the arithmetic up to one common renaming. With [two identical heavy references](followups/moving-numbers/RING_TRIPLE_STOCK.md), three copies recover the labelled counts. These are distribution results. A [specific finite test](followups/moving-numbers/RING_FINITE_MEMORY.md) needs billions of samples.
 
+## 2 January 2027 · Can launch randomness protect a measurement?
+
+A [random launch](followups/moving-numbers/RING_BLEND.md) tolerates unknown and varying placement errors under a specified independent one-step model. At clock rate one the sufficient count drops below the uniform-start lower bound. [Arbitrary independent displacement](followups/moving-numbers/RING_FOURIER.md) can erase any launch advantage.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

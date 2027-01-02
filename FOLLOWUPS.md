@@ -282,6 +282,10 @@ Try [sharper statistical bounds](followups/moving-numbers/RING_AFFINITY.md), [tw
 
 Compare [fresh and retained headings](followups/moving-numbers/RING_HEADINGS.md), the [third particle](followups/moving-numbers/RING_MEMORY.md), [two preparations](followups/moving-numbers/RING_PROBES.md), and [independent refreshes](followups/moving-numbers/RING_REFRESH.md). A [single preparation](followups/moving-numbers/RING_TRIPLE_STOCK.md) gives sharp copy and stock requirements within a specified family. [A light alone as stock](followups/moving-numbers/RING_LIGHT_ONLY.md) suffices for joint arithmetic with additional comparisons. A [finite signal](followups/moving-numbers/RING_FINITE_MEMORY.md) exposes the sampling cost.
 
+## Can launch randomness protect a measurement?
+
+A [recorded assignment](followups/moving-numbers/RING_SWAP.md) supplies a control. A [fixed-placement grid](followups/moving-numbers/RING_GRID.md) and [randomized placement](followups/moving-numbers/RING_BLEND.md) give different guarantees. A [single-frequency design](followups/moving-numbers/RING_FOURIER.md) handles independent shifts of arbitrary common law.
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental
