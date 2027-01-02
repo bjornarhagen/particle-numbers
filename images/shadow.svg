@@ -101,7 +101,7 @@
 <circle cx="800" cy="278" r="10" fill="#0b1629" />
 <circle cx="800" cy="278" r="8" fill="#ffce5a" />
 <circle cx="798" cy="275.6" r="2.8" fill="#fff" opacity=".42"/>
-<text x="800" y="259" text-anchor="middle" font-size="30" fill="#ffce5a" font-weight="700" stroke="#0b1629" stroke-width="7" paint-order="stroke">1</text>
+<text x="800" y="259" text-anchor="middle" font-size="30" fill="#ffce5a" font-weight="700">1</text>
 <circle cx="800" cy="388" r="35" fill="#41eed5" opacity=".05"/>
 <circle cx="800" cy="388" r="19" fill="#41eed5" opacity=".13"/>
 <circle cx="800" cy="388" r="12" fill="#0b1629" />
@@ -120,7 +120,7 @@
 <circle cx="910" cy="278" r="10" fill="#0b1629" />
 <circle cx="910" cy="278" r="8" fill="#ffce5a" />
 <circle cx="908" cy="275.6" r="2.8" fill="#fff" opacity=".42"/>
-<text x="910" y="259" text-anchor="middle" font-size="30" fill="#ffce5a" font-weight="700" stroke="#0b1629" stroke-width="7" paint-order="stroke">3</text>
+<text x="910" y="259" text-anchor="middle" font-size="30" fill="#ffce5a" font-weight="700">3</text>
 <circle cx="910" cy="388" r="35" fill="#b79aff" opacity=".05"/>
 <circle cx="910" cy="388" r="19" fill="#b79aff" opacity=".13"/>
 <circle cx="910" cy="388" r="12" fill="#0b1629" />
