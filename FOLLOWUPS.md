@@ -350,6 +350,10 @@ Start with the [infrared predictions](followups/spectra/OPTICAL_INFRARED.md) and
 
 A [known set of six positions](followups/spectra/OPTICAL_JOINT.md) lets us test flexibility in the calibration. [One additional branch](followups/spectra/OPTICAL_RECTANGLE.md) illustrates a mistaken double count. The [cycle test](followups/spectra/OPTICAL_NETWORK.md) checks one joint assignment of differences. Separately, [identical spectra can have opposite responses](followups/spectra/OPTICAL_RESPONSE.md), even after [finitely many observations](followups/spectra/OPTICAL_LIMITS.md) in a sufficiently flexible model.
 
+## Can we calculate with exactly what a weight sees?
+
+[One rule for the whole family](followups/moving-numbers/RING_FIXED_VIEW.md) matches [eight weight readings](followups/moving-numbers/RING_EIGHT_READINGS.md) plus count. A [quadratic reading](followups/moving-numbers/RING_QUADRATIC_VIEW.md) can carry a direction that ordinary finite Taylor expansions must lose. A proposed combined test failed, leading to [two finite comparisons](followups/moving-numbers/RING_FINITE_MIXTURES.md) with different controls.
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

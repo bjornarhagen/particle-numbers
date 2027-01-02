@@ -68,6 +68,8 @@ Four per launch can still mean a lot of particles. With a 50% replacement rate a
 
 Do the tables need impossible outcomes to hide a difference? If every pair apart from the unit can produce every name, [five types](followups/moving-numbers/RING_POSITIVE_FIVE.md) and [six types](followups/moving-numbers/RING_POSITIVE_SIX.md) can be told apart. With [ten types](followups/moving-numbers/RING_POSITIVE.md), the difference can stay hidden forever.
 
+The ten-type example also gives an answer to the opening question. [Eight weight tests](followups/moving-numbers/RING_EIGHT_READINGS.md) recover everything observable about an unknown mixture. Together with count, those eight results support [one arithmetic rule](followups/moving-numbers/RING_FIXED_VIEW.md) across the whole family. Only count gives a nonnegative real number on every type while preserving addition, multiplication and the unit.
+
 ### When motion reveals the difference
 
 I’ve been trying to build a system where the same scale works for a whole calculation. In one [constructed table](followups/moving-numbers/THREE_READINGS.md), I and A weigh one each. B and C weigh two each. Adding packets adds their weights. Multiplying packets multiplies their weights. What can this scale tell me about the particles inside a packet?

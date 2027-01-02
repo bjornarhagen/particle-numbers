@@ -526,6 +526,10 @@ A [known output and two references](followups/moving-numbers/RING_NAMED_PROBE.md
 
 When each spectral test can choose a different calibration, a combined test matters. [One map for six features](followups/spectra/OPTICAL_JOINT.md) still admits the two comparison exponents. [Overlapping transitions](followups/spectra/OPTICAL_RECTANGLE.md) reveal a different failure if a shared reading gets adjusted twice.
 
+## 2 January 2027 · Can we calculate with exactly what a weight sees?
+
+In the ten-name family, [eight placements](followups/moving-numbers/RING_EIGHT_READINGS.md) plus ordinary count retain precisely the information available to [one fixed arithmetic](followups/moving-numbers/RING_FIXED_VIEW.md) shared across the different tables. Only count stays nonnegative on every name among real linear unital multiplicative readings.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

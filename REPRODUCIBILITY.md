@@ -1663,6 +1663,23 @@ python3 -B followups/spectra/optical_network_check.py
 
 The joint calibration pair also accepts the two [observational files](followups/spectra/OPTICAL_PREDICTION.md) separately with `--fits` on binary standard input. The response and network checks are artificial examples.
 
+## Fixed readings of the ten-name table
+
+Use Python 3.12 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/ring_eight_readings.py
+python3 -B followups/moving-numbers/ring_eight_readings_check.py
+python3 -B followups/moving-numbers/ring_quadratic_view.py
+python3 -B followups/moving-numbers/ring_quadratic_view_check.py
+python3 -B followups/moving-numbers/ring_fixed_view.py
+python3 -B followups/moving-numbers/ring_fixed_view_check.py
+python3 -B followups/moving-numbers/ring_finite_mixtures.py
+python3 -B followups/moving-numbers/ring_finite_mixtures_check.py
+```
+
+The checks include exact rank and reconstruction, shortest histories, arithmetic in the common quotient and finite decision bounds. These results apply to formal mixtures and the stated preparation rules.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).
