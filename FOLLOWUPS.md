@@ -378,6 +378,10 @@ The [exact criterion](followups/moving-numbers/RING_UNIQUE_COUNT.md) needs only 
 
 Compare a [square-grid gas](followups/moving-numbers/RING_LATTICE_STATE.md) with its [three-axis versions](followups/moving-numbers/RING_LATTICE_AXES.md). Two rules that coincide on a square need different information on a cube. In the eight-name arithmetic the [input clock](followups/moving-numbers/RING_INPUT_CLOCK.md) can preserve or erase a distinction between repeating and alternating signs. A [finite one-bit test](followups/moving-numbers/RING_INPUT_DEADLINE.md) measures it at a cost. In the separate delayed example the [timing plot](followups/moving-numbers/RING_DEADLINE_PLOT.md) shows a sign reversal.
 
+## Can the scale recover the numbers directly?
+
+The [decoder](followups/moving-numbers/RING_COUNT_DECODER.md) uses the small packet readings to select the remaining five-particle settings. An [end-to-end check](followups/moving-numbers/RING_COUNT_BLIND.md) starts with enumerated weight histories and recovers both fractional readings without giving the decoding routine the product table.
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

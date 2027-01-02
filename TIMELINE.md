@@ -562,6 +562,10 @@ An online proposal about waves from head-on collisions prompted a [square-lattic
 
 A separate test used the complex component of the eight-name arithmetic. [Two contacts](followups/moving-numbers/RING_INPUT_CLOCK.md) carry a memory of input correlations. A random choice of one or three contacts erases that difference at the same mean count. We checked the [cost of a single late weight bit](followups/moving-numbers/RING_INPUT_DEADLINE.md). These are constructed classical models. We have no evidence here for a microscopic theory of light.
 
+## 2 January · Can we actually extract the arithmetic?
+
+The five-particle bound originally compared possible tables. The next step was to [recover the readings directly](followups/moving-numbers/RING_COUNT_DECODER.md) from the measured coefficients. The ten-name example used three five-particle settings with randomized inputs after the smaller tests. A [separate check](followups/moving-numbers/RING_COUNT_BLIND.md) enumerated the shortest weight histories and recovered the fractional values. The final eigenvector calculation is numerical and the input coefficients were exact. The next question is how to handle noisy estimates.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

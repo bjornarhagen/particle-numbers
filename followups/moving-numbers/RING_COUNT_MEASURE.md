@@ -6,6 +6,8 @@ Experimental proof · [Which counts exist?](RING_COUNT_COMPONENTS.md) · [Weight
 
 Use finite associative commutative stochastic products with the same unit E. Assume the original motion, controlled labels, independent fair headings, known positive retention ρ and rates, sufficiently large rings and exact laws. A reading is unital, linear and multiplicative on distributions. We do not assume it is positive on every name.
 
+For a [direct recovery procedure](RING_COUNT_DECODER.md) the observer does not need to know either candidate table.
+
 ## One calibration per character
 
 Fix the first table and a reading c with positive support S, terminal group C and normalized positive vector v on C as in the linked classification. Extend v by zero elsewhere. Pick a in C. Write qᵃ(i) = ρ Dᵃᵢ for the probability that a supplies the heading against i. This row vanishes outside S since a product involving an outside name cannot return to S.

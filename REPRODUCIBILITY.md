@@ -1784,6 +1784,17 @@ python3 -B followups/moving-numbers/ring_deadline_plot.py
 python3 -B followups/moving-numbers/ring_deadline_plot_check.py
 ```
 
+## Reconstruct the readings from controlled placements
+
+Run these from the project root with Python 3.12 and assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/ring_count_decoder.py
+python3 -B followups/moving-numbers/ring_count_decoder_check.py
+python3 -B followups/moving-numbers/ring_count_blind.py
+python3 -B followups/moving-numbers/ring_count_blind_check.py
+```
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).
