@@ -1614,6 +1614,21 @@ python3 -B followups/spectra/optical_splits_check.py
 
 These commands use synthetic examples. To repeat the observations, obtain the exact CALSPEC inputs in [the visible study](followups/spectra/OPTICAL_PREDICTION.md). Supply one file at a time on standard input with `--fits` to optical_prediction, optical_flanks, optical_conditioning, optical_infrared and optical_splits. The prediction and infrared controls also accept the files. The programs make no network requests.
 
+## Every nonunit pair has full support
+
+Use Python 3.12 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/ring_positive.py
+python3 -B followups/moving-numbers/ring_positive_check.py
+python3 -B followups/moving-numbers/ring_positive_five.py
+python3 -B followups/moving-numbers/ring_positive_five_check.py
+python3 -B followups/moving-numbers/ring_positive_six.py
+python3 -B followups/moving-numbers/ring_positive_six_check.py
+```
+
+The first two programs verify the ten-name tables and every projected heading branch. The others illustrate the algebraic exclusions and check stack coefficients. The universal arguments are in the reports.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

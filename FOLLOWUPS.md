@@ -338,6 +338,10 @@ In the [replacement cost calculation](followups/moving-numbers/RING_DONATION_COS
 
 Start with the [infrared predictions](followups/spectra/OPTICAL_INFRARED.md) and the [alternative still allowed by the measurements](followups/spectra/OPTICAL_SPLITS.md). The [difference rule](followups/spectra/OPTICAL_CLOSURE.md) needs no fitted exponent. The [visible comparison](followups/spectra/OPTICAL_PREDICTION.md) uses [ideal hydrogen ratios](followups/spectra/OPTICAL_RATIOS.md) and [can fail when the selection changes](followups/spectra/OPTICAL_FLANKS.md). Four labels [remove a calibration ambiguity](followups/spectra/OPTICAL_CALIBRATION.md), with [poor sensitivity in the measured sample](followups/spectra/OPTICAL_CONDITIONING.md).
 
+## Can a hidden rule survive when every outcome is possible?
+
+[Ten names suffice](followups/moving-numbers/RING_POSITIVE.md) for two strictly positive stochastic tables with indistinguishable weight histories. They differ even after a linear change of coordinates. In contrast, the [five-name proof](followups/moving-numbers/RING_POSITIVE_FIVE.md) and [six-name proof](followups/moving-numbers/RING_POSITIVE_SIX.md) show how small supports force a detectable response. The minimum under this positivity condition remains open.
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

@@ -66,6 +66,8 @@ What if we can only weigh them? [Occasionally substitute a random type](followup
 
 Four per launch can still mean a lot of particles. With a 50% replacement rate and full memory, [one test of these two tables](followups/moving-numbers/RING_DONATION_COST.md) needs at least **388,341 launches** to keep each error below 1%.
 
+Do the tables need impossible outcomes to hide a difference? If every pair apart from the unit can produce every name, [five types](followups/moving-numbers/RING_POSITIVE_FIVE.md) and [six types](followups/moving-numbers/RING_POSITIVE_SIX.md) can be told apart. With [ten types](followups/moving-numbers/RING_POSITIVE.md), the difference can stay hidden forever.
+
 ### When motion reveals the difference
 
 I’ve been trying to build a system where the same scale works for a whole calculation. In one [constructed table](followups/moving-numbers/THREE_READINGS.md), I and A weigh one each. B and C weigh two each. Adding packets adds their weights. Multiplying packets multiplies their weights. What can this scale tell me about the particles inside a packet?

@@ -514,6 +514,10 @@ For one [four-particle test](followups/moving-numbers/RING_DONATION_COST.md) of 
 
 Three visible positions predicted [two infrared positions](followups/spectra/OPTICAL_INFRARED.md) on each of two stars. A [constructed rival](followups/spectra/OPTICAL_CLOSURE.md) fits the first view and fails the second. The successful prediction comes from established spectroscopy. The example shows how to design a test that can distinguish proposed explanations.
 
+## 2 January 2027 · Can a hidden rule survive when every outcome is possible?
+
+For [ten named types](followups/moving-numbers/RING_POSITIVE.md), every nonunit pair gives positive probability to every result, yet two genuinely different algebras can have identical weight histories. With the same controls, the [five-name](followups/moving-numbers/RING_POSITIVE_FIVE.md) and [six-name](followups/moving-numbers/RING_POSITIVE_SIX.md) proofs rule out that behavior.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
