@@ -266,6 +266,10 @@ Check [finite costs](followups/moving-numbers/RING_STOP.md), [three frequencies]
 
 Compare [all 25 placements](followups/moving-numbers/RING_PLACE.md) on five sites and [a guaranteed comparison](followups/moving-numbers/RING_GAIN.md) with uniform starts. The heavy direction need never be observed.
 
+## What if the starting sites are a little off?
+
+Hold the mirrored launch fixed and [move each particle by mistake](followups/moving-numbers/RING_JITTER.md). Compare with a common shift and independent uniform starts.
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

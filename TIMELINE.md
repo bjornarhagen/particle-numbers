@@ -442,6 +442,10 @@ A [finite clock setting](followups/moving-numbers/RING_FIXED.md) works with rand
 
 A [mirrored launch](followups/moving-numbers/RING_GAIN.md) gives a certified sample saving in one binary test without measuring either direction. A different [symmetric placement](followups/moving-numbers/RING_PLACE.md) can nearly erase the effect.
 
+## 2 January 2027 · What if the starting sites are a little off?
+
+With [independent one-site errors](followups/moving-numbers/RING_JITTER.md), a selected mirrored placement still certifies a sample saving at the five error levels tested.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
