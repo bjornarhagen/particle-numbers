@@ -1251,6 +1251,23 @@ python3 -B followups/moving-numbers/ring_transfer.py
 
 Reproduce exact return, comparison and sampling calculations. Check how launch correlations change the sign.
 
+## Whole-packet measurements
+
+Use Python 3.12 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/ring_packet.py
+python3 -B followups/moving-numbers/ring_triples.py
+python3 -B followups/moving-numbers/ring_calibrate.py
+python3 -B followups/moving-numbers/ring_calibration_check.py
+python3 -B followups/moving-numbers/ring_prepare.py
+python3 -B followups/moving-numbers/ring_parity.py
+python3 -B followups/moving-numbers/ring_six.py
+python3 -B followups/moving-numbers/ring_six_literal.py
+```
+
+Reproduce spatial derivatives, clock calibration, the preparation checks and two polynomial identities. The sixth-order calculation uses an independent representation of relative positions.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

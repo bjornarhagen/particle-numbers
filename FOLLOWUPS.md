@@ -254,6 +254,10 @@ See how [where particles meet](followups/moving-numbers/ROOMS_AND_SPEEDS.md) and
 
 Test [equal rates](followups/moving-numbers/RING_WALK.md), [path counts](followups/moving-numbers/RING_DEADLINE.md), [two sampled particles](followups/moving-numbers/RING_SAMPLE.md) and [correlated starts](followups/moving-numbers/RING_START.md). Then vary [direction bias](followups/moving-numbers/RING_BIAS.md) and check the [ordering proof](followups/moving-numbers/RING_ORDER.md).
 
+## What can a scale learn from a moving packet?
+
+Start with the [whole-packet contrasts](followups/moving-numbers/RING_PACKET.md). Check [what can be calibrated](followups/moving-numbers/RING_CALIBRATE.md), how to [recover a common orientation](followups/moving-numbers/RING_PREPARE.md), and [when extra stock is unnecessary](followups/moving-numbers/RING_SIX.md).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

@@ -430,6 +430,10 @@ A [distinct-product rule](followups/moving-numbers/OUTCOME_CLOCK.md) makes the f
 
 With [one reaction rate on a ring](followups/moving-numbers/RING_WALK.md), opposite directions lead at [every deadline](followups/moving-numbers/RING_ORDER.md) for independent uniform starts. [Starting together](followups/moving-numbers/RING_START.md) reverses the early result.
 
+## 2 January 2027 · What can a scale learn from a moving packet?
+
+[Two fifth derivatives](followups/moving-numbers/RING_PACKET.md) separate the hidden counts away from two cancellations. [One common heavy](followups/moving-numbers/RING_PREPARE.md) after doubling permits common arithmetic. A [sixth-order calculation](followups/moving-numbers/RING_SIX.md) resolves the cancellations without doubling.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
