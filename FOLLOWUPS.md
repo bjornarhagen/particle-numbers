@@ -310,6 +310,10 @@ Compare [unknown observation times](followups/moving-numbers/RING_CLOCK_LAWS.md)
 
 Start with the [first meeting](followups/moving-numbers/RING_FIRST_MEETING.md), allow [finite contact times](followups/moving-numbers/RING_LATE_LIMIT.md) and obtain a [finite test](followups/moving-numbers/RING_LARGE_CERTIFICATE.md). [Correlated directions](followups/moving-numbers/RING_ALIGNMENT.md) can imitate the other label. A [different binary question](followups/moving-numbers/RING_CORRELATION_TEST.md) repairs that ambiguity. A [sharp bound](followups/moving-numbers/RING_TRIANGLE.md) covers the whole history when the initial separations grow fast enough.
 
+## Can the shadow tell us the rule?
+
+A [merger count](followups/moving-numbers/RING_MERGER_TREE.md) gives the first possible departure from fresh headings. It separates [twelve rules](followups/moving-numbers/RING_FIVE_RULES.md) with one five-light composition. [Random rules and retention](followups/moving-numbers/RING_RANDOM_RULE.md) can be separated as well. [Position control](followups/moving-numbers/RING_PLACED_RULES.md) lowers the maximum packet size to three.
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

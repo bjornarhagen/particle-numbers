@@ -486,6 +486,10 @@ Eight tables give [the same visible histories](followups/moving-numbers/RING_HID
 
 For three widely separated identical lights with independent fair headings, the [largest limiting difference](followups/moving-numbers/RING_TRIANGLE.md) in the tested separation regime is one eighth, even for a reader of the full weight history. A [one-bit test](followups/moving-numbers/RING_CORRELATION_TEST.md) also works for a range of unknown direction correlations.
 
+## 2 January 2027 · Can the shadow tell us the rule?
+
+With known particles and unknown contact rules, [five randomly placed lights](followups/moving-numbers/RING_FIVE_RULES.md) in one composition distinguish every deterministic two-light table up to fair order. [Three at chosen sites](followups/moving-numbers/RING_PLACED_RULES.md) suffice with several preparations, even with stochastic outputs and unknown positive retention. These results use exact probability laws.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
