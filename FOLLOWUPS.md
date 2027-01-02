@@ -202,6 +202,10 @@ Explore [the indistinguishable traces](followups/moving-numbers/OBSERVATION_STOP
 
 Start with [one weight across four samples](followups/moving-numbers/ONE_VIEW.md), compare [two samples with three readings](followups/moving-numbers/TWIN_EXPOSURES.md), and check [the lower bounds](followups/moving-numbers/ONE_VIEW_BOUNDS.md). Explore [other contact choices](followups/moving-numbers/ONE_VIEW_SEARCH.md), [bad readings](followups/moving-numbers/ONE_VIEW_DAMAGE.md) and [waiting times](followups/moving-numbers/ONE_VIEW_TIME.md). [Replay the checks](REPRODUCIBILITY.md#one-weight-across-four-experiments).
 
+## Which reading works and why do two tables differ?
+
+Compare [event reporting](followups/moving-numbers/EVENT_PULSES.md), [the second table](followups/moving-numbers/SIX_RECEIVER.md) and [unordered contacts](followups/moving-numbers/UNORDERED_SIX.md). The [linear stopping criterion](followups/moving-numbers/BALANCED_EXPERIMENTS.md) and [choice of scalar](followups/moving-numbers/SCALAR_IDENTIFICATION.md) clarify what was supplied. Try [word recovery](followups/moving-numbers/HISTORY_READBACK.md) and the [direct counting benchmark](followups/moving-numbers/OBSERVER_SCOPE.md). Compare [path counts](followups/moving-numbers/RANDOM_ORIENTATION.md) and [a harmonic series](followups/moving-numbers/QUADRANT_CHECK.md) for the random experiment. [Replay the checks](REPRODUCIBILITY.md#reading-and-direction-controls).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

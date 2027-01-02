@@ -1008,6 +1008,33 @@ python3 -B followups/moving-numbers/pair_time_checks.py
 
 The controls explore every reachable weight tuple on small inputs. They also enumerate two-contact choices, test a lower bound, construct ambiguous noisy readings and check exact kinetic recurrences.
 
+## Reading and direction controls
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/event_pulses.py
+python3 -B followups/moving-numbers/single_pulse.py
+python3 -B followups/moving-numbers/six_receiver.py
+python3 -B followups/moving-numbers/six_progress.py
+python3 -B followups/moving-numbers/unordered_six.py
+python3 -B followups/moving-numbers/six_cycles.py
+python3 -B followups/moving-numbers/balanced_experiments.py
+python3 -B followups/moving-numbers/balance_examples.py
+python3 -B followups/moving-numbers/history_readback.py
+python3 -B followups/moving-numbers/word_counterexample.py
+python3 -B followups/moving-numbers/observer_scope.py
+python3 -B followups/moving-numbers/counter_budget.py
+python3 -B followups/moving-numbers/random_orientation.py
+python3 -B followups/moving-numbers/orientation_paths.py
+python3 -B followups/moving-numbers/scalar_identification.py
+python3 -B followups/moving-numbers/scalar_box.py
+python3 -B followups/moving-numbers/quadrant_check.py
+python3 -B followups/moving-numbers/quadrant_bounds.py
+```
+
+The controls include all unordered masks in each table, explicit failures of invertible experiments, word and setting recovery, arithmetic characters, direct encodings and two independent survival calculations.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

@@ -378,6 +378,10 @@ A [full numerical history](followups/moving-numbers/OBSERVATION_STOP.md) can be 
 
 In the binary model, [four controlled experiments](followups/moving-numbers/ONE_VIEW.md) on copies recover every hidden count using only changes in the positive weight. A [matching lower bound](followups/moving-numbers/ONE_VIEW_BOUNDS.md) explains four. The same static reading still hides distinctions. This is an experimental result about a constructed observer.
 
+## 2 January 2027 · Which reading works and why do two tables differ?
+
+The [positive reading](followups/moving-numbers/SCALAR_IDENTIFICATION.md) is the only arithmetic character in either example that supports guaranteed full recovery with these controls. [Three measurements](followups/moving-numbers/HISTORY_READBACK.md) also recover an unknown word and its setting. The second table needs [direction](followups/moving-numbers/UNORDERED_SIX.md). Sampling [random orientations](followups/moving-numbers/RANDOM_ORIENTATION.md) connects the failure to a [known walk method](followups/moving-numbers/QUADRANT_CHECK.md).
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
