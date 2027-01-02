@@ -270,6 +270,10 @@ Compare [all 25 placements](followups/moving-numbers/RING_PLACE.md) on five site
 
 Hold the mirrored launch fixed and [move each particle by mistake](followups/moving-numbers/RING_JITTER.md). Compare with a common shift and independent uniform starts.
 
+## Can an error imitate a particle?
+
+Compare [fixed](followups/moving-numbers/RING_CUBIC.md) and [changing](followups/moving-numbers/RING_MIXTURE.md) placement quality. Check both sides of the [threshold](followups/moving-numbers/RING_THRESHOLD.md) with two rational calculations.
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

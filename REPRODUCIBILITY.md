@@ -1315,6 +1315,21 @@ python3 -B followups/moving-numbers/ring_jitter_check.py
 
 Check both placements and all five specified error probabilities.
 
+## Placement uncertainty
+
+Use Python 3.12 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/ring_cubic.py
+python3 -B followups/moving-numbers/ring_cubic_check.py
+python3 -B followups/moving-numbers/ring_mixture.py
+python3 -B followups/moving-numbers/ring_mixture_check.py
+python3 -B followups/moving-numbers/ring_threshold.py
+python3 -B followups/moving-numbers/ring_threshold_check.py
+```
+
+Reproduce the cubic responses, exact collision, separating scores and threshold brackets. The two clock rates have distinct ambiguity thresholds.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

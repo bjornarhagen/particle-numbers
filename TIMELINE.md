@@ -446,6 +446,10 @@ A [mirrored launch](followups/moving-numbers/RING_GAIN.md) gives a certified sam
 
 With [independent one-site errors](followups/moving-numbers/RING_JITTER.md), a selected mirrored placement still certifies a sample saving at the five error levels tested.
 
+## 2 January 2027 · Can an error imitate a particle?
+
+The [unchanged weight](followups/moving-numbers/RING_CUBIC.md) calibrates a fixed error rate. A [changing launch](followups/moving-numbers/RING_MIXTURE.md) can exactly imitate the other light type. Slowing the observation clock moves the [first ambiguity](followups/moving-numbers/RING_THRESHOLD.md) from about 48% to 61% in this experiment.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
