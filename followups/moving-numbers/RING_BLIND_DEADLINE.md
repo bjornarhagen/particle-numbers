@@ -4,6 +4,8 @@ Experimental certificate · [One-bit setup](RING_ONE_TIME.md) · [Error bounds](
 
 There is **exactly one deadline in 0 < t ≤ 32** when the probability of one survivor in the specified experiment agrees under both rules. It lies between 3.3315449989 and 3.3315449990 in units of the mean time for one hop. No amount of independent repetition of that bit at the exact crossing will help. This does not give equality of the weight histories or of the full weight histogram at that time.
 
+[See the timing plot](RING_DEADLINE_PLOT.md) for the probability difference on the first ten time units.
+
 ## Sign and uniqueness
 
 Put μ = 10t. Let dₖ be the second minus first probability of absorption after exactly k uniformized ticks. The gap is exp(−μ) times

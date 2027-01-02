@@ -374,6 +374,10 @@ The [exact criterion](followups/moving-numbers/RING_UNIQUE_COUNT.md) needs only 
 
 [Classify the nonnegative readings](followups/moving-numbers/RING_COUNT_COMPONENTS.md) on a given table by their supports. [Four particles](followups/moving-numbers/RING_SUPPORT_TEST.md) always decide which names can count. [Five suffice](followups/moving-numbers/RING_COUNT_MEASURE.md) for their numerical values. A [pair of ten-name tables](followups/moving-numbers/RING_FIVE_NEEDED.md) proves the fifth can be necessary. [Vary the parameters](followups/moving-numbers/RING_COUNT_TUNING.md) to see why a large ratio can coexist with a very small absolute gap.
 
+## Which history can survive a new observation?
+
+Compare a [square-grid gas](followups/moving-numbers/RING_LATTICE_STATE.md) with its [three-axis versions](followups/moving-numbers/RING_LATTICE_AXES.md). Two rules that coincide on a square need different information on a cube. In the eight-name arithmetic the [input clock](followups/moving-numbers/RING_INPUT_CLOCK.md) can preserve or erase a distinction between repeating and alternating signs. A [finite one-bit test](followups/moving-numbers/RING_INPUT_DEADLINE.md) measures it at a cost. In the separate delayed example the [timing plot](followups/moving-numbers/RING_DEADLINE_PLOT.md) shows a sign reversal.
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

@@ -556,6 +556,12 @@ The original question asked for one fixed way to read ordinary arithmetic from a
 
 An attempted improvement to four left a gap when two donor directions were missing. A constructed example used exactly that gap. The readings can differ by [an arbitrarily large ratio](followups/moving-numbers/RING_COUNT_TUNING.md) even though their absolute difference shrinks to zero. The underlying group argument has close precedents in the theory of positively based algebras.
 
+## 2 January · What must a picture keep to predict the next frame?
+
+An online proposal about waves from head-on collisions prompted a [square-lattice control](followups/moving-numbers/RING_LATTICE_STATE.md). The density and its recent change could agree everywhere while the next fluctuations differed. At a turn probability of one half, density and local momentum suffice. On [three axes](followups/moving-numbers/RING_LATTICE_AXES.md) the answer depends on the rule for extra arrivals.
+
+A separate test used the complex component of the eight-name arithmetic. [Two contacts](followups/moving-numbers/RING_INPUT_CLOCK.md) carry a memory of input correlations. A random choice of one or three contacts erases that difference at the same mean count. We checked the [cost of a single late weight bit](followups/moving-numbers/RING_INPUT_DEADLINE.md). These are constructed classical models. We have no evidence here for a microscopic theory of light.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

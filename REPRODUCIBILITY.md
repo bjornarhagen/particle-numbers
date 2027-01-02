@@ -1767,6 +1767,23 @@ python3 -B followups/moving-numbers/ring_count_tuning.py
 python3 -B followups/moving-numbers/ring_count_tuning_check.py
 ```
 
+## Clocks, lattice prediction and the timing plot
+
+Run these from the project root with Python 3.12 and assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/ring_lattice_state.py
+python3 -B followups/moving-numbers/ring_lattice_state_check.py
+python3 -B followups/moving-numbers/ring_input_clock.py
+python3 -B followups/moving-numbers/ring_input_clock_check.py
+python3 -B followups/moving-numbers/ring_input_deadline.py
+python3 -B followups/moving-numbers/ring_input_deadline_check.py
+python3 -B followups/moving-numbers/ring_lattice_axes.py
+python3 -B followups/moving-numbers/ring_lattice_axes_check.py
+python3 -B followups/moving-numbers/ring_deadline_plot.py
+python3 -B followups/moving-numbers/ring_deadline_plot_check.py
+```
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

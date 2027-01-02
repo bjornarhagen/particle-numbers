@@ -221,6 +221,10 @@ Truncated polynomial multiplication is a standard tool in differentiation. Compa
 
 The [support argument](followups/moving-numbers/RING_COUNT_COMPONENTS.md) uses the [Perron theorem for a positive matrix](https://web.stanford.edu/class/msande310/lecture03.pdf). For a broader classification by idempotent cells see [Tobias Kildetoft and Volodymyr Mazorchuk, Special Modules over Positively Based Algebras, Corollary 23](https://ems.press/content/serial-article-files/26333#page=20). The separate particle observation problem asks what can be recovered from weight laws when the table is not known.
 
+## Lattice collision controls
+
+The [square](followups/moving-numbers/RING_LATTICE_STATE.md) and [cubic](followups/moving-numbers/RING_LATTICE_AXES.md) models use our own rules and computations. Saved summaries of [the square-grid proposal](https://x.com/matterasmachine/status/2137731627598106810) and [its extension](https://x.com/matterasmachine/status/2138356982343958847) by matterasmachine motivated the comparisons. We did not independently reproduce those videos. For the established square HPP rule see [Integer lattice gas automata, section 4.1](https://publications.gc.ca/collections/collection_2020/isde-ised/Co24/Co24-3-7-98-001-eng.pdf#page=29). For earlier work on classical wave models compare [Chen, Chen, Doolen and Lee, Simple Lattice Gas Models for Waves](https://wpmedia.wolfram.com/uploads/sites/13/2018/02/02-3-2.pdf). Neither paper is evidence for a proposed interpretation of light.
+
 ## Timing references
 
 The [arrival reader](followups/moving-numbers/ARRIVAL.md) uses the signed taps of the [clocked network](followups/moving-numbers/MATH.md). Its graph proof propagates signs along edges. The [phase test](followups/moving-numbers/PHASE.md) subtracts squared distances to obtain linear readings, as in the [circle experiment](#modular-circles). The two ordinary coordinates are the sum and difference channels of the two-point discrete Fourier transform. We designed the reference and test cases within the project. No priority claim.
