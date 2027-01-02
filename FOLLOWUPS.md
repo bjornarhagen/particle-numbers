@@ -274,6 +274,10 @@ Hold the mirrored launch fixed and [move each particle by mistake](followups/mov
 
 Compare [fixed](followups/moving-numbers/RING_CUBIC.md) and [changing](followups/moving-numbers/RING_MIXTURE.md) placement quality. Check both sides of the [threshold](followups/moving-numbers/RING_THRESHOLD.md) with two rational calculations.
 
+## Can the particles use the answer themselves?
+
+Try [sharper statistical bounds](followups/moving-numbers/RING_AFFINITY.md), [two observation settings](followups/moving-numbers/RING_TWO_CLOCKS.md) and [fixed decision rules](followups/moving-numbers/RING_SCORES.md). Follow [an XOR calculation](followups/moving-numbers/RING_XOR.md) into [another contact](followups/moving-numbers/RING_TRIGGER.md) and check [why five copies fail](followups/moving-numbers/RING_SIX_COPIES.md). Compare [aggregation](followups/moving-numbers/RING_MERGE.md), [unit rates](followups/moving-numbers/RING_UNIT.md), [large inputs](followups/moving-numbers/RING_COMPRESS.md) and [a one-bit test](followups/moving-numbers/RING_SERIAL.md).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

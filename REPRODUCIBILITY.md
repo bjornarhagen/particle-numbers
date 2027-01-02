@@ -1330,6 +1330,35 @@ python3 -B followups/moving-numbers/ring_threshold_check.py
 
 Reproduce the cubic responses, exact collision, separating scores and threshold brackets. The two clock rates have distinct ambiguity thresholds.
 
+## Timing and copy costs
+
+Use Python 3.12 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/ring_affinity.py
+python3 -B followups/moving-numbers/ring_affinity_check.py
+python3 -B followups/moving-numbers/ring_two_clocks.py
+python3 -B followups/moving-numbers/ring_two_check.py
+python3 -B followups/moving-numbers/ring_scores.py
+python3 -B followups/moving-numbers/ring_scores_check.py
+python3 -B followups/moving-numbers/ring_xor.py
+python3 -B followups/moving-numbers/ring_xor_check.py
+python3 -B followups/moving-numbers/ring_trigger.py
+python3 -B followups/moving-numbers/ring_trigger_events.py
+python3 -B followups/moving-numbers/ring_six_copies.py
+python3 -B followups/moving-numbers/ring_toggle.py
+python3 -B followups/moving-numbers/ring_merge.py
+python3 -B followups/moving-numbers/ring_merge_check.py
+python3 -B followups/moving-numbers/ring_unit.py
+python3 -B followups/moving-numbers/ring_unit_check.py
+python3 -B followups/moving-numbers/ring_compress.py
+python3 -B followups/moving-numbers/ring_compress_check.py
+python3 -B followups/moving-numbers/ring_serial.py
+python3 -B followups/moving-numbers/ring_serial_check.py
+```
+
+Check the statistical certificates, generator comparisons, rational tail bounds and small event simulations. The very large rings occur only in estimates.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

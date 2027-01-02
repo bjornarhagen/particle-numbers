@@ -450,6 +450,10 @@ With [independent one-site errors](followups/moving-numbers/RING_JITTER.md), a s
 
 The [unchanged weight](followups/moving-numbers/RING_CUBIC.md) calibrates a fixed error rate. A [changing launch](followups/moving-numbers/RING_MIXTURE.md) can exactly imitate the other light type. Slowing the observation clock moves the [first ambiguity](followups/moving-numbers/RING_THRESHOLD.md) from about 48% to 61% in this experiment.
 
+## 2 January 2027 · Can the particles use the answer themselves?
+
+A [parity bit](followups/moving-numbers/RING_XOR.md) weighs one either way. It can [steer a later reaction](followups/moving-numbers/RING_TRIGGER.md) without being measured first. [Six copies](followups/moving-numbers/RING_SIX_COPIES.md) suffice in a high-rate example. [Unit rates](followups/moving-numbers/RING_UNIT.md) trade copies for space and time.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
