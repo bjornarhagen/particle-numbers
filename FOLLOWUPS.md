@@ -286,6 +286,10 @@ Compare [fresh and retained headings](followups/moving-numbers/RING_HEADINGS.md)
 
 A [recorded assignment](followups/moving-numbers/RING_SWAP.md) supplies a control. A [fixed-placement grid](followups/moving-numbers/RING_GRID.md) and [randomized placement](followups/moving-numbers/RING_BLEND.md) give different guarantees. A [single-frequency design](followups/moving-numbers/RING_FOURIER.md) handles independent shifts of arbitrary common law.
 
+## What does a parity result cost to use?
+
+Check [two staggered light inputs](followups/moving-numbers/RING_DELAYED.md), [relative steering](followups/moving-numbers/RING_STEERING.md) at different reliabilities, and [exact count thresholds](followups/moving-numbers/RING_COUNTS.md). Readout of one light costs less time than the stated two-input aggregation example.
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

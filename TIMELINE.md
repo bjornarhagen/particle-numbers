@@ -462,6 +462,10 @@ Fair persistent motion still carries information if a matching product retains a
 
 A [random launch](followups/moving-numbers/RING_BLEND.md) tolerates unknown and varying placement errors under a specified independent one-step model. At clock rate one the sufficient count drops below the uniform-start lower bound. [Arbitrary independent displacement](followups/moving-numbers/RING_FOURIER.md) can erase any launch advantage.
 
+## 2 January 2027 · What does a parity result cost to use?
+
+A [delayed second input](followups/moving-numbers/RING_DELAYED.md) can still influence a later reaction. [Relative steering](followups/moving-numbers/RING_STEERING.md) replaces a fixed direction assignment but still requires an explicit rule. A [direct count](followups/moving-numbers/RING_COUNTS.md) improves a 128-site one-light guarantee to 38 copies.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
