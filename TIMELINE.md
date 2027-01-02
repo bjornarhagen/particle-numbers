@@ -2,7 +2,7 @@
 
 [Project overview](README.md) · [Study index](EXPERIMENTS.md) · [Guided examples](EXAMPLES.md)
 
-**December 2026 · Selected milestones through study 677 and follow-ups**
+**December 2026 – January 2027 · Selected milestones through study 677 and follow-ups**
 
 I started with a question about numbers. A week later I was asking whether a broken simulation could still give the right answers.
 
@@ -452,7 +452,7 @@ The [unchanged weight](followups/moving-numbers/RING_CUBIC.md) calibrates a fixe
 
 ## 2 January 2027 · Can the particles use the answer themselves?
 
-A [parity bit](followups/moving-numbers/RING_XOR.md) weighs one either way. It can [steer a later reaction](followups/moving-numbers/RING_TRIGGER.md) without being measured first. [Six copies](followups/moving-numbers/RING_SIX_COPIES.md) suffice in a high-rate example. [Unit rates](followups/moving-numbers/RING_UNIT.md) trade copies for space and time.
+A [parity bit](followups/moving-numbers/RING_XOR.md) weighs one either way. It can [steer a later reaction](followups/moving-numbers/RING_TRIGGER.md) without being measured first. [Six copies](followups/moving-numbers/RING_SIX_COPIES.md) suffice in a high-rate example. [Unit rates](followups/moving-numbers/RING_UNIT.md) can trade a high reaction rate for space and time, even [with six copies](followups/moving-numbers/RING_COMPRESS.md).
 
 ## 2 January 2027 · Can every type start with the same motion law?
 
