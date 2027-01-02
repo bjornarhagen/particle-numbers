@@ -506,6 +506,10 @@ A [change of coordinates](followups/moving-numbers/RING_SPLIT_PARAMETERS.md) iso
 
 A [controlled replacement](followups/moving-numbers/RING_REPLACEMENT.md) before choosing a heading turns a hidden split into a weight difference. [Four lights per launch](followups/moving-numbers/RING_UNIFORM_PROBE.md) and two settings identify any finite unordered single-light table given exact weight probabilities, chosen inputs, common positive retention and known rates. Always giving replacements fresh directions loses this effect.
 
+## 2 January 2027 · How expensive is the new observation?
+
+For one [four-particle test](followups/moving-numbers/RING_DONATION_COST.md) of the five-type family even the full weight history needs at least 388,341 launches for both errors below 1%. A [comparison of saved outputs](followups/moving-numbers/RING_EQUALITY.md) changes the resource being measured.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

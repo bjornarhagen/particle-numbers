@@ -330,6 +330,10 @@ The [family of tables](followups/moving-numbers/RING_SPLIT_PARAMETERS.md) has a 
 
 A [finite grid](followups/moving-numbers/RING_FINITE_GRID.md) can replace continuous observations under exact probabilities. [A middle stack](followups/moving-numbers/RING_MIDDLE_STACK.md) reveals tables with distinct donation patterns. If even these coincide, [uniform replacement](followups/moving-numbers/RING_REPLACEMENT.md) before checking for a match gives a [four-light recovery test](followups/moving-numbers/RING_UNIFORM_PROBE.md).
 
+## How expensive is the new observation?
+
+In the [replacement cost calculation](followups/moving-numbers/RING_DONATION_COST.md) an observer who knows which of two parents donated a direction can simulate the weight history. This gives a lower bound on the cost even with ideal timing.
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

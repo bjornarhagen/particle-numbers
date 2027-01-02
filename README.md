@@ -64,6 +64,8 @@ Try one particular product many times. These are the expected counts per 240 dra
 
 What if we can only weigh them? [Occasionally substitute a random type](followups/moving-numbers/RING_REPLACEMENT.md) before checking which parent’s direction to keep. That change makes the split visible. [Four particles per launch](followups/moving-numbers/RING_UNIFORM_PROBE.md) suffice in this model given exact probabilities and control over the starting types and sites.
 
+Four per launch can still mean a lot of particles. With a 50% replacement rate and full memory, [one test of these two tables](followups/moving-numbers/RING_DONATION_COST.md) needs at least **388,341 launches** to keep each error below 1%.
+
 ### When motion reveals the difference
 
 I’ve been trying to build a system where the same scale works for a whole calculation. In one [constructed table](followups/moving-numbers/THREE_READINGS.md), I and A weigh one each. B and C weigh two each. Adding packets adds their weights. Multiplying packets multiplies their weights. What can this scale tell me about the particles inside a packet?

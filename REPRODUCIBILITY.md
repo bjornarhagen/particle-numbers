@@ -1578,6 +1578,17 @@ python3 -B followups/moving-numbers/ring_uniform_probe_check.py
 
 Check the common recurrence and ordered stack counts. Compare fresh replacement against replacement before matching, then recover unknown tables in two settings.
 
+## Necessary trials for the hidden split
+
+Use Python 3.12 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/ring_donation_cost.py
+python3 -B followups/moving-numbers/ring_donation_cost_check.py
+```
+
+Check the rational donor probabilities and enumerate all first and second choices of contact pairs.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).
