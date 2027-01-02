@@ -550,6 +550,12 @@ The question moved from whether a distinction exists to what a scale would actua
 
 The [launch-cost lower bound](followups/moving-numbers/RING_DIRECTION_WORD.md) gives the observer extra information. Even then the minimum packet can require many repetitions. A [timing design](followups/moving-numbers/RING_TURN_WINDOWS.md) with 140,000 sites trades space and long waits for fewer launches. The costs are bounds, not observed trial counts.
 
+## 2 January · Which names count, and how much?
+
+The original question asked for one fixed way to read ordinary arithmetic from a richer object. The AI-assisted review separated two parts. [Which names count at all?](followups/moving-numbers/RING_SUPPORT_TEST.md) Exactly four particles per launch in the worst case settle that question from exact laws. [How much do they count?](followups/moving-numbers/RING_FIVE_NEEDED.md) Five are sometimes needed and always suffice for the nonnegative real readings in this model. This includes recovering every alternative when ordinary count is not unique.
+
+An attempted improvement to four left a gap when two donor directions were missing. A constructed example used exactly that gap. The readings can differ by [an arbitrarily large ratio](followups/moving-numbers/RING_COUNT_TUNING.md) even though their absolute difference shrinks to zero. The underlying group argument has close precedents in the theory of positively based algebras.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

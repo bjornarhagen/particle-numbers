@@ -70,6 +70,8 @@ Now require every pair of nonunit inputs to have a chance of producing every kin
 
 **Counting works by design. Is it the only choice?** In a finite associative model like this, count is the only nonnegative real reading preserving addition, multiplication and the unit exactly when [every kind can produce the unit with some partner](followups/moving-numbers/RING_UNIQUE_COUNT.md). Even a tiny chance suffices. [Measurement errors change the answer](followups/moving-numbers/RING_COUNT_STABILITY.md).
 
+**How much can a scale tell us without knowing the rule?** With exact weight histories across controlled experiments, [four particles per launch](followups/moving-numbers/RING_SUPPORT_TEST.md) reveal which kinds each nonnegative reading counts. [Five](followups/moving-numbers/RING_FIVE_NEEDED.md) always determine their values. In one example four cannot tell whether X counts as 1/192 or 1/96. These are packet sizes. Getting precise probabilities can take many launches.
+
 [How to test two rules at every size](followups/moving-numbers/RING_TABLE_EQUIVALENCE.md) · [Why larger launches sometimes matter](followups/moving-numbers/RING_LATE_MOMENTS.md) · [A deadline that hides the difference](followups/moving-numbers/RING_BLIND_DEADLINE.md)
 
 ### When motion reveals the difference

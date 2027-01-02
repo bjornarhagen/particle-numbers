@@ -370,6 +370,10 @@ The [exact criterion](followups/moving-numbers/RING_UNIQUE_COUNT.md) needs only 
 
 [One late bit](followups/moving-numbers/RING_ONE_TIME.md) can reverse its meaning. The [crossing certificate](followups/moving-numbers/RING_BLIND_DEADLINE.md) finds a deadline when the bit alone gives no information. A promising [placement](followups/moving-numbers/RING_DEADLINE_DESIGN.md) loses its advantage on another ring. At the smallest informative packet size, [even a more informed observer](followups/moving-numbers/RING_DIRECTION_WORD.md) faces rapidly growing launch costs. [Separated loss windows](followups/moving-numbers/RING_TURN_WINDOWS.md) recover some of that information on a much larger ring.
 
+## Which ways of counting can a scale recover?
+
+[Classify the nonnegative readings](followups/moving-numbers/RING_COUNT_COMPONENTS.md) on a given table by their supports. [Four particles](followups/moving-numbers/RING_SUPPORT_TEST.md) always decide which names can count. [Five suffice](followups/moving-numbers/RING_COUNT_MEASURE.md) for their numerical values. A [pair of ten-name tables](followups/moving-numbers/RING_FIVE_NEEDED.md) proves the fifth can be necessary. [Vary the parameters](followups/moving-numbers/RING_COUNT_TUNING.md) to see why a large ratio can coexist with a very small absolute gap.
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental
