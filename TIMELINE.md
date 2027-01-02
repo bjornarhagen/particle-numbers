@@ -466,6 +466,10 @@ A [random launch](followups/moving-numbers/RING_BLEND.md) tolerates unknown and 
 
 A [delayed second input](followups/moving-numbers/RING_DELAYED.md) can still influence a later reaction. [Relative steering](followups/moving-numbers/RING_STEERING.md) replaces a fixed direction assignment but still requires an explicit rule. A [direct count](followups/moving-numbers/RING_COUNTS.md) improves a 128-site one-light guarantee to 38 copies.
 
+## 2 January 2027 · How far can three copies go without any added particles?
+
+The [three-copy construction](followups/moving-numbers/RING_NO_STOCK.md) needs no reference stock for recovery up to exchange. For one unknown light on [32 sites](followups/moving-numbers/RING_SMALL_LIGHT.md) a weight of one favors I at time eight and A at time 32. The comparison survives finite contact rates. Keeping a matching heading is essential to this example.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

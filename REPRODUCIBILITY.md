@@ -1414,6 +1414,27 @@ python3 -B followups/moving-numbers/ring_count_check.py
 
 Check the delayed aggregation cost, steering controls and recovery of binomial tails by convolution.
 
+## Three copies without reference particles
+
+Use Python 3.12 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/ring_no_stock.py
+python3 -B followups/moving-numbers/ring_no_stock_check.py
+python3 -B followups/moving-numbers/ring_shared_light.py
+python3 -B followups/moving-numbers/ring_shared_control.py
+python3 -B followups/moving-numbers/ring_delay_gap.py
+python3 -B followups/moving-numbers/ring_delay_geometry.py
+python3 -B followups/moving-numbers/ring_sign_change.py
+python3 -B followups/moving-numbers/ring_sign_change_check.py
+python3 -B followups/moving-numbers/ring_small_light.py
+python3 -B followups/moving-numbers/ring_small_tails.py
+python3 -B followups/moving-numbers/ring_pooled.py
+python3 -B followups/moving-numbers/ring_pooled_check.py
+```
+
+Check the reconstruction, three-light protocols, conditional geometry, limiting regimes, forward and backward probability calculations, finite-rate margins and pooled comparisons.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).
