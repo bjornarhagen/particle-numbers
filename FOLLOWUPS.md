@@ -238,6 +238,10 @@ Start with the [equal-rate control](followups/moving-numbers/UNFORCED_WEIGHT.md)
 
 Compare [mean trajectories](followups/moving-numbers/MEAN_WEIGHT.md), [one random exposure](followups/moving-numbers/ONE_EXPOSURE.md), [finite sample costs](followups/moving-numbers/EXPOSURE_RESOLUTION.md) and [changing the stock](followups/moving-numbers/CHANGE_STOCK.md). [Replay the checks](REPRODUCIBILITY.md#one-average-and-the-cost-of-resolution).
 
+## Does adding particles help on fresh inputs?
+
+Try the [124 comparisons](followups/moving-numbers/FRESH_SPLITS.md), a [multiplication probe](followups/moving-numbers/PROBE_COST.md) and [one more look at the same specimen](followups/moving-numbers/PROBE_TIMING.md).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

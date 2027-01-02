@@ -414,6 +414,10 @@ A [tree arrangement theorem](followups/moving-numbers/ORDER_TIME.md) orders the 
 
 The [mean over time](followups/moving-numbers/MEAN_WEIGHT.md) and even [one exact expectation](followups/moving-numbers/ONE_EXPOSURE.md) retain the information under calibrated dynamics. A [sample bound](followups/moving-numbers/EXPOSURE_RESOLUTION.md) and a [stock intervention](followups/moving-numbers/CHANGE_STOCK.md) show how different statistical recovery can be.
 
+## 2 January 2027 · Does adding particles help on fresh inputs?
+
+The [held-out test](followups/moving-numbers/FRESH_SPLITS.md) contradicts one prediction about when to add stock. We also compare [an ordinary product](followups/moving-numbers/PROBE_COST.md) and [an optional earlier look](followups/moving-numbers/PROBE_TIMING.md).
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

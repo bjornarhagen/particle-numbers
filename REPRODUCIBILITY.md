@@ -1175,6 +1175,21 @@ python3 -B followups/moving-numbers/stock_replay.py
 
 Replay the mean derivative checks, rational stopping law, exact catalogue gaps and interval bounds for the sample costs.
 
+## Fresh comparisons and passive readings
+
+Use Python 3.12 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/fresh_splits.py
+python3 -B followups/moving-numbers/split_forward.py
+python3 -B followups/moving-numbers/probe_cost.py
+python3 -B followups/moving-numbers/probe_envelope.py
+python3 -B followups/moving-numbers/probe_timing.py
+python3 -B followups/moving-numbers/forget_probe.py
+```
+
+Replay the fixed material comparisons, probability envelopes and marginal law checks.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).
