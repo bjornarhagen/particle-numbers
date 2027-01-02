@@ -418,6 +418,10 @@ The [mean over time](followups/moving-numbers/MEAN_WEIGHT.md) and even [one exac
 
 The [held-out test](followups/moving-numbers/FRESH_SPLITS.md) contradicts one prediction about when to add stock. We also compare [an ordinary product](followups/moving-numbers/PROBE_COST.md) and [an optional earlier look](followups/moving-numbers/PROBE_TIMING.md).
 
+## 2 January 2027 · Can the table suggest its own clock?
+
+A [distinct-product rule](followups/moving-numbers/OUTCOME_CLOCK.md) makes the first weight loss informative. Two early derivatives [fail at weight 50](followups/moving-numbers/COARSE_READER.md) with both heavy types present. [Three derivatives suffice](followups/moving-numbers/THIRD_READING.md), and a [random shared probe](followups/moving-numbers/SHARED_RANDOMNESS.md) preserves arithmetic relations.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

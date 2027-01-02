@@ -1190,6 +1190,27 @@ python3 -B followups/moving-numbers/forget_probe.py
 
 Replay the fixed material comparisons, probability envelopes and marginal law checks.
 
+## Contact clocks and anonymous references
+
+Use Python 3.12 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/outcome_clock.py
+python3 -B followups/moving-numbers/channel_counts.py
+python3 -B followups/moving-numbers/coarse_reader.py
+python3 -B followups/moving-numbers/compare_table.py
+python3 -B followups/moving-numbers/third_reading.py
+python3 -B followups/moving-numbers/check_drift.py
+python3 -B followups/moving-numbers/solve_rates.py
+python3 -B followups/moving-numbers/contrast_check.py
+python3 -B followups/moving-numbers/anonymous_probe.py
+python3 -B followups/moving-numbers/probe_mixture.py
+python3 -B followups/moving-numbers/shared_randomness.py
+python3 -B followups/moving-numbers/paired_responses.py
+```
+
+Check the aggregate waiting law against literal contacts, scan derivative collisions and compare fixed, shared and independent probes.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

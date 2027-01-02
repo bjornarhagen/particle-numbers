@@ -242,6 +242,10 @@ Compare [mean trajectories](followups/moving-numbers/MEAN_WEIGHT.md), [one rando
 
 Try the [124 comparisons](followups/moving-numbers/FRESH_SPLITS.md), a [multiplication probe](followups/moving-numbers/PROBE_COST.md) and [one more look at the same specimen](followups/moving-numbers/PROBE_TIMING.md).
 
+## Can the table suggest its own clock?
+
+Compare [counting outcomes](followups/moving-numbers/OUTCOME_CLOCK.md), [the first ambiguity](followups/moving-numbers/COARSE_READER.md), the [all-size result](followups/moving-numbers/THIRD_READING.md) and [rate calibration](followups/moving-numbers/SOLVE_RATES.md). Try [one anonymous probe](followups/moving-numbers/ANONYMOUS_PROBE.md) and [two packets sharing the same choice](followups/moving-numbers/SHARED_RANDOMNESS.md).
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental
