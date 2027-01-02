@@ -51,24 +51,26 @@ The dots trace 100 arrow tips from [a single instant](experiments/93-shadows/REA
 
 ### What if the two shadows never change?
 
-Imagine five kinds of particle that each weigh one. In [two different multiplication tables](followups/moving-numbers/RING_HIDDEN_FAMILY.md), even watching the weight throughout every collision gives exactly the same probabilities. This holds for any number of particles. Both tables obey regrouping in distribution. [Every real-valued linear reading that preserves the unit and multiplication](followups/moving-numbers/RING_SCALAR_VIEWS.md) misses the difference too.
-
-Try one particular product many times. These are the expected counts per 240 draws.
+Two rules can give **one particle every time** and still disagree about which kind it will be. Consider five kinds, each weighing one. Multiply Y₊ by Y₋ repeatedly. Here are the expected counts in 240 draws.
 
 | Rule | E | X₊ | X₋ | Y₊ | Y₋ |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | First | 34 | **42** | **42** | 61 | 61 |
 | Second | 34 | **30** | **54** | 61 | 61 |
 
-**Can you tell when two outputs are the same kind?** With that extra ability you can sort them into piles without knowing their names. The middle pile changes size. [How to test it](followups/moving-numbers/RING_EQUALITY.md) · [Where the numbers come from](followups/moving-numbers/RING_SPLIT_PARAMETERS.md)
+In [this model of moving particles](followups/moving-numbers/RING_HIDDEN_FAMILY.md), the entire weight history has identical probabilities under both rules, at every launch size. [All real linear readings that preserve multiplication and the unit](followups/moving-numbers/RING_SCALAR_VIEWS.md) miss the difference too. Yet [sorting equal outputs into piles](followups/moving-numbers/RING_EQUALITY.md) works even without naming them. [Why these numbers?](followups/moving-numbers/RING_SPLIT_PARAMETERS.md)
 
-What if we can only weigh them? [Occasionally substitute a random type](followups/moving-numbers/RING_REPLACEMENT.md) before checking which parent’s direction to keep. That change makes the split visible. [Four particles per launch](followups/moving-numbers/RING_UNIFORM_PROBE.md) suffice in this model given exact probabilities and control over the starting types and sites.
+[Changing the interaction](followups/moving-numbers/RING_REPLACEMENT.md) can make the difference visible on the scale. [Four particles per launch](followups/moving-numbers/RING_UNIFORM_PROBE.md) can suffice, although [one test](followups/moving-numbers/RING_DONATION_COST.md) needs at least 388,341 launches for both errors below 1%. [Giving the experiment more control](followups/moving-numbers/RING_NAMED_PROBE.md) changes the cost.
 
-Four per launch can still mean a lot of particles. With a 50% replacement rate and full memory, [one test of these two tables](followups/moving-numbers/RING_DONATION_COST.md) needs at least **388,341 launches** to keep each error below 1%.
+### Which view gives ordinary numbers?
 
-Do the tables need impossible outcomes to hide a difference? If every pair apart from the unit can produce every name, [five types](followups/moving-numbers/RING_POSITIVE_FIVE.md) and [six types](followups/moving-numbers/RING_POSITIVE_SIX.md) can be told apart. With [ten types](followups/moving-numbers/RING_POSITIVE.md), the difference can stay hidden forever.
+Suppose every pair of nonunit inputs can produce every kind. Under our assumptions, weight tests distinguish the rules with [five](followups/moving-numbers/RING_POSITIVE_FIVE.md) or [six](followups/moving-numbers/RING_POSITIVE_SIX.md) kinds. With [ten](followups/moving-numbers/RING_POSITIVE.md), two rules can give identical weight histories at every size.
 
-The ten-type example also gives an answer to the opening question. [Eight weight tests](followups/moving-numbers/RING_EIGHT_READINGS.md) recover everything observable about an unknown mixture. Together with count, those eight results support [one arithmetic rule](followups/moving-numbers/RING_FIXED_VIEW.md) across the whole family. Only count gives a nonnegative real number on every type while preserving addition, multiplication and the unit.
+In that example, [eight weight tests](followups/moving-numbers/RING_EIGHT_READINGS.md) with exact probabilities recover every observable difference between mixtures. Together with count, those eight results support [one way of adding and multiplying](followups/moving-numbers/RING_FIXED_VIEW.md) that works for either rule.
+
+**Counting works by design. Is it the only choice?** In a finite associative model like this, count is the only nonnegative real reading preserving addition, multiplication and the unit exactly when [every kind can produce the unit with some partner](followups/moving-numbers/RING_UNIQUE_COUNT.md). Even a tiny chance suffices. [Measurement errors change the answer](followups/moving-numbers/RING_COUNT_STABILITY.md).
+
+[How to test two rules at every size](followups/moving-numbers/RING_TABLE_EQUIVALENCE.md) · [Why larger launches sometimes matter](followups/moving-numbers/RING_LATE_MOMENTS.md)
 
 ### When motion reveals the difference
 
@@ -96,7 +98,7 @@ I supplied the table and the motion rules. How much could emerge without buildin
 
 ### A second view in starlight
 
-Three visible features predicted two infrared features in each of two stars to within 0.11%. The prediction uses ordinary energy differences. A rival that agrees perfectly in visible light failed in the infrared. [See the test](followups/spectra/OPTICAL_INFRARED.md), [what stays hidden](followups/spectra/OPTICAL_SPLITS.md) and [how a different choice of features broke the prediction in visible light](followups/spectra/OPTICAL_FLANKS.md).
+In Hubble spectra of Vega and Sirius, three visible dips in each star’s light predicted [two infrared dips within 0.11%](followups/spectra/OPTICAL_INFRARED.md). The prediction comes from known energy differences. A constructed rival matches the visible series but fails in the infrared. [What still fits?](followups/spectra/OPTICAL_SPLITS.md) · [How a narrower search missed a line](followups/spectra/OPTICAL_FLANKS.md)
 
 ### Earlier questions and experiments
 
