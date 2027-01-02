@@ -1137,6 +1137,27 @@ python3 -B followups/moving-numbers/series_control.py
 
 Compare the pooled model to square trees, test the distribution recurrence against gate races, and verify the small-time coefficients with rational arithmetic.
 
+## A single ordinary weight over time
+
+Use Python 3.12 and NumPy 2 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/unforced_weight.py
+python3 -B followups/moving-numbers/equal_rate_lumping.py
+python3 -B followups/moving-numbers/second_drop.py
+python3 -B followups/moving-numbers/square_drift.py
+python3 -B followups/moving-numbers/well_mixed_view.py
+python3 -B followups/moving-numbers/contrast_stock.py
+python3 -B followups/moving-numbers/finitely_timed.py
+python3 -B followups/moving-numbers/chamber_race.py
+python3 -B followups/moving-numbers/rare_control.py
+python3 -B followups/moving-numbers/timeout_control.py
+python3 -B followups/moving-numbers/parallel_reference.py
+python3 -B followups/moving-numbers/mobile_race.py
+```
+
+Check all-contact generators, the exceptional drift, symmetric preparation costs, finite-sample errors, the timeout transform and mobile references.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

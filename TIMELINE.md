@@ -406,6 +406,10 @@ A [shared reference](followups/moving-numbers/COMMON_REFERENCE.md) leaves all in
 
 A [tree arrangement theorem](followups/moving-numbers/ORDER_TIME.md) orders the finish-time distributions for the same collection of particles. Exact [series coefficients](followups/moving-numbers/TIME_SIGNATURE.md) distinguish layouts up to sibling exchanges through 32 slots.
 
+## 2 January 2027 · Can one ordinary reading over time recover a whole packet?
+
+[One vessel](followups/moving-numbers/UNFORCED_WEIGHT.md), all contacts active and one ordinary weight suffice under calibrated, unequal rates. The [second drop](followups/moving-numbers/SECOND_DROP.md) separates the light particles, a [balanced pair](followups/moving-numbers/WELL_MIXED_VIEW.md) handles small inputs and a [finite trial](followups/moving-numbers/FINITELY_TIMED.md) tests a limited comparison.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
