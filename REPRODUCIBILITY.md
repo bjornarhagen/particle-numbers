@@ -1527,6 +1527,25 @@ python3 -B followups/moving-numbers/ring_rule_price_check.py
 
 Enclose all six-site response coefficients. Check the lower bound on the two-preparation design and the upper bound on the three-preparation design.
 
+## Hidden and recoverable products
+
+Use Python 3.12 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/ring_four_signatures.py
+python3 -B followups/moving-numbers/ring_four_signatures_check.py
+python3 -B followups/moving-numbers/ring_hidden_family.py
+python3 -B followups/moving-numbers/ring_hidden_family_check.py
+python3 -B followups/moving-numbers/ring_unit_return.py
+python3 -B followups/moving-numbers/ring_unit_return_check.py
+python3 -B followups/moving-numbers/ring_two_clocks_table.py
+python3 -B followups/moving-numbers/ring_two_clocks_table_check.py
+python3 -B followups/moving-numbers/ring_ordered_stack.py
+python3 -B followups/moving-numbers/ring_ordered_stack_check.py
+```
+
+Check shortest paths, associativity and the shared observation process. Recover named tables, compare the two clocks, and repeat the inversion on a nonassociative example.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

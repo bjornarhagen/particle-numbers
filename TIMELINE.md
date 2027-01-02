@@ -494,6 +494,10 @@ With known particles and unknown contact rules, [five randomly placed lights](fo
 
 Two chosen triples on six sites separate twelve rules at [one exact deadline](followups/moving-numbers/RING_FINITE_RULES.md). When recording a single bit per launch and keeping matching headings, [a different schedule](followups/moving-numbers/RING_RULE_PRICE.md) uses 44,000 launches for at most 1% error where the smaller design needs over six million.
 
+## 2 January 2027 · Can different products cast exactly the same shadow forever?
+
+[Five light types](followups/moving-numbers/RING_HIDDEN_FAMILY.md) suffice for distinct commutative associative stochastic tables with the same identity and identical weight histories at every packet size. Four types cannot do that under these controls. Conversely, [two unit spectators](followups/moving-numbers/RING_UNIT_RETURN.md) can reveal the table when its unit-return matrix is invertible.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.
