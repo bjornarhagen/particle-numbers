@@ -314,6 +314,10 @@ Start with the [first meeting](followups/moving-numbers/RING_FIRST_MEETING.md), 
 
 A [merger count](followups/moving-numbers/RING_MERGER_TREE.md) gives the first possible departure from fresh headings. It separates [twelve rules](followups/moving-numbers/RING_FIVE_RULES.md) with one five-light composition. [Random rules and retention](followups/moving-numbers/RING_RANDOM_RULE.md) can be separated as well. [Position control](followups/moving-numbers/RING_PLACED_RULES.md) lowers the maximum packet size to three.
 
+## What does it cost to learn a contact rule?
+
+[One deadline](followups/moving-numbers/RING_FINITE_RULES.md) gives four independent readings of the random rule, or two for deterministic rules. [Count the launches](followups/moving-numbers/RING_RULE_PRICE.md) before choosing a design.
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental

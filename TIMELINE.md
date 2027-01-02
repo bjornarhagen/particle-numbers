@@ -490,6 +490,10 @@ For three widely separated identical lights with independent fair headings, the 
 
 With known particles and unknown contact rules, [five randomly placed lights](followups/moving-numbers/RING_FIVE_RULES.md) in one composition distinguish every deterministic two-light table up to fair order. [Three at chosen sites](followups/moving-numbers/RING_PLACED_RULES.md) suffice with several preparations, even with stochastic outputs and unknown positive retention. These results use exact probability laws.
 
+## 2 January 2027 · What does it cost to learn a contact rule?
+
+Two chosen triples on six sites separate twelve rules at [one exact deadline](followups/moving-numbers/RING_FINITE_RULES.md). When recording a single bit per launch and keeping matching headings, [a different schedule](followups/moving-numbers/RING_RULE_PRICE.md) uses 44,000 launches for at most 1% error where the smaller design needs over six million.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

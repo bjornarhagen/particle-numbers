@@ -1514,6 +1514,19 @@ python3 -B followups/moving-numbers/ring_placed_rules_check.py
 
 Compare ranked histories against full spatial derivatives, check exchangeable donor choices and polynomial identities, and recover parameters from four controlled triples.
 
+## Fixed times and decision cost
+
+Use Python 3.12 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/ring_finite_rules.py
+python3 -B followups/moving-numbers/ring_finite_rules_check.py
+python3 -B followups/moving-numbers/ring_rule_price.py
+python3 -B followups/moving-numbers/ring_rule_price_check.py
+```
+
+Enclose all six-site response coefficients. Check the lower bound on the two-preparation design and the upper bound on the three-preparation design.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).
