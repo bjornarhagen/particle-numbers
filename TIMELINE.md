@@ -454,6 +454,10 @@ The [unchanged weight](followups/moving-numbers/RING_CUBIC.md) calibrates a fixe
 
 A [parity bit](followups/moving-numbers/RING_XOR.md) weighs one either way. It can [steer a later reaction](followups/moving-numbers/RING_TRIGGER.md) without being measured first. [Six copies](followups/moving-numbers/RING_SIX_COPIES.md) suffice in a high-rate example. [Unit rates](followups/moving-numbers/RING_UNIT.md) trade copies for space and time.
 
+## 2 January 2027 · Can every type start with the same motion law?
+
+Fair persistent motion still carries information if a matching product retains a heading. BB and BC have the same weight law. IBB and IBC differ at [order five](followups/moving-numbers/RING_MEMORY.md). Using [two copies and a light](followups/moving-numbers/RING_LIGHT_ONLY.md), joint comparisons recover the arithmetic up to one common renaming. With [two identical heavy references](followups/moving-numbers/RING_TRIPLE_STOCK.md), three copies recover the labelled counts. These are distribution results. A [specific finite test](followups/moving-numbers/RING_FINITE_MEMORY.md) needs billions of samples.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

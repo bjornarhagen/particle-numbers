@@ -1359,6 +1359,29 @@ python3 -B followups/moving-numbers/ring_serial_check.py
 
 Check the statistical certificates, generator comparisons, rational tail bounds and small event simulations. The very large rings occur only in estimates.
 
+## Fair headings and survivor memory
+
+Use Python 3.12 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/ring_headings.py
+python3 -B followups/moving-numbers/ring_heading_control.py
+python3 -B followups/moving-numbers/ring_memory.py
+python3 -B followups/moving-numbers/ring_memory_history.py
+python3 -B followups/moving-numbers/ring_probes.py
+python3 -B followups/moving-numbers/ring_probe_check.py
+python3 -B followups/moving-numbers/ring_refresh.py
+python3 -B followups/moving-numbers/ring_refresh_check.py
+python3 -B followups/moving-numbers/ring_triple_stock.py
+python3 -B followups/moving-numbers/ring_stock_minimum.py
+python3 -B followups/moving-numbers/ring_finite_memory.py
+python3 -B followups/moving-numbers/ring_labelled_memory.py
+python3 -B followups/moving-numbers/ring_light_only.py
+python3 -B followups/moving-numbers/ring_light_parity.py
+```
+
+Check the projected motion, fifth derivatives, inverse formulas, collision families, finite readout and joint arithmetic. The labelled calculation independently checks the exponential deadline at unit refresh rate.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

@@ -278,6 +278,10 @@ Compare [fixed](followups/moving-numbers/RING_CUBIC.md) and [changing](followups
 
 Try [sharper statistical bounds](followups/moving-numbers/RING_AFFINITY.md), [two observation settings](followups/moving-numbers/RING_TWO_CLOCKS.md) and [fixed decision rules](followups/moving-numbers/RING_SCORES.md). Follow [an XOR calculation](followups/moving-numbers/RING_XOR.md) into [another contact](followups/moving-numbers/RING_TRIGGER.md) and check [why five copies fail](followups/moving-numbers/RING_SIX_COPIES.md). Compare [aggregation](followups/moving-numbers/RING_MERGE.md), [unit rates](followups/moving-numbers/RING_UNIT.md), [large inputs](followups/moving-numbers/RING_COMPRESS.md) and [a one-bit test](followups/moving-numbers/RING_SERIAL.md).
 
+## Can every type start with the same motion law?
+
+Compare [fresh and retained headings](followups/moving-numbers/RING_HEADINGS.md), the [third particle](followups/moving-numbers/RING_MEMORY.md), [two preparations](followups/moving-numbers/RING_PROBES.md), and [independent refreshes](followups/moving-numbers/RING_REFRESH.md). A [single preparation](followups/moving-numbers/RING_TRIPLE_STOCK.md) gives sharp copy and stock requirements within a specified family. [A light alone as stock](followups/moving-numbers/RING_LIGHT_ONLY.md) suffices for joint arithmetic with additional comparisons. A [finite signal](followups/moving-numbers/RING_FINITE_MEMORY.md) exposes the sampling cost.
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental
