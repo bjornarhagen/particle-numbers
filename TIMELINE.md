@@ -474,6 +474,10 @@ The [three-copy construction](followups/moving-numbers/RING_NO_STOCK.md) needs n
 
 The [32-site comparison](followups/moving-numbers/RING_WAITS.md) still reverses at equal hop and contact rates. The sign survives a common observation-time error of one unit. The effect is smaller, and the fast-contact trial guarantee does not carry over.
 
+## 2 January 2027 · What can a hidden clock imitate?
+
+[Different clocks](followups/moving-numbers/RING_CLOCK_LAWS.md) can make two inputs indistinguishable in an earlier binary experiment. [All three weights](followups/moving-numbers/RING_HISTOGRAM_CLOCK.md) help, unless the [observer can choose when to stop](followups/moving-numbers/RING_STOPPING.md). A [later test on 48 sites](followups/moving-numbers/RING_INDEPENDENT_CLOCK.md) tolerates even path-dependent error of one unit.
+
 ## The question I came back to
 
 Could ordinary arithmetic be one consistent view of something richer? I’d like to find out how many relationships one simple model can reveal, and how much of each calculation we’ve already done when we build the model or choose how to look at it.

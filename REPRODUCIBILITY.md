@@ -1446,6 +1446,23 @@ python3 -B followups/moving-numbers/ring_waits_check.py
 
 Compare a conditional probability recurrence with labelled transitions and check continuum interpolation over three time windows.
 
+## Three lights with unknown stopping rules
+
+Use Python 3.12 with assertions enabled.
+
+```sh
+python3 -B followups/moving-numbers/ring_clock_laws.py
+python3 -B followups/moving-numbers/ring_clock_laws_check.py
+python3 -B followups/moving-numbers/ring_independent_clock.py
+python3 -B followups/moving-numbers/ring_independent_tails.py
+python3 -B followups/moving-numbers/ring_histogram_clock.py
+python3 -B followups/moving-numbers/ring_untouched_check.py
+python3 -B followups/moving-numbers/ring_stopping.py
+python3 -B followups/moving-numbers/ring_stopping_control.py
+```
+
+Check the two absolute probability laws, count thresholds, control scores and an exact matching mixture. Start from the repository root. The sample bounds are sufficient counts.
+
 ## Timing references
 
 Use Python 3.12 and NumPy 2.3.5. Run `python3 -B followups/moving-numbers/arrival.py` and `python3 -B followups/moving-numbers/phase.py`. Expect 64 four-site choices that can detect and identify every first arrival on the original box. The separate grid test checks 14,336 failed three-reading schedules and four large grids. See [arrival assumptions](followups/moving-numbers/ARRIVAL.md) and [phase assumptions](followups/moving-numbers/PHASE.md).

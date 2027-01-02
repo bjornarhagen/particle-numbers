@@ -298,6 +298,10 @@ Start with [no reference particles](followups/moving-numbers/RING_NO_STOCK.md). 
 
 [Unit contact rates and uncertain observation times](followups/moving-numbers/RING_WAITS.md) test the same three-light launch without fast reactions.
 
+## What can a hidden clock imitate?
+
+Compare [unknown observation times](followups/moving-numbers/RING_CLOCK_LAWS.md), a [later clock with separated endpoints](followups/moving-numbers/RING_INDEPENDENT_CLOCK.md), [calibration from unchanged trials](followups/moving-numbers/RING_HISTOGRAM_CLOCK.md), and [selection by a hidden stopping rule](followups/moving-numbers/RING_STOPPING.md). The last example distinguishes what the observer records from what causes it to record.
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental
