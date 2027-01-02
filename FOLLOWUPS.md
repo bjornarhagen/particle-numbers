@@ -306,6 +306,10 @@ Compare [unknown observation times](followups/moving-numbers/RING_CLOCK_LAWS.md)
 
 [Hidden order](followups/moving-numbers/RING_HIDDEN_ORDER.md) erases even some failures of associativity. [One ordered contact](followups/moving-numbers/RING_ORDER_PROBE.md) per preparation can recover each reversal.
 
+## How much can a whole weight history tell us?
+
+Start with the [first meeting](followups/moving-numbers/RING_FIRST_MEETING.md), allow [finite contact times](followups/moving-numbers/RING_LATE_LIMIT.md) and obtain a [finite test](followups/moving-numbers/RING_LARGE_CERTIFICATE.md). [Correlated directions](followups/moving-numbers/RING_ALIGNMENT.md) can imitate the other label. A [different binary question](followups/moving-numbers/RING_CORRELATION_TEST.md) repairs that ambiguity. A [sharp bound](followups/moving-numbers/RING_TRIANGLE.md) covers the whole history when the initial separations grow fast enough.
+
 ## Can the observer find the right time?
 
 [Zero or silence](followups/moving-numbers/ARRIVAL.md) · [Four colors and a rotating reference](followups/moving-numbers/PHASE.md) · Experimental
